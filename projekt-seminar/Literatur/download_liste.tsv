@@ -1,0 +1,42 @@
+ordner	dateiname	doi_oder_arxiv	art	worum_es_geht
+01_Trockenstress/1_Einstieg_Reviews	AghaKouchak_2015_Remote_sensing_of_drought.pdf	10.1002/2014RG000456	Review	Grundlagen-Review: welche Satellitendaten und Indizes für Dürre (Niederschlag, Bodenfeuchte, Vegetation, ET)
+01_Trockenstress/1_Einstieg_Reviews	West_2019_Remote_sensing_drought_monitoring_impact.pdf	10.1016/j.rse.2019.111291	Review	Review Dürremonitoring und Folgenabschätzung mit Fernerkundung, gut lesbarer Einstieg
+01_Trockenstress/1_Einstieg_Reviews	Reinermann_2020_Remote_sensing_grassland_production_management.pdf	10.3390/rs12121949	Review	Grünland-Fernerkundung (Biomasse, Mahd, Nutzung), direkt passend für Wiesen und Almen
+01_Trockenstress/1_Einstieg_Reviews	Xue_2017_Vegetation_indices_review.pdf	10.1155/2017/1353691	Review	Überblick Vegetationsindizes (NDVI, EVI, NDWI ...), Nachschlagewerk
+01_Trockenstress/1_Einstieg_Reviews	Weiss_2020_Remote_sensing_agricultural_applications_meta-review.pdf	10.1016/j.rse.2019.111402	Review	Meta-Review Fernerkundung in der Landwirtschaft inkl. Trockenstress und Ertrag
+01_Trockenstress/1_Einstieg_Reviews	Prodhan_2022_ML_drought_monitoring_forecasting_review.pdf	10.1016/j.envsoft.2022.105327	Review	Review ML/DL-Methoden für Dürremonitoring und -vorhersage
+01_Trockenstress/2_Duerre_Europa_Alpen	Buras_2020_Impacts_2018_drought_European_ecosystems.pdf	10.5194/bg-17-1655-2020	Fallstudie	Wirkung der Dürre 2018 vs. 2003 auf Ökosysteme Europas mit MODIS-NDVI und Klimadaten
+01_Trockenstress/2_Duerre_Europa_Alpen	Brun_2020_Early-wilting_Central_European_forests_2018.pdf	10.1111/gcb.15360	Fallstudie	Frühzeitiges Welken der Wälder Mitteleuropas 2018, satellitengestützt (Schweiz/Alpenraum)
+01_Trockenstress/2_Duerre_Europa_Alpen	Thonfeld_2022_Canopy_cover_loss_Germany_drought.pdf	10.3390/rs14030562	Fallstudie	Kronendachverlust in Deutschland nach den Dürrejahren 2018-2020 mit Sentinel-2
+01_Trockenstress/2_Duerre_Europa_Alpen	Schuldt_2020_Impact_2018_drought_Central_European_forests.pdf	10.1016/j.baae.2020.04.003	Fallstudie	Erste Bilanz der Dürre 2018 in mitteleuropäischen Wäldern (ökologisch, gut verständlich)
+01_Trockenstress/2_Duerre_Europa_Alpen	Rumpf_2022_From_white_to_green_Alps.pdf	10.1126/science.abn6697	Fallstudie	Alpen: Schneeverlust und Ergrünen oberhalb der Baumgrenze aus Landsat 1984-2021
+01_Trockenstress/2_Duerre_Europa_Alpen	Choler_2021_Tempo_of_greening_European_Alps.pdf	10.1111/gcb.15820	Fallstudie	Räumliche Muster des Ergrünens in den Alpen (Landsat/MODIS)
+01_Trockenstress/2_Duerre_Europa_Alpen	Filippa_2019_Climatic_drivers_greening_Alps.pdf	10.3390/rs11212527	Fallstudie	Klimatische Treiber der Vegetationstrends in den Alpen
+01_Trockenstress/2_Duerre_Europa_Alpen	Cremonese_2017_Heat_wave_mountain_grassland_phenology.pdf	10.1016/j.agrformet.2017.08.016	Fallstudie	Hitzewelle 2015 und Phänologie eines alpinen Grünlands (Aostatal)
+01_Trockenstress/3_DeepLearning_aehnliche_Projekte	Kladny_2024_DL_vegetation_response_extreme_drought.pdf	10.1016/j.ecoinf.2024.102474	Methode	Deep Learning sagt Vegetationsreaktion auf Dürre aus Sentinel-2 + Wetter vorher, sehr ähnlich zu unserem Ansatz
+01_Trockenstress/3_DeepLearning_aehnliche_Projekte	Requena-Mesa_2021_EarthNet2021.pdf	arXiv:2104.10066	Methode/Datensatz	EarthNet2021: Benchmark zur Vorhersage von Sentinel-2-Bildern aus Wetterdaten (Europa)
+01_Trockenstress/3_DeepLearning_aehnliche_Projekte	Benson_2024_GreenEarthNet_vegetation_forecasting.pdf	arXiv:2303.16198	Methode/Datensatz	GreenEarthNet: Vegetationsvorhersage (NDVI) mit ConvLSTM/Transformer, Code und Daten offen
+01_Trockenstress/3_DeepLearning_aehnliche_Projekte	Kraft_2019_RNN_memory_effects_vegetation.pdf	10.3389/fdata.2019.00031	Methode	LSTM erkennt Gedächtniseffekte von Klima auf den Vegetationszustand
+01_Trockenstress/3_DeepLearning_aehnliche_Projekte	Lees_2022_DL_vegetation_health_forecasting_Kenya.pdf	10.3390/rs14030698	Methode	LSTM-Vorhersage der Vegetationsgesundheit (VCI) für Dürrewarnung, gut nachbaubar
+01_Trockenstress/3_DeepLearning_aehnliche_Projekte	Kamilaris_2018_Deep_learning_in_agriculture_survey.pdf	10.1016/j.compag.2018.02.016	Review	Überblick Deep Learning in der Landwirtschaft, Einstieg in die Methoden
+02_Biodiversitaet/1_Einstieg_Reviews	Cavender-Bares_2020_Remote_Sensing_of_Plant_Biodiversity_Buch.pdf	10.1007/978-3-030-33157-3	Buch (Open Access)	Lehrbuch: Pflanzenvielfalt mit Fernerkundung erfassen, Kapitel einzeln lesbar
+02_Biodiversitaet/1_Einstieg_Reviews	Turner_2003_Remote_sensing_biodiversity_conservation.pdf	10.1016/S0169-5347(03)00070-3	Review	Klassiker: direkte und indirekte Erfassung von Biodiversität per Fernerkundung
+02_Biodiversitaet/1_Einstieg_Reviews	Pettorelli_2016_Satellite_remote_sensing_EBVs.pdf	10.1002/rse2.15	Review	Konzept der satellitengestützten "Essential Biodiversity Variables"
+02_Biodiversitaet/1_Einstieg_Reviews	Rocchini_2016_Satellite_remote_sensing_species_diversity.pdf	10.1002/rse2.9	Review	Möglichkeiten und Fallstricke, Artenvielfalt per Satellit zu messen
+02_Biodiversitaet/1_Einstieg_Reviews	Skidmore_2021_Priority_biodiversity_metrics_from_space.pdf	10.1038/s41559-021-01451-x	Review	Prioritätenliste von Biodiversitätsmetriken aus dem All
+02_Biodiversitaet/1_Einstieg_Reviews	Skidmore_2015_Agree_on_biodiversity_metrics.pdf	10.1038/523403a	Kommentar	Kurzer Nature-Kommentar: welche Biodiversitätsgrößen man aus dem All messen sollte
+02_Biodiversitaet/1_Einstieg_Reviews	Newbold_2015_Global_effects_land_use_biodiversity.pdf	10.1038/nature14324	Studie	Globaler Effekt von Landnutzung auf lokale Biodiversität (PREDICTS)
+02_Biodiversitaet/1_Einstieg_Reviews	Pecl_2017_Biodiversity_redistribution_climate_change.pdf	10.1126/science.aai9214	Review	Wie der Klimawandel Arten umverteilt und was das für Ökosysteme heißt
+02_Biodiversitaet/1_Einstieg_Reviews	Wirth_2024_Faktencheck_Artenvielfalt.pdf	10.14512/9783987263361	Buch (Open Access, deutsch)	Deutscher Faktencheck Artenvielfalt, Kapitel zu Landnutzung und Klima
+02_Biodiversitaet/2_Alpen_Klimawandel_Landnutzung	Pauli_2012_Plant_diversity_changes_Europe_mountain_summits.pdf	10.1126/science.1219033	Studie	GLORIA: Veränderung der Pflanzenvielfalt auf Gipfeln Europas
+02_Biodiversitaet/2_Alpen_Klimawandel_Landnutzung	Steinbauer_2018_Plant_species_richness_mountain_summits_warming.pdf	10.1038/s41586-018-0005-6	Studie	Beschleunigte Zunahme der Artenzahl auf Gipfeln, verknüpft mit Erwärmung
+02_Biodiversitaet/2_Alpen_Klimawandel_Landnutzung	Rumpf_2018_Range_dynamics_mountain_plants.pdf	10.1073/pnas.1713936115	Studie	Höhenwanderung von Bergpflanzen in den Alpen
+02_Biodiversitaet/2_Alpen_Klimawandel_Landnutzung	Dullinger_2012_Extinction_debt_high-mountain_plants.pdf	10.1038/nclimate1514	Studie	Aussterbeschuld alpiner Pflanzen im 21. Jahrhundert
+02_Biodiversitaet/2_Alpen_Klimawandel_Landnutzung	Rahbek_2019_Humboldts_enigma_mountain_biodiversity.pdf	10.1126/science.aax0149	Review	Warum Gebirge so artenreich sind
+02_Biodiversitaet/2_Alpen_Klimawandel_Landnutzung	Tasser_2002_Land_use_changes_mountain_vegetation.pdf	10.1111/j.1654-109X.2002.tb00547.x	Studie	Landnutzungswandel und Bergvegetation in Tirol/Südtirol
+02_Biodiversitaet/2_Alpen_Klimawandel_Landnutzung	Wipf_2005_Ski_piste_preparation_alpine_vegetation.pdf	10.1111/j.1365-2664.2005.01011.x	Studie	Wirkung präparierter Skipisten auf alpine Vegetation (Schweiz)
+02_Biodiversitaet/2_Alpen_Klimawandel_Landnutzung	Sato_2013_Winter_recreation_alpine_fauna_meta-analysis.pdf	10.1371/journal.pone.0064282	Meta-Analyse	Wirkung von Wintertourismus auf alpine Fauna
+02_Biodiversitaet/3_DeepLearning_aehnliche_Projekte	Tuia_2022_ML_wildlife_conservation.pdf	10.1038/s41467-022-27980-y	Review	Perspektiven Machine Learning im Naturschutz und Biodiversitätsmonitoring
+02_Biodiversitaet/3_DeepLearning_aehnliche_Projekte	Deneu_2021_CNN_species_distribution_modelling.pdf	10.1371/journal.pcbi.1008856	Methode	CNN-Artverbreitungsmodelle aus räumlichen Umweltdaten
+02_Biodiversitaet/3_DeepLearning_aehnliche_Projekte	Estopinan_2022_Deep_SDM_Sentinel-2_time_series_orchids.pdf	10.3389/fpls.2022.839327	Methode	Deep-Learning-Artverbreitung aus Sentinel-2-Zeitreihen
+02_Biodiversitaet/3_DeepLearning_aehnliche_Projekte	Cole_2020_GeoLifeCLEF_2020_dataset.pdf	arXiv:2004.04192	Datensatz	GeoLifeCLEF: Datensatz Artenvorkommen + Fernerkundungsbilder

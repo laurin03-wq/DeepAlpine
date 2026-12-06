@@ -1,0 +1,42 @@
+# --- Kursmaterial und Literatur (urheberrechtlich geschützt, nicht öffentlich) ---
+Pro Sem/
+**/Pro Sem/
+*.epub
+
+# --- Große Rasterdaten und Modelle (liegen im Drive / auf dem Uni-Rechner) ---
+*.tif
+*.tiff
+*.TIF
+*.jp2
+*.nc
+*.h5
+*.hdf
+*.zarr/
+*.vrt
+*.pt
+*.pth
+*.ckpt
+*.onnx
+data/
+daten_gross/
+
+# --- Zugangsdaten / private Einstellungen ---
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+service-account*.json
+.config/earthengine/
+.claude/settings.local.json
+
+# --- System / Editor / Python ---
+.DS_Store
+Thumbs.db
+~$*
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.vscode/
