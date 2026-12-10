@@ -10,12 +10,13 @@
 // ---------- Was exportiert werden soll (true = ja)
 var exportLandsat = true;
 var exportS2 = false;          // Sentinel-2 ist schon fertig (1.12.2026)
-var exportZusatz = true;       // CORINE, Hoehenmodell, GHSL
+var exportZusatz = false;      // CORINE, Hoehenmodell, GHSL (schon fertig, 05.12.2026)
 
 var gebiet = ee.Geometry.Rectangle([10.388, 46.553, 11.255, 47.254]); // Gebiet + 1 km Puffer
 
 var stichtage = {sommer: '-08-01', winter: '-03-01'};
-var landsatJahre = [1990, 2000, 2010, 2018, 2025];
+var landsatJahre = [2000, 2018];   // alle: [1990, 2000, 2010, 2018, 2025]
+var jahreszeiten = ['sommer'];    // beide: ['sommer', 'winter']
 var s2Jahre = [2018, 2025];
 
 // ---------- Landsat (30 m): blue, green, red, nir, swir1, swir2
@@ -36,9 +37,12 @@ function landsat(jahr) {
     .select(neuBaender, namen.concat('QA_PIXEL'));
 }
 
+function landsatOhneMaske(img) {
+  return img.select(namen).multiply(0.0000275).add(-0.2);
+}
 function landsatMaske(img) {
   var klar = img.select('QA_PIXEL').bitwiseAnd(30).eq(0);   // keine Wolke, kein Schatten
-  return img.select(namen).multiply(0.0000275).add(-0.2).updateMask(klar);
+  return landsatOhneMaske(img).updateMask(klar);
 }
 
 // ---------- Sentinel-2 (10 m): 10 Baender, Wolken mit Cloud Score+
@@ -46,8 +50,11 @@ var s2Baender = ['B2', 'B3', 'B4', 'B5', 'B6', 'B7', 'B8', 'B8A', 'B11', 'B12'];
 var s2 = ee.ImageCollection('COPERNICUS/S2_SR_HARMONIZED')
   .linkCollection(ee.ImageCollection('GOOGLE/CLOUD_SCORE_PLUS/V1/S2_HARMONIZED'), ['cs_cdf']);
 
+function s2OhneMaske(img) {
+  return img.select(s2Baender).divide(10000);
+}
 function s2Maske(img) {
-  return img.select(s2Baender).divide(10000).updateMask(img.select('cs_cdf').gte(0.6));
+  return s2OhneMaske(img).updateMask(img.select('cs_cdf').gte(0.6));
 }
 
 // ---------- Aufnahmen im Fenster um den Stichtag (optional auch Nachbarjahre)
@@ -67,9 +74,20 @@ function exportiere(bild, name, aufloesung) {
   });
 }
 
-function satellitenbild(sammlung, maske, name, jahr, saison, aufloesung, nachbarjahre) {
+// Lueckenfueller: 20-%-Perzentil ohne Wolkenmaske. Wolken sind hell, deshalb
+// nimmt das niedrige Perzentil die wolkenfreien Aufnahmen (der Median nahm 2000
+// und 2018 im Sommer Wolken mit).
+function luecken(auswahl, ohneMaske) {
+  var baender = ohneMaske(ee.Image(auswahl.first())).bandNames();
+  return auswahl.map(ohneMaske).reduce(ee.Reducer.percentile([20])).rename(baender);
+}
+
+// Gletscher und Firn werden oft faelschlich als Wolke markiert. Pixel, die in
+// keiner Aufnahme "wolkenfrei" sind, fuellen wir deshalb mit dem Median ohne Maske.
+function satellitenbild(sammlung, maske, ohneMaske, name, jahr, saison, aufloesung, nachbarjahre) {
   var auswahl = fenster(sammlung, jahr, saison, nachbarjahre);
-  var bild = auswahl.map(maske).median().clip(gebiet);
+  var bild = auswahl.map(maske).median()
+    .unmask(luecken(auswahl, ohneMaske)).clip(gebiet);
   var abdeckung = bild.select(0).mask().reduceRegion({
     reducer: ee.Reducer.mean(), geometry: gebiet, scale: 300, maxPixels: 1e9
   }).values().get(0);
@@ -79,15 +97,15 @@ function satellitenbild(sammlung, maske, name, jahr, saison, aufloesung, nachbar
 }
 
 // ---------- Exporte
-['sommer', 'winter'].forEach(function (saison) {
+jahreszeiten.forEach(function (saison) {
   if (exportLandsat) {
     landsatJahre.forEach(function (jahr) {
-      satellitenbild(landsat(jahr), landsatMaske, 'Landsat', jahr, saison, 30, 1);
+      satellitenbild(landsat(jahr), landsatMaske, landsatOhneMaske, 'Landsat', jahr, saison, 30, 1);
     });
   }
   if (exportS2) {
     s2Jahre.forEach(function (jahr) {
-      satellitenbild(s2, s2Maske, 'S2', jahr, saison, 10, 0);
+      satellitenbild(s2, s2Maske, s2OhneMaske, 'S2', jahr, saison, 10, 0);
     });
   }
 });
