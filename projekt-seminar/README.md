@@ -28,7 +28,7 @@ am Ende zu einem gemeinsamen Vulnerabilitätsindex zusammengeführt werden.
 |---|---|
 | `Antrag/` | Projektantrag: Word-Zwischenstände (17./18.11.), `final/` mit Abgabefassung (PDF 22.11., Word 21.11.), `skripte/` zum Kürzen und Formatieren der Word-Datei |
 | `Daten/` | Kleine Vektordaten: Untersuchungsgebiet (Shapefile EPSG:25832, GeoJSON WGS84, Puffer 1 km, Karte) und OSM-Export Pisten/Lifte/Skigebiete (15.11.) |
-| `Gruppe4/` | Arbeitsstände der Gruppe: Personalkosten und Gantt, Datenprüfung, Plan Datenbeschaffung (AP 4.2), Prüfung GEE-Export, Argumentation Almaufgabe; `skripte/` für den Google-Earth-Engine-Export, `Gruppen-Doc/` Skripte für das Gruppen-Arbeitsdokument, `skills/` Claude-Skills für Fernerkundung, `alt/` ältere Fassungen |
+| `Gruppe4/` | Arbeitsstände der Gruppe: Personalkosten und Gantt, Datenprüfung, Plan Datenbeschaffung (AP 4.2), Prüfung GEE-Export, Argumentation Almaufgabe, Label-Raster je Stichjahr (`Labels_Stichjahre_G4_2026-12-12.md`, `labels/` nur Blockaufteilung und Klassenanteile, die GeoTIFFs liegen nicht im Repo); `skripte/` für den Google-Earth-Engine-Export und die Label-Erstellung (`04_labels_raster.py`), `Gruppen-Doc/` Skripte für das Gruppen-Arbeitsdokument, `skills/` Claude-Skills für Fernerkundung, `alt/` ältere Fassungen |
 | `Gemeinsame_Dokumente/` | Abschriften gemeinsamer Dokumente aller Gruppen (z. B. KI-Dokumentation) |
 | `Notizen/` | Themenvorschläge und Literaturnotizen zu Kapitel 4 (Verwertungsplan) |
 | `Literatur/` | Download-Liste der Literatursammlung (nur Metadaten, keine PDFs) |
