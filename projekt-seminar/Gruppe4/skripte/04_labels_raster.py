@@ -1,12 +1,13 @@
 """04_labels_raster.py – Label-Raster je Stichjahr (Gruppe 4 Landnutzung, AP 4.2.3)
 
 Erzeugt aus den Labeldaten in "Land-San Daten" je Stichjahr ein Label-Raster mit
-den fünf Klassen aus dem Antrag, deckungsgleich zu den Satellitenbildern:
+den fünf Klassen aus dem Antrag plus Klasse 6 (Entscheidung 12.12.2026, Abweichung
+vom Antrag), deckungsgleich zu den Satellitenbildern:
 
     0 = ignorieren (keine verlässliche Angabe)   1 = Skipiste und Planierfläche
     2 = Siedlung und Verkehr                     3 = Grünland (inkl. Almen, alpine Rasen)
-    4 = Wald und Gebüsch                         5 = Sonstiges (Fels, Schutt, Gletscher,
-                                                     Wasser, Acker/Obstbau)
+    4 = Wald und Gebüsch                         5 = Sonstiges (Fels, Schutt, Gletscher, Wasser)
+    6 = Acker und Sonderkulturen (Acker, Obst, Wein)
 
 Vorgehen: Alles wird zuerst auf ein 10-m-Gitter gemalt, das am Landsat-Gitter
 ausgerichtet ist (Ursprung 605010/5235870). Daraus entstehen
@@ -48,9 +49,9 @@ QUELLEN = {0: "keine", 1: "ESA WorldCover 2021", 2: "OSM Flächen", 3: "tiris La
            9: "WSF Evolution", 10: "CORINE"}
 
 # ---------------------------------------------------------------- Klassenzuordnung
-WORLDCOVER = {10: 4, 20: 4, 30: 3, 40: 5, 50: 2, 60: 5, 70: 5, 80: 5, 90: 3}   # 100 Moos/Flechten -> 0
+WORLDCOVER = {10: 4, 20: 4, 30: 3, 40: 6, 50: 2, 60: 5, 70: 5, 80: 5, 90: 3}   # 100 Moos/Flechten -> 0
 CORINE = {**{c: 2 for c in (111, 112, 121, 122, 123, 124, 131, 132, 133, 141)},  # 142 Sport/Freizeit (meist Skigebiete, je Version anders erfasst) -> 0
-          **{c: 5 for c in (211, 212, 213, 221, 222, 223, 241, 242, 244)},
+          **{c: 6 for c in (221, 222, 223, 244)},  # Obst/Wein; Acker 211-213, 241, 242 -> 0 (s. u.)
           231: 3, 243: 3, 311: 4, 312: 4, 313: 4, 321: 3, 322: 4, 324: 4,
           331: 5, 332: 5, 335: 5, 411: 3, 412: 3, 511: 5, 512: 5}               # 333 spärl. Veg., 999 keine Daten -> 0
 TIRIS = {  # Feld KLASSE; nicht genannte Klassen malen nichts (Almen: reichen bis in Fels;
@@ -58,7 +59,7 @@ TIRIS = {  # Feld KLASSE; nicht genannte Klassen malen nichts (Almen: reichen bi
     "Hochwald": 4, "Auwaldgebiete": 4, "Forstliche Strauchflächen (Wald)": 4, "Wald": 4,
     "Grünland": 3, "Kulturlandschaft": 3, "Landwirtschaftliche Freihalteflächen": 3,
     "Feuchtgebiete": 3, "Moore": 3, "Sport und Erholung: Golfplatz": 3,
-    "Ackerland": 5, "Spezialkulturen": 5, "Gewässer fließend": 5, "Gewässer stehend": 5,
+    "Ackerland": 6, "Spezialkulturen": 6, "Gewässer fließend": 5, "Gewässer stehend": 5,
     "Gletscher, Eisfläche": 5, "Aktiver Blockgletscher": 5,
     "Örtliches Strassennetz": 2, "Land- und Bundesstraßen": 2, "Schnellstraße": 2, "Autobahn": 2,
     "Bahnlinie Hochrangig": 2, "Bahnlinie Lokal": 2, "Privatstrasse": 2,
@@ -66,10 +67,12 @@ TIRIS = {  # Feld KLASSE; nicht genannte Klassen malen nichts (Almen: reichen bi
     "Anlagen: Erholung, Freizeit": 2, "Anlagen: Camping": 2}
 REALNUTZUNG = {  # Feld CODE (erste 3 Stellen)
     111: 2, 112: 2, 113: 2, 120: 2, 131: 2, 132: 2, 133: 1, 141: 2, 142: 2, 143: 2,
-    151: 2, 152: 2, 153: 2, 161: 2, 163: 2, 210: 5, 220: 5, 250: 5, 314: 4, 315: 4,
+    151: 2, 152: 2, 153: 2, 161: 2, 163: 2, 220: 6, 314: 4, 315: 4,
     316: 4, 323: 3, 324: 3, 410: 5, 420: 5, 430: 5, 510: 3, 521: 5, 522: 5}   # 162 nicht klassif. -> 0
-OSM_LANDUSE = {"forest": 4, "meadow": 3, "grass": 3, "village_green": 3, "orchard": 5,
-               "vineyard": 5, "farmland": 5, "reservoir": 5, "basin": 5, "residential": 2,
+# Historisches "Ackerland" (Realnutzung 210, CORINE 211-213/241/242) ist heute zu 50-77 % Wiese
+# (Abgleich mit Label 2025) -> unklar, daher 0. Dauerkulturen/Obst sind stabil (72-86 % Klasse 6).
+OSM_LANDUSE = {"forest": 4, "meadow": 3, "grass": 3, "village_green": 3, "orchard": 6,
+               "vineyard": 6, "farmland": 6, "reservoir": 5, "basin": 5, "residential": 2,
                "industrial": 2, "commercial": 2, "retail": 2, "farmyard": 2, "cemetery": 2,
                "construction": 2, "railway": 2, "quarry": 2, "landfill": 2, "brownfield": 2,
                "education": 2, "religious": 2, "garages": 2, "depot": 2, "military": 2,
@@ -77,6 +80,7 @@ OSM_LANDUSE = {"forest": 4, "meadow": 3, "grass": 3, "village_green": 3, "orchar
 OSM_NATURAL = {"wood": 4, "scrub": 4, "grassland": 3, "wetland": 3, "bare_rock": 5, "scree": 5,
                "shingle": 5, "glacier": 5, "water": 5, "sand": 5, "mud": 5, "blockfield": 5}
 INVEKOS_WALD = ("LSE HECKE", "LSE FELDGEHÖLZ")
+INVEKOS_NICHTS = ("LSE RAIN", "GLÖZ")  # Raine, Böschungen, Gräben -> nicht malen
 INVEKOS_GRUEN = ("WIESE", "WEIDE", "MÄHDER", "GRÜNLAND", "EGART", "KLEEGRAS", "LUZERNE")
 # Straßenbreiten in m (mindestens 10 m, damit Linien im 10-m-Gitter nicht zerfallen)
 OSM_STRASSE = {"motorway": 25, "trunk": 15, "primary": 12, "secondary": 10, "tertiary": 10,
@@ -186,7 +190,8 @@ def label_jahr(jahr, daten, aoi, cache):
         iv = iv[iv.snar_bezeichnung != "ALMFUTTERFLÄCHE"]  # wie tiris-Almen: reicht bis in Fels
         b = iv.snar_bezeichnung.fillna("")
         k = np.where(b.str.startswith(INVEKOS_WALD), 4,
-                     np.where(b.str.contains("|".join(INVEKOS_GRUEN)), 3, 5))
+                     np.where(b.str.contains("|".join(INVEKOS_GRUEN)), 3, 6))  # Rest = Ackerkulturen
+        k[b.str.startswith(INVEKOS_NICHTS).values] = 0
         male(lab, qu, list(zip(iv.geometry, k)), None, 4); log.append("INVEKOS 2018")
     if jahr == 2000:
         r = lies(f"/vsizip/{W}/suedtirol_realnutzung/Suedtirol_Realnutzungskarte_AOI.zip/"
@@ -235,7 +240,7 @@ def label_jahr(jahr, daten, aoi, cache):
 # ---------------------------------------------------------------- Ausgabe
 def zu_landsat(lab):
     b = lab.reshape(NY // 3, 3, NX // 3, 3).transpose(0, 2, 1, 3).reshape(NY // 3, NX // 3, 9)
-    zaehl = np.stack([(b == k).sum(-1) for k in range(1, 6)], -1)
+    zaehl = np.stack([(b == k).sum(-1) for k in range(1, 7)], -1)
     k = zaehl.argmax(-1).astype("uint8") + 1
     k[zaehl.max(-1) < 5] = 0
     return k
@@ -246,13 +251,14 @@ def schreibe(pfad, lab, qu, gitter):
                 compress="deflate", tiled=True, **gitter)
     with rasterio.open(pfad, "w", **prof) as dst:
         dst.write(lab, 1); dst.write(qu, 2)
-        dst.set_band_description(1, "Klasse 0-5"); dst.set_band_description(2, "Quelle")
+        dst.set_band_description(1, "Klasse 0-6"); dst.set_band_description(2, "Quelle")
         dst.update_tags(KLASSEN="0 ignorieren,1 Piste/Planierung,2 Siedlung/Verkehr,"
-                        "3 Gruenland,4 Wald/Gebuesch,5 Sonstiges",
+                        "3 Gruenland,4 Wald/Gebuesch,5 Sonstiges,6 Acker/Sonderkulturen",
                         QUELLEN=json.dumps(QUELLEN, ensure_ascii=False))
         dst.write_colormap(1, {0: (255, 255, 255, 255), 1: (180, 40, 200, 255),
                                2: (220, 30, 30, 255), 3: (170, 220, 110, 255),
-                               4: (30, 110, 40, 255), 5: (160, 160, 160, 255)})
+                               4: (30, 110, 40, 255), 5: (160, 160, 160, 255),
+                               6: (235, 160, 40, 255)})
 
 
 def main():
@@ -307,7 +313,7 @@ def main():
         for name, arr, im_gebiet in ausgaben:  # Anteile bezogen auf das Untersuchungsgebiet
             arr, n = arr[im_gebiet], im_gebiet.sum()
             zeilen.append({"Stichjahr": jahr, "Gitter": name, "Ebenen": " | ".join(log), "Fläche Gebiet (km²)": round(n * (900 if "Landsat" in name else 100) / 1e6, 1),
-                           **{f"Anteil {k} (%)": round(100 * (arr == k).sum() / n, 2) for k in range(6)}})
+                           **{f"Anteil {k} (%)": round(100 * (arr == k).sum() / n, 2) for k in range(7)}})
     df = pd.DataFrame(zeilen)
     df.to_csv(aus / "Label_Klassenanteile.csv", index=False)
     print(df.drop(columns="Ebenen").to_string())
