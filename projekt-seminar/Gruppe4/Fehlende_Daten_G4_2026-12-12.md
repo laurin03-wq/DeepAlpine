@@ -39,3 +39,9 @@ Orthofotos werden nicht heruntergeladen, sondern als Dienst in QGIS eingebunden.
 4. Realnutzungskarte Südtirol (WFS, Stand ~2000), nur für die Prüfung 2000.
 5. INVEKOS 2018 (Nordtirol), nur wenn 2018 geprüft bzw. trainiert wird. INVEKOS 2025 ist durch tiris Landnutzung ersetzbar.
 6. Orthofoto-Dienste in QGIS: Tirol https://gis.tirol.gv.at/arcgis/rest/services/Service_Public/orthofoto/MapServer, Südtirol über Geokatalog (p_bz:Orthoimagery).
+
+## Stand 12.12.2026, 14:40 Uhr: alle Punkte 1–5 besorgt
+- Punkt 1 OSM: Gebäude, Verkehr, Flächen (landuse/natural/Parkplätze/Orte) vom 12.12. plus Pisten/Lifte vom 15.11. in `weitere_Daten/osm/` (ODbL). Kein OSM-Stand 2018 (wie empfohlen: 2018 nur als Prüfjahr).
+- Punkte 2–5: WorldCover, Gletscher, Realnutzungskarte Südtirol, INVEKOS 2018 in `weitere_Daten/`.
+- Gletscher Südtirol: Landesinventar 1997, 2005, 2017, 2023 (WFS p_bz-Hydrology:GlaciersInventory). 2025 gibt es nicht; 2023 als Label für 2025 nehmen.
+- Offen bleibt nur Punkt 6 (Orthofotos per WMS, kein Download nötig) und die Sensorangleichung TM↔OLI beim Aufbereiten.
