@@ -1,0 +1,43 @@
+Prüfsatz,Klasse,Pixel,precision,recall,f1,iou,oa
+2025 Validierung,Piste/Planierung,2884,0.058,0.027,0.037,0.019,
+2025 Validierung,Siedlung/Verkehr,6275,0.524,0.773,0.625,0.454,
+2025 Validierung,Grünland,122298,0.837,0.858,0.847,0.735,
+2025 Validierung,Wald/Gebüsch,135097,0.923,0.895,0.909,0.833,
+2025 Validierung,Sonstiges,136899,0.945,0.932,0.939,0.884,
+2025 Validierung,Acker/Sonderkulturen,6593,0.688,0.837,0.756,0.607,
+2025 Validierung,"GESAMT (f1 = Macro-F1, iou = mIoU)",410046,,,0.685,0.589,0.888
+2018 Validierungsblöcke,Piste/Planierung,2908,0.004,0.003,0.003,0.002,
+2018 Validierungsblöcke,Siedlung/Verkehr,6639,0.561,0.742,0.639,0.47,
+2018 Validierungsblöcke,Grünland,124403,0.823,0.816,0.82,0.694,
+2018 Validierungsblöcke,Wald/Gebüsch,132908,0.919,0.876,0.897,0.814,
+2018 Validierungsblöcke,Sonstiges,136810,0.901,0.941,0.921,0.853,
+2018 Validierungsblöcke,Acker/Sonderkulturen,6525,0.849,0.818,0.833,0.714,
+2018 Validierungsblöcke,"GESAMT (f1 = Macro-F1, iou = mIoU)",410193,,,0.685,0.591,0.87
+2018 alle Blöcke,Piste/Planierung,37553,0.048,0.032,0.038,0.02,
+2018 alle Blöcke,Siedlung/Verkehr,79228,0.567,0.776,0.655,0.487,
+2018 alle Blöcke,Grünland,1738909,0.794,0.829,0.811,0.682,
+2018 alle Blöcke,Wald/Gebüsch,1852344,0.92,0.85,0.884,0.792,
+2018 alle Blöcke,Sonstiges,2029587,0.913,0.939,0.926,0.863,
+2018 alle Blöcke,Acker/Sonderkulturen,64402,0.743,0.594,0.66,0.493,
+2018 alle Blöcke,"GESAMT (f1 = Macro-F1, iou = mIoU)",5802023,,,0.662,0.556,0.866
+1990 Validierungsblöcke (CORINE-Labels),Piste/Planierung,0,0.0,0.0,0.0,0.0,
+1990 Validierungsblöcke (CORINE-Labels),Siedlung/Verkehr,3395,0.489,0.711,0.58,0.408,
+1990 Validierungsblöcke (CORINE-Labels),Grünland,93088,0.697,0.864,0.772,0.628,
+1990 Validierungsblöcke (CORINE-Labels),Wald/Gebüsch,116982,0.914,0.725,0.808,0.678,
+1990 Validierungsblöcke (CORINE-Labels),Sonstiges,118825,0.97,0.958,0.964,0.931,
+1990 Validierungsblöcke (CORINE-Labels),Acker/Sonderkulturen,7146,0.836,0.869,0.852,0.742,
+1990 Validierungsblöcke (CORINE-Labels),"GESAMT (f1 = Macro-F1, iou = mIoU)",339436,,,0.795,0.677,0.848
+2000 Validierungsblöcke (CORINE-Labels),Piste/Planierung,30,0.001,0.133,0.003,0.001,
+2000 Validierungsblöcke (CORINE-Labels),Siedlung/Verkehr,5158,0.571,0.655,0.61,0.439,
+2000 Validierungsblöcke (CORINE-Labels),Grünland,125710,0.75,0.847,0.796,0.661,
+2000 Validierungsblöcke (CORINE-Labels),Wald/Gebüsch,119080,0.912,0.77,0.835,0.717,
+2000 Validierungsblöcke (CORINE-Labels),Sonstiges,123567,0.925,0.913,0.919,0.85,
+2000 Validierungsblöcke (CORINE-Labels),Acker/Sonderkulturen,6667,0.839,0.832,0.836,0.717,
+2000 Validierungsblöcke (CORINE-Labels),"GESAMT (f1 = Macro-F1, iou = mIoU)",380212,,,0.666,0.564,0.842
+2010 Validierungsblöcke (CORINE-Labels),Piste/Planierung,0,0.0,0.0,0.0,0.0,
+2010 Validierungsblöcke (CORINE-Labels),Siedlung/Verkehr,5013,0.476,0.705,0.568,0.397,
+2010 Validierungsblöcke (CORINE-Labels),Grünland,88880,0.768,0.795,0.781,0.641,
+2010 Validierungsblöcke (CORINE-Labels),Wald/Gebüsch,112461,0.867,0.843,0.855,0.746,
+2010 Validierungsblöcke (CORINE-Labels),Sonstiges,110428,0.98,0.944,0.961,0.926,
+2010 Validierungsblöcke (CORINE-Labels),Acker/Sonderkulturen,7877,0.738,0.801,0.768,0.624,
+2010 Validierungsblöcke (CORINE-Labels),"GESAMT (f1 = Macro-F1, iou = mIoU)",324659,,,0.787,0.667,0.861

@@ -1,0 +1,27 @@
+{
+ "kacheln": "/tmp/g4/kacheln",
+ "sensor": "landsat",
+ "aus": "/tmp/g4/modell_landsat_cpu",
+ "train_jahr": 2025,
+ "epochen": 30,
+ "batch": 16,
+ "lr": 0.001,
+ "basis": 32,
+ "helligkeit": 0.1,
+ "geduld": 10,
+ "workers": 3,
+ "seed": 42,
+ "max_kacheln": 0,
+ "geraet": "cpu",
+ "kanaele": 12,
+ "n_train": 1434,
+ "n_val": 111,
+ "klassengewichte": {
+  "Piste/Planierung": 2.08,
+  "Siedlung/Verkehr": 1.47,
+  "Grünland": 0.3,
+  "Wald/Gebüsch": 0.29,
+  "Sonstiges": 0.28,
+  "Acker/Sonderkulturen": 1.58
+ }
+}
