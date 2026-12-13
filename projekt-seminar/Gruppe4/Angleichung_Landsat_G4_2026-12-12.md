@@ -34,7 +34,9 @@ Zwei Fehler in Skript 05 behoben, alle sechs Bilder neu gerechnet. Stabile Pixel
 
 (Reflexion × 10000.) Im Sommer waren höchstens 0,02 % der Fläche leer, jetzt 0 %; die Abweichung auf stabilen Flächen beträgt 5,1 / 4,5 / 2,3 % (vorher 5,2 / 4,6 / 2,3 %). Sommerschnee: Median Rot 3.013 → 2.841 (OLI: 2.841).
 
-Grenze: Über alle Bänder gemittelt weicht der Schnee-Median beim Winterbild 2000 noch um 7,2 % ab (1990 und 2010: 0,0 %), beim Sommerbild 2000 um 14,7 %. Die Schneezeilen der Prüftabellen sind mit den älteren Fassungen nicht direkt vergleichbar, weil sich die Referenz geändert hat.
+**Bekannte Einschränkung, Blau über Schnee im Jahr 2000:** Nach der Angleichung ist der Schnee-Median im blauen Band 2000 noch zu hell, im Winter um 44 %, im Sommer um 88 %; in den anderen fünf Bändern beträgt die Abweichung 0 %. Ursache ist die Sättigung von TM/ETM+: 2000 haben 52 % der Schneepixel in Blau den Höchstwert 16022, der Median liegt damit selbst auf einem gesättigten Wert. 1990 und 2010 ist der Anteil auch hoch (33 bis 49 %), aber unter der Hälfte, deshalb zeigt der Median dort keine Abweichung. Gesättigte Pixel enthalten keine Helligkeitsabstufung mehr, die sich zurückrechnen ließe; es gibt deshalb keine weitere Korrektur. Blau über Schnee ist in allen drei alten Stichjahren nur eingeschränkt aussagekräftig.
+
+Die Schneezeilen der Prüftabellen sind mit den älteren Fassungen nicht direkt vergleichbar, weil sich die Referenz geändert hat.
 
 Ältere Bilder auf dem Uni-Rechner: `landsat_angeglichen/alt/2026-12-12/` (Ausgangsfassung) und `landsat_angeglichen/alt/2026-12-13_nodata/` (nur Korrektur 1), Prüftabellen entsprechend in `angleichung/alt/`.
 

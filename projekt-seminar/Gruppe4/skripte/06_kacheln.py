@@ -16,6 +16,7 @@ Ausgabe in --aus:
   <sensor>/<jahr>_b<zeile>_<spalte>_<i>.npz   x: int16 (Kanäle, H, W), Reflexion x 10000
                                                y: uint8 (H, W), Klassen 0-6
   index.csv            eine Zeile je Kachel: datei, sensor, jahr, block, split, Anteile k0..k6
+                       (bei --sensor bleiben die Zeilen des anderen Sensors erhalten)
   normierung_<sensor>.json   Mittel/Std je Kanal aus den Trainingskacheln 2025
 
 Aufruf (Uni-Rechner, Pfade anpassen):
@@ -117,6 +118,9 @@ def main():
                          (["blue", "green", "red", "nir", "swir1", "swir2"] if sensor == "landsat" else
                           ["B2", "B3", "B4", "B5", "B6", "B7", "B8", "B8A", "B11", "B12"])]}, indent=1))
     df = pd.DataFrame(zeilen)
+    if (aus / "index.csv").exists():                 # Zeilen der anderen Sensoren behalten
+        alt = pd.read_csv(aus / "index.csv")
+        df = pd.concat([df, alt[~alt.sensor.isin(sensoren)]], ignore_index=True)
     df.to_csv(aus / "index.csv", index=False)
     print(df.groupby(["sensor", "jahr", "split"]).size().to_string())
 
