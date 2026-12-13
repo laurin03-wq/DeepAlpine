@@ -103,7 +103,7 @@ def main():
                                    **{f"k{k}": round(float(anteile[k]), 4) for k in range(7)}})
                     n_jahr += 1
                     if jahr == 2025 and b.split == "training" and r % T == 0 and c % T == 0:
-                        ok = (xk > 0).all(0)
+                        ok = (xk != 0).any(0)
                         v = xk[:, ok].astype("float64")
                         summe = v.sum(1) if summe is None else summe + v.sum(1)
                         summe2 = (v ** 2).sum(1) if summe2 is None else summe2 + (v ** 2).sum(1)

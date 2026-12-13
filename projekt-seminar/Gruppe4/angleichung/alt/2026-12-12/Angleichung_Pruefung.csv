@@ -1,0 +1,205 @@
+Stichjahr,Jahreszeit,Klasse,Band,Pixel,Abw. roh (%),Abw. Roy (%),Abw. angeglichen (%),2018 vs 2025 (%)
+1990,sommer,Siedlung,blue,15718,18.1,0.7,-10.1,-2.4
+1990,sommer,Siedlung,green,15718,8.2,2.8,-2.8,-0.3
+1990,sommer,Siedlung,red,15718,4.1,1.7,-10.1,-1.4
+1990,sommer,Siedlung,nir,15718,12.3,11.0,16.8,1.0
+1990,sommer,Siedlung,swir1,15718,2.4,4.5,0.7,-0.6
+1990,sommer,Siedlung,swir2,15718,-5.7,-1.7,-7.5,-2.7
+1990,sommer,Grünland,blue,494589,24.5,6.3,-3.7,5.9
+1990,sommer,Grünland,green,494589,6.9,2.8,-2.1,4.0
+1990,sommer,Grünland,red,494589,19.1,17.9,1.3,5.0
+1990,sommer,Grünland,nir,494589,-7.2,-10.2,-3.7,-1.0
+1990,sommer,Grünland,swir1,494589,4.6,4.7,1.0,1.9
+1990,sommer,Grünland,swir2,494589,6.6,11.4,4.6,2.6
+1990,sommer,Wald,blue,793844,52.5,31.1,-0.9,-3.8
+1990,sommer,Wald,green,793844,13.0,21.2,0.3,0.9
+1990,sommer,Wald,red,793844,32.0,45.7,0.1,-2.2
+1990,sommer,Wald,nir,793844,-12.0,-6.1,-5.5,-2.4
+1990,sommer,Wald,swir1,793844,-3.7,12.0,3.7,-2.9
+1990,sommer,Wald,swir2,793844,-5.3,22.4,2.9,-3.6
+1990,sommer,Sonstiges,blue,510671,46.5,24.6,2.2,-0.3
+1990,sommer,Sonstiges,green,510671,22.5,12.2,2.0,6.8
+1990,sommer,Sonstiges,red,510671,18.1,12.0,0.5,4.9
+1990,sommer,Sonstiges,nir,510671,4.3,13.1,10.7,8.3
+1990,sommer,Sonstiges,swir1,510671,-3.4,-0.5,-4.9,-2.4
+1990,sommer,Sonstiges,swir2,510671,-1.9,0.2,-4.7,-4.8
+1990,sommer,Acker/Sonderk.,blue,17226,31.5,12.4,1.1,-5.6
+1990,sommer,Acker/Sonderk.,green,17226,17.7,16.1,6.3,-2.6
+1990,sommer,Acker/Sonderk.,red,17226,38.4,42.4,13.0,-11.8
+1990,sommer,Acker/Sonderk.,nir,17226,8.0,2.0,9.8,7.5
+1990,sommer,Acker/Sonderk.,swir1,17226,13.7,16.6,12.1,0.4
+1990,sommer,Acker/Sonderk.,swir2,17226,8.1,20.5,10.9,-6.6
+1990,sommer,"Schnee (NDSI>0,4)",blue,315877,286.8,227.9,0.0,30.5
+1990,sommer,"Schnee (NDSI>0,4)",green,315877,52.6,32.5,0.0,26.4
+1990,sommer,"Schnee (NDSI>0,4)",red,315877,50.4,38.1,0.0,27.7
+1990,sommer,"Schnee (NDSI>0,4)",nir,315877,57.8,48.6,0.0,42.4
+1990,sommer,"Schnee (NDSI>0,4)",swir1,315877,49.4,188.4,0.0,58.5
+1990,sommer,"Schnee (NDSI>0,4)",swir2,315877,6.5,109.1,0.0,64.1
+2000,sommer,Siedlung,blue,23164,15.2,-1.8,-8.9,-2.4
+2000,sommer,Siedlung,green,23164,3.6,-1.0,-2.9,0.1
+2000,sommer,Siedlung,red,23164,2.0,-0.1,-7.5,-1.6
+2000,sommer,Siedlung,nir,23164,11.8,10.2,10.5,1.8
+2000,sommer,Siedlung,swir1,23164,2.0,4.1,4.0,-0.3
+2000,sommer,Siedlung,swir2,23164,-3.4,0.6,0.1,-2.7
+2000,sommer,Grünland,blue,627848,13.6,-3.0,-4.9,5.5
+2000,sommer,Grünland,green,627848,1.4,-2.0,-2.9,4.1
+2000,sommer,Grünland,red,627848,8.6,8.1,-0.8,5.0
+2000,sommer,Grünland,nir,627848,-3.1,-6.3,-4.5,-0.9
+2000,sommer,Grünland,swir1,627848,2.0,2.3,3.3,1.3
+2000,sommer,Grünland,swir2,627848,1.7,6.6,5.5,2.3
+2000,sommer,Wald,blue,797401,32.7,14.3,-0.9,-3.7
+2000,sommer,Wald,green,797401,0.7,10.6,-0.3,0.6
+2000,sommer,Wald,red,797401,9.2,24.8,-0.6,-2.6
+2000,sommer,Wald,nir,797401,-7.9,-2.7,-7.3,-2.3
+2000,sommer,Wald,swir1,797401,-2.7,12.7,4.5,-2.9
+2000,sommer,Wald,swir2,797401,-4.5,22.8,2.2,-3.8
+2000,sommer,Sonstiges,blue,516945,69.6,44.2,2.8,0.3
+2000,sommer,Sonstiges,green,516945,31.6,19.8,2.3,7.0
+2000,sommer,Sonstiges,red,516945,29.2,22.0,0.3,5.3
+2000,sommer,Sonstiges,nir,516945,16.9,23.1,7.3,8.8
+2000,sommer,Sonstiges,swir1,516945,-11.8,-8.2,-10.6,-2.3
+2000,sommer,Sonstiges,swir2,516945,-10.3,-7.5,-8.6,-4.3
+2000,sommer,Acker/Sonderk.,blue,22261,7.6,-7.9,-8.4,-2.5
+2000,sommer,Acker/Sonderk.,green,22261,3.1,3.4,-0.7,-1.5
+2000,sommer,Acker/Sonderk.,red,22261,9.4,15.5,1.4,-9.0
+2000,sommer,Acker/Sonderk.,nir,22261,10.9,4.5,6.8,7.1
+2000,sommer,Acker/Sonderk.,swir1,22261,9.0,12.2,11.7,1.5
+2000,sommer,Acker/Sonderk.,swir2,22261,0.8,13.1,6.0,-4.8
+2000,sommer,"Schnee (NDSI>0,4)",blue,404427,540.6,443.0,80.3,30.5
+2000,sommer,"Schnee (NDSI>0,4)",green,404427,64.6,42.6,0.0,26.4
+2000,sommer,"Schnee (NDSI>0,4)",red,404427,70.3,56.1,0.0,27.7
+2000,sommer,"Schnee (NDSI>0,4)",nir,404427,70.3,59.2,0.0,42.4
+2000,sommer,"Schnee (NDSI>0,4)",swir1,404427,81.7,217.3,0.0,58.5
+2000,sommer,"Schnee (NDSI>0,4)",swir2,404427,49.7,148.2,0.0,64.1
+2010,sommer,Siedlung,blue,22809,28.1,9.2,1.6,-2.6
+2010,sommer,Siedlung,green,22809,13.6,7.3,5.5,0.2
+2010,sommer,Siedlung,red,22809,11.0,7.9,3.5,-1.1
+2010,sommer,Siedlung,nir,22809,3.0,3.0,10.8,1.6
+2010,sommer,Siedlung,swir1,22809,-0.8,1.6,-0.7,-0.3
+2010,sommer,Siedlung,swir2,22809,-2.6,1.3,-1.2,-2.7
+2010,sommer,Grünland,blue,463233,23.9,5.8,-1.6,5.2
+2010,sommer,Grünland,green,463233,7.4,3.5,-0.2,3.8
+2010,sommer,Grünland,red,463233,17.2,16.7,3.5,4.0
+2010,sommer,Grünland,nir,463233,-5.3,-8.3,-0.6,-0.4
+2010,sommer,Grünland,swir1,463233,2.1,2.7,1.4,1.4
+2010,sommer,Grünland,swir2,463233,0.1,6.0,2.4,1.6
+2010,sommer,Wald,blue,787832,64.0,40.8,-0.6,-3.7
+2010,sommer,Wald,green,787832,19.7,26.8,0.2,0.6
+2010,sommer,Wald,red,787832,41.5,54.0,0.0,-2.1
+2010,sommer,Wald,nir,787832,-10.4,-4.8,-1.9,-2.4
+2010,sommer,Wald,swir1,787832,-2.1,13.4,1.7,-3.0
+2010,sommer,Wald,swir2,787832,-3.5,23.9,1.1,-3.8
+2010,sommer,Sonstiges,blue,495935,25.7,7.0,2.4,1.2
+2010,sommer,Sonstiges,green,495935,7.3,-1.1,1.3,8.3
+2010,sommer,Sonstiges,red,495935,2.6,-2.2,0.6,6.6
+2010,sommer,Sonstiges,nir,495935,-4.3,5.6,4.9,10.0
+2010,sommer,Sonstiges,swir1,495935,-3.2,-0.2,-2.9,-1.9
+2010,sommer,Sonstiges,swir2,495935,-2.5,-0.4,-1.5,-4.3
+2010,sommer,Acker/Sonderk.,blue,21244,20.3,2.9,-8.1,-2.9
+2010,sommer,Acker/Sonderk.,green,21244,8.5,8.1,-1.4,-1.6
+2010,sommer,Acker/Sonderk.,red,21244,24.1,29.0,0.9,-9.6
+2010,sommer,Acker/Sonderk.,nir,21244,0.9,-4.0,4.0,7.1
+2010,sommer,Acker/Sonderk.,swir1,21244,2.1,6.1,2.9,1.2
+2010,sommer,Acker/Sonderk.,swir2,21244,-3.6,9.3,0.3,-5.2
+2010,sommer,"Schnee (NDSI>0,4)",blue,226292,45.6,23.5,0.0,30.5
+2010,sommer,"Schnee (NDSI>0,4)",green,226292,36.2,18.6,0.0,26.4
+2010,sommer,"Schnee (NDSI>0,4)",red,226292,33.3,22.6,0.0,27.7
+2010,sommer,"Schnee (NDSI>0,4)",nir,226292,37.3,31.2,0.0,42.4
+2010,sommer,"Schnee (NDSI>0,4)",swir1,226292,38.4,178.6,0.0,58.5
+2010,sommer,"Schnee (NDSI>0,4)",swir2,226292,0.0,103.1,0.0,64.1
+1990,winter,Siedlung,blue,9494,90.6,62.1,-5.9,8.0
+1990,winter,Siedlung,green,9494,50.0,38.1,-9.3,8.8
+1990,winter,Siedlung,red,9494,44.8,37.6,-9.3,10.3
+1990,winter,Siedlung,nir,9494,11.7,17.6,11.7,4.1
+1990,winter,Siedlung,swir1,9494,13.8,15.6,9.3,-4.3
+1990,winter,Siedlung,swir2,9494,10.6,12.2,1.4,-1.9
+1990,winter,Grünland,blue,23732,83.0,55.4,-8.9,21.9
+1990,winter,Grünland,green,23732,54.6,39.4,-8.4,19.0
+1990,winter,Grünland,red,23732,51.0,41.5,-6.0,24.2
+1990,winter,Grünland,nir,23732,0.5,-1.9,-6.6,3.5
+1990,winter,Grünland,swir1,23732,6.8,4.2,-3.9,-4.2
+1990,winter,Grünland,swir2,23732,6.4,5.5,-3.5,-0.8
+1990,winter,Wald,blue,105007,163.3,124.1,5.3,1.3
+1990,winter,Wald,green,105007,82.7,72.9,0.6,3.9
+1990,winter,Wald,red,105007,78.1,73.4,0.9,2.4
+1990,winter,Wald,nir,105007,-1.4,4.6,-1.4,-1.1
+1990,winter,Wald,swir1,105007,-7.1,1.8,-1.1,-12.7
+1990,winter,Wald,swir2,105007,-9.2,2.3,-0.2,-11.0
+1990,winter,Acker/Sonderk.,blue,17113,83.8,56.3,-12.4,10.1
+1990,winter,Acker/Sonderk.,green,17113,58.6,46.0,-4.1,9.3
+1990,winter,Acker/Sonderk.,red,17113,59.2,50.7,0.2,12.3
+1990,winter,Acker/Sonderk.,nir,17113,10.8,10.3,4.1,6.7
+1990,winter,Acker/Sonderk.,swir1,17113,32.5,29.7,18.3,-6.7
+1990,winter,Acker/Sonderk.,swir2,17113,29.3,28.9,16.0,-6.5
+1990,winter,"Schnee (NDSI>0,4)",blue,4586438,62.8,38.0,27.2,0.5
+1990,winter,"Schnee (NDSI>0,4)",green,4586438,-34.0,-43.1,0.0,0.4
+1990,winter,"Schnee (NDSI>0,4)",red,4586438,-34.8,-40.4,0.0,0.6
+1990,winter,"Schnee (NDSI>0,4)",nir,4586438,-29.5,-35.4,0.0,2.0
+1990,winter,"Schnee (NDSI>0,4)",swir1,4586438,83.2,115.2,0.0,13.2
+1990,winter,"Schnee (NDSI>0,4)",swir2,4586438,-1.3,16.8,0.0,9.2
+2000,winter,Siedlung,blue,12155,79.3,52.5,2.9,8.3
+2000,winter,Siedlung,green,12155,45.0,33.6,0.4,8.3
+2000,winter,Siedlung,red,12155,39.7,32.8,1.2,10.3
+2000,winter,Siedlung,nir,12155,9.4,14.9,10.8,4.3
+2000,winter,Siedlung,swir1,12155,2.3,4.9,5.1,-3.7
+2000,winter,Siedlung,swir2,12155,0.1,2.5,0.4,-1.8
+2000,winter,Grünland,blue,28834,71.8,46.0,-5.5,19.9
+2000,winter,Grünland,green,28834,47.1,32.7,-3.8,16.9
+2000,winter,Grünland,red,28834,40.0,31.3,-0.7,20.9
+2000,winter,Grünland,nir,28834,2.7,0.1,-1.4,3.0
+2000,winter,Grünland,swir1,28834,-5.8,-7.6,-2.5,-2.1
+2000,winter,Grünland,swir2,28834,-4.8,-5.4,-2.0,0.8
+2000,winter,Wald,blue,154572,132.1,97.6,10.8,1.2
+2000,winter,Wald,green,154572,69.7,61.4,0.7,4.0
+2000,winter,Wald,red,154572,65.8,61.6,0.2,2.1
+2000,winter,Wald,nir,154572,-2.3,4.0,-1.4,-0.6
+2000,winter,Wald,swir1,154572,-9.2,-1.0,-1.3,-11.3
+2000,winter,Wald,swir2,154572,-10.5,-0.1,-0.9,-9.1
+2000,winter,Sonstiges,blue,1027,63.5,39.0,-7.4,2.0
+2000,winter,Sonstiges,green,1027,40.3,28.1,-4.9,0.1
+2000,winter,Sonstiges,red,1027,31.6,24.5,-4.4,2.5
+2000,winter,Sonstiges,nir,1027,3.6,8.4,4.8,-1.3
+2000,winter,Sonstiges,swir1,1027,5.1,6.0,6.0,-6.5
+2000,winter,Sonstiges,swir2,1027,3.5,4.8,3.8,-5.9
+2000,winter,Acker/Sonderk.,blue,21916,52.0,29.4,-22.6,11.0
+2000,winter,Acker/Sonderk.,green,21916,35.6,26.6,-9.3,9.2
+2000,winter,Acker/Sonderk.,red,21916,35.6,29.5,-4.1,12.9
+2000,winter,Acker/Sonderk.,nir,21916,3.3,3.8,2.0,6.3
+2000,winter,Acker/Sonderk.,swir1,21916,13.4,12.7,14.7,-4.2
+2000,winter,Acker/Sonderk.,swir2,21916,12.8,14.0,13.0,-4.0
+2000,winter,"Schnee (NDSI>0,4)",blue,4526275,62.8,38.0,25.8,0.5
+2000,winter,"Schnee (NDSI>0,4)",green,4526275,-28.3,-38.2,0.0,0.4
+2000,winter,"Schnee (NDSI>0,4)",red,4526275,-28.0,-34.2,0.0,0.6
+2000,winter,"Schnee (NDSI>0,4)",nir,4526275,-26.0,-32.4,0.0,2.0
+2000,winter,"Schnee (NDSI>0,4)",swir1,4526275,43.4,79.7,0.0,13.2
+2000,winter,"Schnee (NDSI>0,4)",swir2,4526275,-19.3,0.4,0.0,9.2
+2010,winter,Siedlung,blue,15057,71.6,45.9,4.5,11.0
+2010,winter,Siedlung,green,15057,35.4,25.4,-1.3,10.3
+2010,winter,Siedlung,red,15057,30.5,24.5,-1.8,11.6
+2010,winter,Siedlung,nir,15057,-0.5,7.0,5.9,5.2
+2010,winter,Siedlung,swir1,15057,8.8,11.3,3.2,-7.8
+2010,winter,Siedlung,swir2,15057,5.7,8.0,-0.5,-5.3
+2010,winter,Grünland,blue,41179,33.4,13.4,-12.6,23.1
+2010,winter,Grünland,green,41179,23.4,12.3,-4.2,19.1
+2010,winter,Grünland,red,41179,25.0,17.5,0.8,22.3
+2010,winter,Grünland,nir,41179,-3.8,-5.4,-2.1,4.6
+2010,winter,Grünland,swir1,41179,18.4,14.3,5.4,-2.7
+2010,winter,Grünland,swir2,41179,15.0,12.7,4.5,0.7
+2010,winter,Wald,blue,195719,124.9,91.6,0.9,7.2
+2010,winter,Wald,green,195719,55.9,49.9,0.3,9.2
+2010,winter,Wald,red,195719,54.1,51.7,0.2,7.1
+2010,winter,Wald,nir,195719,-6.2,0.1,-0.5,1.8
+2010,winter,Wald,swir1,195719,1.6,11.9,0.5,-16.1
+2010,winter,Wald,swir2,195719,-4.1,9.1,1.1,-12.5
+2010,winter,Acker/Sonderk.,blue,21205,75.4,49.2,3.7,11.2
+2010,winter,Acker/Sonderk.,green,21205,46.2,35.5,5.8,9.4
+2010,winter,Acker/Sonderk.,red,21205,43.5,36.6,9.2,13.1
+2010,winter,Acker/Sonderk.,nir,21205,0.3,1.3,4.0,6.6
+2010,winter,Acker/Sonderk.,swir1,21205,22.9,21.2,10.3,-4.6
+2010,winter,Acker/Sonderk.,swir2,21205,19.6,20.2,10.0,-4.4
+2010,winter,"Schnee (NDSI>0,4)",blue,4148370,-37.4,-46.9,0.0,0.5
+2010,winter,"Schnee (NDSI>0,4)",green,4148370,-35.8,-44.6,0.0,0.4
+2010,winter,"Schnee (NDSI>0,4)",red,4148370,-37.3,-42.7,0.0,0.6
+2010,winter,"Schnee (NDSI>0,4)",nir,4148370,-34.5,-39.6,0.0,2.0
+2010,winter,"Schnee (NDSI>0,4)",swir1,4148370,54.4,89.5,0.0,13.2
+2010,winter,"Schnee (NDSI>0,4)",swir2,4148370,-16.6,2.9,0.0,9.2

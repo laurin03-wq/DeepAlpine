@@ -19,6 +19,20 @@ Mittlere Abweichung vom OLI-Mittel 2018/2025 auf stabilen Flächen (Median je Kl
 
 Nach der Angleichung liegen die alten Bilder etwa so nah an OLI wie OLI 2018 an OLI 2025, also im Rahmen der natürlichen Schwankung zwischen zwei Jahren.
 
+## Korrektur 2026-12-13
+
+In den Winterbildern 1990, 2000 und 2010 fehlten Pixel, die im Rohbild gültig sind: Skript 05 behielt nur Pixel, bei denen alle sechs Bänder über 0 liegen. Schneepixel mit leicht negativen Werten (meist SWIR2) wurden so zu „keine Daten“. Jetzt gilt ein Pixel nur noch als leer, wenn alle Bänder 0 sind (`gueltig = (alt != 0).any(0)`); Ergebnisse unter 1 werden wie bisher auf 1 gesetzt. Alle sechs Bilder sind neu gerechnet, die alten liegen auf dem Uni-Rechner in `landsat_angeglichen/alt/2026-12-12/`, die alten Prüftabellen in `angleichung/alt/2026-12-12/`.
+
+| Winterbild | zusätzliche Lücken im Gebiet, vorher | nachher | Abweichung auf stabilen Flächen, vorher | nachher |
+|---|---|---|---|---|
+| 1990 | 2,0 % | 0,0 % | 6,2 % | 6,2 % |
+| 2000 | 1,1 % | 0,0 % | 5,0 % | 5,0 % |
+| 2010 | 2,8 % | 0,0 % | 3,9 % | 3,9 % |
+
+Im Sommer waren höchstens 0,02 % betroffen, auch dort sind es jetzt 0 %; die Abweichungen (5,2 / 4,6 / 2,3 %) sind unverändert. Dieselbe Regel gilt jetzt in `06_kacheln.py` bei der Normierung.
+
+**Noch offen:** Die OLI-Referenz für Schnee (`schnee_ref`, Zeile 102) wird weiter mit der alten Regel (alle Bänder > 0) ausgewählt. Dadurch fehlen im Winter etwa 23 % der OLI-Schneepixel, vor allem dunkle, und angeglichener Schnee wird zu hell: Median Rot 9.383, bei allen OLI-Schneepixeln 7.483 (Reflexion × 10000). Die Prüftabelle zeigt das nicht, weil sie dieselbe Auswahl benutzt. Ein Test mit der neuen Regel auch in Zeile 102 trifft den Median (7.483), die stabilen Flächen ändern sich dabei um höchstens 0,1 Prozentpunkte.
+
 ## Warum nicht die Roy-Koeffizienten?
 
 Roy et al. (2016, Remote Sensing of Environment 185: 57–70, Tab. 2) geben feste Umrechnungen ETM+ → OLI an. Google rät inzwischen davon ab, sie auf Collection-2-Oberflächenreflexion anzuwenden (unsere Daten sind Collection 2): Das Verfahren sei für diese Daten „outdated and not recommended or necessary“ (Earth-Engine-Tutorial „Landsat ETM+ to OLI Harmonization“). Unser Test bestätigt das: Roy verbessert kaum (siehe Tabelle) und verschiebt z. B. Wald-SWIR um +13 bis +25 %. Die rohen TM-Bilder sind vor allem im Sichtbaren deutlich heller (Wald blau bis +65 %), im Winter zusätzlich über Schnee gesättigt.
