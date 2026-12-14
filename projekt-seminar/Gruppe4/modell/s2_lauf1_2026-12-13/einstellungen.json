@@ -1,0 +1,27 @@
+{
+ "kacheln": "/mnt/data1/G4_Landnutzung/03_kacheln",
+ "sensor": "s2",
+ "aus": "/mnt/data1/G4_Landnutzung/04_modelle/s2_lauf1",
+ "train_jahr": 2025,
+ "epochen": 60,
+ "batch": 16,
+ "lr": 0.001,
+ "basis": 32,
+ "helligkeit": 0.0,
+ "geduld": 15,
+ "workers": 4,
+ "seed": 42,
+ "max_kacheln": 0,
+ "geraet": "cpu",
+ "kanaele": 20,
+ "n_train": 3222,
+ "n_val": 244,
+ "klassengewichte": {
+  "Piste/Planierung": 2.15,
+  "Siedlung/Verkehr": 1.36,
+  "Grünland": 0.31,
+  "Wald/Gebüsch": 0.3,
+  "Sonstiges": 0.29,
+  "Acker/Sonderkulturen": 1.6
+ }
+}
