@@ -10,14 +10,35 @@ Mittlere Abweichung vom OLI-Mittel 2018/2025 auf stabilen Flächen (Median je Kl
 
 | Jahreszeit | Stichjahr | roh | Roy et al. 2016 | angeglichen | zum Vergleich: OLI 2018 gegen 2025 |
 |---|---|---|---|---|---|
-| Sommer | 1990 | 15,1 % | 12,9 % | 5,2 % | 3,6 % |
-| Sommer | 2000 | 11,2 % | 10,5 % | 4,6 % | 3,3 % |
+| Sommer | 1990 | 15,1 % | 12,9 % | 5,1 % | 3,6 % |
+| Sommer | 2000 | 11,2 % | 10,5 % | 4,5 % | 3,3 % |
 | Sommer | 2010 | 12,0 % | 10,4 % | 2,3 % | 3,3 % |
 | Winter | 1990 | 43,3 % | 34,7 % | 6,2 % | 8,1 % |
 | Winter | 2000 | 31,3 % | 23,9 % | 5,0 % | 6,5 % |
 | Winter | 2010 | 30,3 % | 24,0 % | 3,9 % | 9,5 % |
 
 Nach der Angleichung liegen die alten Bilder etwa so nah an OLI wie OLI 2018 an OLI 2025, also im Rahmen der natürlichen Schwankung zwischen zwei Jahren.
+
+## Korrektur 2026-12-13
+
+Zwei Fehler in Skript 05 behoben, alle sechs Bilder neu gerechnet. Stabile Pixel und deren Auswahl sind unverändert.
+
+1. **Leere Pixel (Zeile 99):** In den Winterbildern fehlten Pixel, die im Rohbild gültig sind, weil nur Pixel mit allen sechs Bändern über 0 behalten wurden. Schneepixel mit leicht negativen Werten (meist SWIR2) wurden so zu „keine Daten“. Jetzt gilt ein Pixel nur noch als leer, wenn alle Bänder 0 sind (`gueltig = (alt != 0).any(0)`); Ergebnisse unter 1 werden wie bisher auf 1 gesetzt. Dieselbe Regel gilt in `06_kacheln.py` bei der Normierung.
+2. **Schnee zu hell (Zeile 102):** Die OLI-Referenz für Schnee (`schnee_ref`) ließ aus demselben Grund im Winter etwa 23 % der OLI-Schneepixel weg, vor allem dunkle. Jetzt: `(r != 0).any(0) & (ndsi(r) > 0.4)`.
+
+| Winterbild | zusätzliche Lücken im Gebiet, vorher → nachher | Schnee, Median Rot, vorher → nachher (OLI: 7.483) | Abweichung stabile Flächen, vorher → nachher |
+|---|---|---|---|
+| 1990 | 2,0 % → 0,0 % | 9.383 → 7.483 | 6,2 % → 6,2 % |
+| 2000 | 1,1 % → 0,0 % | 9.383 → 7.483 | 5,0 % → 5,0 % |
+| 2010 | 2,8 % → 0,0 % | 9.383 → 7.483 | 3,9 % → 3,9 % |
+
+(Reflexion × 10000.) Im Sommer waren höchstens 0,02 % der Fläche leer, jetzt 0 %; die Abweichung auf stabilen Flächen beträgt 5,1 / 4,5 / 2,3 % (vorher 5,2 / 4,6 / 2,3 %). Sommerschnee: Median Rot 3.013 → 2.841 (OLI: 2.841).
+
+**Bekannte Einschränkung, Blau über Schnee im Jahr 2000:** Nach der Angleichung ist der Schnee-Median im blauen Band 2000 noch zu hell, im Winter um 44 %, im Sommer um 88 %; in den anderen fünf Bändern beträgt die Abweichung 0 %. Ursache ist die Sättigung von TM/ETM+: 2000 haben 52 % der Schneepixel in Blau den Höchstwert 16022, der Median liegt damit selbst auf einem gesättigten Wert. 1990 und 2010 ist der Anteil auch hoch (33 bis 49 %), aber unter der Hälfte, deshalb zeigt der Median dort keine Abweichung. Gesättigte Pixel enthalten keine Helligkeitsabstufung mehr, die sich zurückrechnen ließe; es gibt deshalb keine weitere Korrektur. Blau über Schnee ist in allen drei alten Stichjahren nur eingeschränkt aussagekräftig.
+
+Die Schneezeilen der Prüftabellen sind mit den älteren Fassungen nicht direkt vergleichbar, weil sich die Referenz geändert hat.
+
+Ältere Bilder auf dem Uni-Rechner: `landsat_angeglichen/alt/2026-12-12/` (Ausgangsfassung) und `landsat_angeglichen/alt/2026-12-13_nodata/` (nur Korrektur 1), Prüftabellen entsprechend in `angleichung/alt/`.
 
 ## Warum nicht die Roy-Koeffizienten?
 

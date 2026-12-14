@@ -96,10 +96,10 @@ def main():
             m = stabil(alt, refs, lab[jahr], [lab[j] for j in NEUE_JAHRE], saison == "winter")
             ref = (refs[0] + refs[1]) / 2
             neu = np.zeros_like(alt)
-            gueltig = (alt > 0).all(0)
+            gueltig = (alt != 0).any(0)
             w_schnee = np.clip((ndsi(alt) - 0.2) / 0.2, 0, 1)
             schnee_alt = gueltig & (ndsi(alt) > 0.4)
-            schnee_ref = [(r > 0).all(0) & (ndsi(r) > 0.4) for r in refs]
+            schnee_ref = [(r != 0).any(0) & (ndsi(r) > 0.4) for r in refs]
             for b in range(6):
                 qa, qr = np.percentile(alt[b][m], P), np.percentile(ref[b][m], P)
                 y, qa = zuordnung(alt[b], qa, qr)
