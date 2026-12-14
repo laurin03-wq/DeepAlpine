@@ -38,6 +38,7 @@ N_AUS = 7                                    # Ausgabekanäle 0..6 (0 wird nie g
 class Kacheln(Dataset):
     def __init__(self, wurzel, tabelle, norm, augment=False, helligkeit=0.0):
         self.wurzel, self.dateien = Path(wurzel), tabelle.datei.tolist()
+        self.n_spektral = len([k for k in norm.get("kanaele", norm["mittel"]) if k not in ("hoehe", "neigung")])
         self.m = np.array(norm["mittel"], "float32")[:, None, None]
         self.s = np.array(norm["std"], "float32")[:, None, None]
         self.augment, self.helligkeit = augment, helligkeit
@@ -50,7 +51,9 @@ class Kacheln(Dataset):
         x, y = d["x"].astype("float32"), d["y"].astype("int64")
         if self.augment:
             if self.helligkeit:  # Helligkeit je Kanal leicht verändern (robuster gegen Sensorunterschiede)
-                x = x * np.random.uniform(1 - self.helligkeit, 1 + self.helligkeit, (x.shape[0], 1, 1)).astype("float32")
+                f = np.ones((x.shape[0], 1, 1), "float32")   # nur Spektralkanäle, nicht das Gelände
+                f[:self.n_spektral] = np.random.uniform(1 - self.helligkeit, 1 + self.helligkeit, (self.n_spektral, 1, 1))
+                x = x * f
             k = np.random.randint(4)
             x, y = np.rot90(x, k, (1, 2)), np.rot90(y, k)
             if np.random.rand() < 0.5:
@@ -127,6 +130,8 @@ def main():
     a.add_argument("--geduld", type=int, default=15, help="Abbruch, wenn Macro-F1 so viele Epochen nicht steigt")
     a.add_argument("--workers", type=int, default=4); a.add_argument("--seed", type=int, default=42)
     a.add_argument("--max-kacheln", type=int, default=0, help="nur für Schnelltests")
+    a.add_argument("--gewicht-exponent", type=float, default=0.5,
+                   help="Klassengewicht = 1/Anteil^Exponent (0,5 = Wurzel; 1 = seltene Klassen wie Pisten stärker)")
     a = a.parse_args()
     torch.manual_seed(a.seed); np.random.seed(a.seed)
     K, aus = Path(a.kacheln), Path(a.aus); aus.mkdir(parents=True, exist_ok=True)
@@ -141,7 +146,7 @@ def main():
         train, val = train.sample(min(a.max_kacheln, len(train)), random_state=a.seed), val.head(a.max_kacheln // 4)
 
     anteil = train[[f"k{k}" for k in range(1, 7)]].mean().values
-    gew = 1 / np.sqrt(np.maximum(anteil, 1e-4)); gew = gew / gew.mean()
+    gew = 1 / np.maximum(anteil, 1e-4) ** a.gewicht_exponent; gew = gew / gew.mean()
     gewichte = torch.tensor([0.0] + gew.tolist(), dtype=torch.float32, device=geraet)
     einst = dict(vars(a), geraet=geraet, helligkeit=hell, kanaele=len(norm["mittel"]),
                  n_train=len(train), n_val=len(val), klassengewichte=dict(zip(KLASSEN, gew.round(2).tolist())))

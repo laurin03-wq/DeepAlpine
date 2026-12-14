@@ -1,0 +1,28 @@
+{
+ "kacheln": "kacheln_gel",
+ "sensor": "landsat",
+ "aus": "modell_gel_e10",
+ "train_jahr": 2025,
+ "epochen": 30,
+ "batch": 16,
+ "lr": 0.001,
+ "basis": 32,
+ "helligkeit": 0.1,
+ "geduld": 10,
+ "workers": 3,
+ "seed": 42,
+ "max_kacheln": 0,
+ "gewicht_exponent": 1.0,
+ "geraet": "cpu",
+ "kanaele": 14,
+ "n_train": 1434,
+ "n_val": 111,
+ "klassengewichte": {
+  "Piste/Planierung": 2.81,
+  "Siedlung/Verkehr": 1.4,
+  "Grünland": 0.06,
+  "Wald/Gebüsch": 0.06,
+  "Sonstiges": 0.05,
+  "Acker/Sonderkulturen": 1.63
+ }
+}

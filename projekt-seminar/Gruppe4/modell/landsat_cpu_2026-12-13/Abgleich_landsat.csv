@@ -1,0 +1,36 @@
+Stichjahr,Klasse,Label_Pixel,precision,recall,f1
+1990,Piste/Planierung,0,0.0,0.0,0.0
+1990,Siedlung/Verkehr,22180,0.44,0.581,0.501
+1990,Grünland,737725,0.638,0.875,0.738
+1990,Wald/Gebüsch,907747,0.927,0.637,0.755
+1990,Sonstiges,984649,0.96,0.943,0.952
+1990,Acker/Sonderkulturen,23476,0.615,0.679,0.645
+1990,GESAMT (f1 = Macro-F1),2675777,,0.815,0.718
+2000,Piste/Planierung,125,0.0,0.048,0.001
+2000,Siedlung/Verkehr,39735,0.533,0.516,0.524
+2000,Grünland,898531,0.708,0.874,0.783
+2000,Wald/Gebüsch,881548,0.928,0.75,0.83
+2000,Sonstiges,1019632,0.94,0.887,0.913
+2000,Acker/Sonderkulturen,26700,0.594,0.729,0.655
+2000,GESAMT (f1 = Macro-F1),2866271,,0.834,0.618
+2010,Piste/Planierung,0,0.0,0.0,0.0
+2010,Siedlung/Verkehr,40153,0.555,0.634,0.592
+2010,Grünland,665620,0.734,0.848,0.787
+2010,Wald/Gebüsch,891319,0.905,0.8,0.849
+2010,Sonstiges,874046,0.983,0.963,0.973
+2010,Acker/Sonderkulturen,29581,0.63,0.789,0.701
+2010,GESAMT (f1 = Macro-F1),2500719,,0.867,0.78
+2018,Piste/Planierung,20248,0.054,0.035,0.042
+2018,Siedlung/Verkehr,40768,0.56,0.779,0.651
+2018,Grünland,908641,0.802,0.824,0.812
+2018,Wald/Gebüsch,979025,0.924,0.866,0.894
+2018,Sonstiges,1067466,0.91,0.938,0.924
+2018,Acker/Sonderkulturen,33701,0.753,0.654,0.7
+2018,GESAMT (f1 = Macro-F1),3049849,,0.869,0.671
+2025,Piste/Planierung,20049,0.195,0.076,0.109
+2025,Siedlung/Verkehr,38768,0.519,0.825,0.637
+2025,Grünland,895791,0.821,0.868,0.844
+2025,Wald/Gebüsch,991007,0.928,0.892,0.91
+2025,Sonstiges,1068437,0.956,0.93,0.943
+2025,Acker/Sonderkulturen,34236,0.646,0.765,0.7
+2025,GESAMT (f1 = Macro-F1),3048288,,0.891,0.69

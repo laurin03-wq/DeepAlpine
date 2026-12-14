@@ -23,6 +23,9 @@ Aufruf (Uni-Rechner, Pfade anpassen):
   python 06_kacheln.py --daten /mnt/data1/G4_Landnutzung/01_roh --aus /mnt/data1/G4_Landnutzung/03_kacheln
   (--daten enthält landsat/, landsat_angeglichen/, sentinel2/, labels/)
   Test an wenigen Blöcken: --nur-bloecke 5
+  Mit Gelände (Skript 09 vorher): --gelaende, dann in einen eigenen Ordner schreiben
+  (z. B. 03_kacheln_gelaende), damit die bisherigen Kacheln erhalten bleiben.
+  Die Gelände-Kanäle (Höhe in m, Neigung in 0,1°) stehen am Ende des Stapels.
 """
 import argparse, json, math
 from pathlib import Path
@@ -66,6 +69,8 @@ def main():
     a.add_argument("--bloecke", default=None, help="Standard: <daten>/labels/Bloecke_5km_Vorschlag.geojson")
     a.add_argument("--sensor", choices=["landsat", "s2", "beide"], default="beide")
     a.add_argument("--nur-bloecke", type=int, default=0, help="nur die ersten N Blöcke (Test)")
+    a.add_argument("--gelaende", action="store_true",
+                   help="Höhe und Hangneigung (Skript 09, <daten>/gelaende/) als 2 Zusatzkanäle anhängen")
     a = a.parse_args()
     D, aus = Path(a.daten), Path(a.aus)
     bl = gpd.read_file(a.bloecke or D / "labels" / "Bloecke_5km_Vorschlag.geojson")
@@ -81,6 +86,9 @@ def main():
         for jahr in cfg["jahre"]:
             quellen = [rasterio.open(bildpfad(D, sensor, jahr, s)) for s in ("sommer", "winter")]
             lab_src = rasterio.open(D / "labels" / f"Label_{jahr}_{cfg['label']}.tif")
+            if a.gelaende:
+                quellen.append(rasterio.open(D / "gelaende" / f"Gelaende_{cfg['label']}.tif"))
+            n_spektral = sum(q.count for q in quellen[:2])
             assert all(q.transform == lab_src.transform and q.shape == lab_src.shape for q in quellen), \
                 f"Gitter von Bild und Label passen nicht ({sensor} {jahr})"
             n_jahr = 0
@@ -89,7 +97,7 @@ def main():
                 x = np.concatenate([q.read(window=w) for q in quellen]).astype("int16")
                 y = lab_src.read(1, window=w)
                 x = np.maximum(x, 0)                         # negative Reflexion (OLI Winter) -> 0
-                y[(x == 0).all(0)] = 0                       # keine Bilddaten -> ignorieren
+                y[(x[:n_spektral] == 0).all(0)] = 0          # keine Bilddaten -> ignorieren
                 schritt = T // 2 if b.split == "training" else T
                 for i, (r, c) in enumerate((r, c) for r in range(0, y.shape[0] - T + 1, schritt)
                                            for c in range(0, y.shape[1] - T + 1, schritt)):
@@ -104,7 +112,7 @@ def main():
                                    **{f"k{k}": round(float(anteile[k]), 4) for k in range(7)}})
                     n_jahr += 1
                     if jahr == 2025 and b.split == "training" and r % T == 0 and c % T == 0:
-                        ok = (xk != 0).any(0)
+                        ok = (xk[:n_spektral] != 0).any(0)
                         v = xk[:, ok].astype("float64")
                         summe = v.sum(1) if summe is None else summe + v.sum(1)
                         summe2 = (v ** 2).sum(1) if summe2 is None else summe2 + (v ** 2).sum(1)
@@ -116,7 +124,8 @@ def main():
             {"mittel": mittel.round(2).tolist(), "std": std.round(2).tolist(), "pixel": int(n_px),
              "kanaele": [f"{s}_{k}" for s in ("sommer", "winter") for k in
                          (["blue", "green", "red", "nir", "swir1", "swir2"] if sensor == "landsat" else
-                          ["B2", "B3", "B4", "B5", "B6", "B7", "B8", "B8A", "B11", "B12"])]}, indent=1))
+                          ["B2", "B3", "B4", "B5", "B6", "B7", "B8", "B8A", "B11", "B12"])]
+                         + (["hoehe", "neigung"] if a.gelaende else [])}, indent=1))
     df = pd.DataFrame(zeilen)
     if (aus / "index.csv").exists():                 # Zeilen der anderen Sensoren behalten
         alt = pd.read_csv(aus / "index.csv")
