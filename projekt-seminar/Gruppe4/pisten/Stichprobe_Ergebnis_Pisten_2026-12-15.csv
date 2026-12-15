@@ -1,0 +1,46 @@
+nr,gruppe,land,skigebiet,name,jahr,lift_sicher,ergebnis,bau_laut_orthofoto,falsches_stichjahr,bemerkung
+1,neu nach 1990,Südtirol,Schnalstal,,2001,0,unklar,,,Gletscher-Skiroute ohne Planierung; liegt in Nordtirol (Hintereisferner)
+2,neu nach 1990,Tirol,Kaunertaler Gletscher,Murmel,1991,1,bestätigt,1974–2003,,nur auf 1974–2003 eingrenzbar
+3,neu nach 1990,Tirol,Kaunertaler Gletscher,Kanonenrohr,1991,1,bestätigt,1974–2003,,nur auf 1974–2003 eingrenzbar
+4,neu nach 1990,Tirol,Sölden,24,1998,1,bestätigt,1974–2003,,
+5,neu nach 1990,Südtirol,Schnalstal,Teufelsegg 2,2001,0,bestätigt,1999–2003,,eng eingegrenzt
+6,neu nach 1990,Tirol,Sölden,25,1999,1,bestätigt,1974–2003,,
+7,neu nach 1990,Tirol,Kaunertaler Gletscher,Vronitunnel,2025,0,Piste älter,2010–2015,2018,"rekonstruiert 2025, im Orthofoto schon 2015"
+8,neu nach 1990,Tirol,Nauders am Reschenpass,Skiweg nach Nauders,2005,1,unklar,,,Skiweg auf bestehendem Weg
+9,neu nach 1990,Tirol,Rifflsee,Grubenkopf,1996,1,bestätigt,1974–2003,,
+10,neu nach 1990,Südtirol,Schnalstal,Transhumanz,2002,0,unklar,,,Skiroute
+11,neu nach 1990,Tirol,Kaunertaler Gletscher,Weissseegenuss,1997,1,unklar,,,Gletscherpiste
+12,neu nach 1990,Tirol,Rifflsee,Hochalpine Skiabfahrt Grubenkar,1996,1,unklar,,,"hochalpine Skiabfahrt, nicht präpariert"
+13,neu nach 1990,Tirol,Rifflsee,Grubengrat,1996,1,bestätigt,1974–2003,,
+14,neu nach 1990,Tirol,Sölden,24,1998,1,bestätigt,1974–2003,,
+15,neu nach 1990,Tirol,Obergurgl-Hochgurgl,,1997,1,bestätigt,1974–2003,,
+16,neu nach 1990,Südtirol,Schnalstal,Hintereis 2,1991,1,unklar,,,Gletscher; Planierung erst 2023 deutlich
+17,neu nach 1990,Tirol,Sölden,25,1999,1,bestätigt,1974–2003,,
+18,neu nach 1990,Tirol,Hochoetz,Wetterkreuz Couloir,2011,0,unklar,,,"Couloir, nicht präpariert"
+19,neu nach 1990,Tirol,Hochoetz,Balbach-Ochsengarten,1998,1,Piste jünger,2017–2020,"2000, 2010, 2018","rekonstruiert 1998, Waldschneise erst 2020"
+20,neu nach 1990,Tirol,Hochoetz,Skiroute 4,2011,0,unklar,,,Skiroute über Geröll
+21,neu nach 1990,Tirol,Obergurgl-Hochgurgl,,1997,1,bestätigt,1974–2003,,
+22,neu nach 1990,Tirol,Nauders am Reschenpass,,2005,1,unklar,,,"Wiese, Piste nicht abgrenzbar"
+23,neu nach 1990,Tirol,Hochoetz,Wetterkreuzbahn,2011,0,bestätigt,2010–2015,,
+24,neu nach 1990,Tirol,Fendels,Südabfahrt,1997,1,unklar,,,"Forstweg, schon 1970–74 vorhanden"
+25,neu nach 1990,Tirol,Rifflsee,Almrosen,2004,0,Piste älter,vor 2003,evtl. 2000,"rekonstruiert 2004, im Orthofoto schon 2003; Stichjahr 2000 nur betroffen, falls vor 2000 gebaut"
+26,schon 1990,Tirol,Fendels,Plangger black,1976,1,unklar,,,"Altbild 1970–74 vor Liftbau, Stand 1990 nicht prüfbar"
+27,schon 1990,Tirol,Fendels,,1976,1,unklar,,,Altbild vor Liftbau
+28,schon 1990,Tirol,Hochoetz,,1975,1,unklar,,,Altbild vor Liftbau
+29,schon 1990,Tirol,Hochoetz,,1975,1,unklar,,,Altbild vor Liftbau
+30,schon 1990,Tirol,Hochzeiger,Kanonenrohr,1989,1,unklar,,,Altbild vor Liftbau
+31,schon 1990,Tirol,Hochzeiger,Skiroute A,1989,1,unklar,,,Skiroute
+32,schon 1990,Tirol,Kaunertaler Gletscher,15,1980,1,unklar,,,Gletscherpiste
+33,schon 1990,Tirol,Kaunertaler Gletscher,16 Karles-Expert,1980,1,unklar,,,Gletscherpiste
+34,schon 1990,Tirol,Nauders am Reschenpass,Martannesabfahrt,1974,1,bestätigt,vor 1990,,direkter Nachweis im Südtiroler Orthofoto 1989/90
+35,schon 1990,Tirol,Nauders am Reschenpass,Zirmabfahrt West,1974,1,unklar,,,Flugjahr vs. Liftjahr 1974 nicht eindeutig
+36,schon 1990,Tirol,Obergurgl-Hochgurgl,Verbindung Mahdstudllift,1954,1,unklar,,,Wiese
+37,schon 1990,Tirol,Obergurgl-Hochgurgl,,1972,1,unklar,,,nicht erkennbar
+38,schon 1990,Südtirol,Pfelders Ski Resort,,1980,0,unklar,,,"Talboden, nicht unterscheidbar"
+39,schon 1990,Südtirol,Pfelders Ski Resort,,1980,0,bestätigt,vor 1985,,direkter Nachweis 1982/85
+40,schon 1990,Tirol,Pitztaler Gletscher,,1983,0,unklar,,,Gletscherpiste
+41,schon 1990,Tirol,Pitztaler Gletscher,,1983,0,unklar,,,Altbild vor Liftbau
+42,schon 1990,Tirol,Rifflsee,Hirschtal,1970,1,unklar,,,Altbild unklar
+43,schon 1990,Tirol,Rifflsee,,1970,1,unklar,,,Flugjahr vs. Liftjahr 1970 nicht eindeutig
+44,schon 1990,Südtirol,Schnalstal,G1,1974,1,bestätigt,vor 1985,,direkter Nachweis 1982/85
+45,schon 1990,Südtirol,Schnalstal,S2 Gletschersee 2,1977,1,unklar,,,Gletscherpiste

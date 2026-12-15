@@ -1,0 +1,108 @@
+nr,jahrgang,piste_sichtbar,bemerkung
+1,1970-1974,nein,"Gletscher (Hintereisferner), keine Anlage"
+1,2003,unklar,"Gletscher-Skiroute ohne Planierung; Piste liegt in Nordtirol, nicht im Schnalstal"
+1,2023,unklar,"Gletscher, keine Planierung erkennbar"
+2,1970-1974,nein,"Wiese/Geroell, Strasse noch schmal"
+2,2003,ja,planiertes Band neben der Gletscherstrasse
+3,1970-1974,nein,Wiese/Geroell
+3,2003,ja,planiertes Band neben der Strasse
+4,1970-1974,nein,Gletschervorfeld unberuehrt
+4,2003,ja,deutlich planiert
+5,1999,nein,Hang ohne Planierung
+5,2003,ja,planiertes Band (SW)
+6,1970-1974,nein,unberuehrt
+6,2003,ja,planiert
+7,2003,nein,"Strasse und Tunnelportal vorhanden, keine Piste"
+7,2010,nein,noch keine Piste erkennbar
+7,2015,ja,planiertes Band
+7,2020,ja,planiertes Band
+7,2023,ja,planiertes Band; kein Orthofoto ab 2025
+8,2003,unklar,"Skiweg auf bestehendem Weg/Wiese, nicht unterscheidbar"
+8,2007,unklar,wie 2003
+9,1970-1974,nein,unberuehrt
+9,2003,ja,planiert
+10,1999,unklar,"Skiroute, keine Bauspur"
+10,2003,unklar,"Skiroute (SW), keine Bauspur"
+11,1970-1974,nein,Gletscher
+11,2003,unklar,"Gletscher; Liftspur daneben, Planierung nur am oberen Ende"
+12,1970-1974,nein,Hochgebirge
+12,2003,nein,"hochalpine Skiabfahrt, nicht praepariert"
+12,2023,nein,wie 2003
+13,1970-1974,nein,unberuehrt
+13,2003,ja,planiert
+14,1970-1974,nein,unberuehrt
+14,2003,ja,planiert
+15,1970-1974,nein,unberuehrt
+15,2003,ja,planiert
+16,1982-1985,nein,Gletscher
+16,1992-1997,unklar,schwache Spur (SW)
+16,2023,ja,teilweise planiertes Band
+17,1970-1974,nein,unberuehrt
+17,2003,ja,planiert
+18,2010,nein,"Couloir, Fels/Geroell"
+18,2015,nein,Couloir; neue Bergstation sichtbar
+18,2023,nein,"Couloir, nicht praepariert"
+19,1970-1974,nein,geschlossener Wald
+19,2001,nein,geschlossener Wald
+19,2005,nein,geschlossener Wald
+19,2010,nein,geschlossener Wald
+19,2015,nein,geschlossener Wald
+19,2017,nein,geschlossener Wald
+19,2020,ja,frische Waldschneise mit Planierung (Baustelle)
+19,2023,ja,Waldschneise mit Schneezaeunen
+20,2010,nein,Skiroute ueber Geroell
+20,2015,nein,Skiroute ueber Geroell
+20,2023,nein,Skiroute ueber Geroell
+21,1970-1974,nein,unberuehrt
+21,2003,ja,planiert
+22,1970-1974,nein,Wiese
+22,2003,unklar,Wiese; evtl. Liftstuetzen schon vorhanden
+22,2007,unklar,"Wiese, Piste nicht abgrenzbar"
+23,2010,nein,keine Trasse
+23,2015,ja,"planierte Trasse, Talstation"
+24,1970-1974,unklar,Forstweg bereits auf der Linie
+24,2003,unklar,"Schatten/Wald, Forstweg"
+24,2023,unklar,"Forstweg, teils sichtbar; keine eigene Piste"
+25,1970-1974,unklar,schwache Spur
+25,2003,ja,helles planiertes Band
+25,2009,ja,planiert
+26,1970-1974,nein,Aufnahme vor Liftbau 1976
+26,2003,ja,Piste sichtbar
+27,1970-1974,nein,Aufnahme vor Liftbau 1976
+27,2003,ja,Piste sichtbar
+28,1970-1974,nein,Aufnahme vor Liftbau 1975
+28,2001,ja,Piste sichtbar
+29,1970-1974,nein,Aufnahme vor Liftbau 1975
+29,2001,ja,Piste sichtbar
+30,1970-1974,nein,Aufnahme vor Liftbau 1989
+30,2001,ja,Piste sichtbar
+31,1970-1974,nein,Skiroute
+31,2001,nein,"Skiroute, keine Bauspur"
+32,1970-1974,nein,Gletscher
+32,2003,unklar,Gletscher
+33,1970-1974,nein,Gletscher
+33,2003,unklar,Gletscher
+34,1989-1990,ja,Schneise im Wald wie 2003
+34,2003,ja,Schneise im Wald
+35,1970-1974,unklar,Flug 1970-74 vs. Lift 1974 nicht eindeutig
+35,2003,ja,Piste sichtbar
+36,1970-1974,unklar,"Wiese, nicht unterscheidbar"
+36,2003,unklar,"Wiese, nicht unterscheidbar"
+37,1970-1974,nein,nicht erkennbar
+37,2003,unklar,nicht erkennbar
+38,1989-1990,unklar,"Talboden am Bach, nicht unterscheidbar"
+38,1992-1997,unklar,"Talboden, nicht unterscheidbar"
+39,1982-1985,ja,oberer Abschnitt planierte Trasse
+39,1992-1997,ja,planiert
+40,1970-1974,nein,Gletscher
+40,2003,unklar,Gletscher
+41,1970-1974,nein,Aufnahme vor Liftbau 1983
+41,2003,ja,Piste sichtbar
+42,1970-1974,unklar,"schwach, nicht eindeutig"
+42,2003,ja,Piste sichtbar
+43,1970-1974,nein,im Umriss nichts; Flug 1970-74 vs. Lift 1970 nicht eindeutig; Strasse daneben
+43,2003,ja,Piste sichtbar
+44,1982-1985,ja,planierter Hang mit Liftspuren
+44,1992-1997,ja,planiert
+45,1982-1985,unklar,Gletscher
+45,1992-1997,unklar,Gletscher
