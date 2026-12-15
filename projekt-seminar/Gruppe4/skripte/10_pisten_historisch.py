@@ -147,7 +147,7 @@ def main():
             else:
                 w = berg.loc[lifte.distance(top).idxmin()]
                 info[i]["skigebiet"], info[i]["lift"] = w.skigebiet, w.lift
-    zeilen =[dict(osm_id=p.osm_id, name=p.get("name") or p.get("piste:name"),
+    zeilen = [dict(osm_id=p.osm_id, name=p.get("name") or p.get("piste:name"),
                    flaeche=p.geometry.geom_type.endswith("Polygon"), **info[i], geometry=p.geometry)
               for i, p in pisten.iterrows()]
     pj = gpd.GeoDataFrame(zeilen, crs=crs)
