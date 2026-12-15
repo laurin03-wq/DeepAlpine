@@ -1,0 +1,7 @@
+,Vorhersage Piste/Planierung,Vorhersage Siedlung/Verkehr,Vorhersage Grünland,Vorhersage Wald/Gebüsch,Vorhersage Sonstiges,Vorhersage Acker/Sonderkulturen
+Label Piste/Planierung,0,0,0,0,0,0
+Label Siedlung/Verkehr,9,3850,290,104,152,608
+Label Grünland,554,2037,64753,17205,2114,2217
+Label Wald/Gebüsch,62,984,10839,99603,423,550
+Label Sonstiges,7627,445,3380,3461,95515,0
+Label Acker/Sonderkulturen,0,434,78,509,63,6793
