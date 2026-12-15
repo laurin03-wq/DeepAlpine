@@ -1,0 +1,188 @@
+osm_id,skigebiet,name,art,laenge_m,erstes_jahr,quelle,sicher,fuer_pisten
+way/138021840,Fendels,Tellerlift,platter,196,2001,lift-world.info,1,1
+way/138021839,Fendels,Zinggelift,t-bar,472,1997,lift-world.info,1,1
+way/94189939,Fendels,Hammerlift,t-bar,727,1966,lift-world.info,1,1
+way/92795360,Fendels,Planggerlift,t-bar,1025,1976,lift-world.info,1,1
+way/60522832,Fendels,Sattelbodenbahn,chair_lift,1400,1980,lift-world.info,0,1
+way/60522834,Fendels,Fendels-Ried-Bahn,gondola,1571,1997,lift-world.info,1,1
+way/737131804,Galtwiesenlift,Galtwiesenlift,t-bar,436,1980,Annahme,0,1
+way/655628223,Hochoetz,WidiLift,rope_tow,111,2023,lift-world.info,1,1
+way/201629810,Hochoetz,Ötzilift,platter,161,2002,lift-world.info,1,1
+way/201629811,Hochoetz,Weselelift,platter,184,2004,lift-world.info,1,1
+way/201629812,Hochoetz,Balbach Wiesenlift,platter,263,1965,lift-world.info,1,1
+way/30816525,Hochoetz,Zirbenlift,platter,273,1998,lift-world.info,1,1
+way/30816521,Hochoetz,Mohrenkopf,chair_lift,615,1998,lift-world.info,1,1
+way/30816523,Hochoetz,Brunnenkopf,chair_lift,640,1975,lift-world.info,1,1
+way/30816451,Hochoetz,Kühtaile,chair_lift,692,1975,lift-world.info,1,1
+way/30816522,Hochoetz,Balbach,chair_lift,910,1998,lift-world.info,1,1
+way/150275370,Hochoetz,Wetterkreuzbahn,chair_lift,1014,2011,lift-world.info,0,1
+way/93716244,Hochoetz,Acherkogel Sektion II,chair_lift,1251,1975,lift-world.info,1,1
+way/30816450,Hochoetz,Ochsengartenbahn,gondola,1610,1999,lift-world.info,1,1
+way/27755623,Hochoetz,Acherkogelbahn,gondola,2566,1975,lift-world.info,1,1
+way/350475191,Hochzeiger,Hahntennenlift,platter,199,1995,lift-world.info,1,1
+way/214442903,Hochzeiger,Wiesenlift,platter,241,2002,lift-world.info,1,1
+way/47983300,Hochzeiger,Lisslift,platter,396,1984,lift-world.info,1,1
+way/47983301,Hochzeiger,Zollberglift,t-bar,673,1982,lift-world.info,1,1
+way/39850469,Hochzeiger,Doppelsesselbahn Sechszeiger,chair_lift,934,1967,lift-world.info,0,1
+way/47983277,Hochzeiger,Zirbenbahn,chair_lift,957,1986,lift-world.info,0,1
+way/971311658,Hochzeiger,Hochzeiger 2.5,chair_lift,1217,1989,lift-world.info,1,1
+way/47983263,Hochzeiger,Panoramabahn,chair_lift,1309,1973,lift-world.info,0,1
+way/39841989,Hochzeiger,Hochzeigerbahn,gondola,1664,1965,lift-world.info,1,1
+way/44800652,Kaunertaler Gletscher,Fernerlift,t-bar,576,1997,Firmengeschichte Kaunertaler Gletscher,0,1
+way/1512990096,Kaunertaler Gletscher,Sonnenlift,drag_lift,594,2025,lift-world.info,0,1
+way/44800654,Kaunertaler Gletscher,Nörderjoch I,t-bar,1019,1989,Firmengeschichte Kaunertaler Gletscher,1,1
+way/1526165266,Kaunertaler Gletscher,Ochsenalmbahn 1,chair_lift,1244,1994,Firmengeschichte Kaunertaler Gletscher,1,1
+way/44800656,Kaunertaler Gletscher,Ochsenalmbahn 2,chair_lift,1274,1991,Firmengeschichte Kaunertaler Gletscher,1,1
+way/60925598,Kaunertaler Gletscher,Karlesjochbahn,gondola,1600,1980,Firmengeschichte Kaunertaler Gletscher,1,1
+way/740374955,Kaunertaler Gletscher,Falginjochbahn,cable_car,1849,1997,Firmengeschichte Kaunertaler Gletscher,1,1
+way/954007493,Kaunertaler Gletscher,Weißseejochbahn,gondola,2034,1980,Firmengeschichte Kaunertaler Gletscher,1,1
+way/136207694,Nauders am Reschenpass,Tallift,platter,407,2005,lift-world.info,1,1
+way/136491885,Nauders am Reschenpass,Ganderbildlift,t-bar,408,1982,lift-world.info,1,1
+way/156255222,Nauders am Reschenpass,Panoramalift,t-bar,418,1989,lift-world.info,1,1
+way/947198514,Nauders am Reschenpass,Goldseebahn,chair_lift,882,1974,lift-world.info,1,1
+way/66906864,Nauders am Reschenpass,Mutzkopf,chair_lift,905,1951,lift-world.info,1,1
+way/50998013,Nauders am Reschenpass,Almlift,t-bar,1078,1978,lift-world.info,1,1
+way/50998012,Nauders am Reschenpass,Zirmbahn,chair_lift,1137,1974,lift-world.info,1,1
+way/50998068,Nauders am Reschenpass,Gaislochbahn,chair_lift,1170,1985,lift-world.info,0,1
+way/136207693,Nauders am Reschenpass,Lärchenhanglift II,chair_lift,1369,1986,lift-world.info,0,1
+way/136207691,Nauders am Reschenpass,Lärchenhanglift I,chair_lift,1549,1986,lift-world.info,1,1
+way/50999750,Nauders am Reschenpass,Tscheyeckbahn,chair_lift,2115,1975,lift-world.info,0,1
+way/60825907,Nauders am Reschenpass,Bergkastelbahn,gondola,2749,1974,lift-world.info,1,1
+way/1578282561,Obergurgl-Hochgurgl,,rope_tow,100,1980,Annahme,0,1
+way/348443231,Obergurgl-Hochgurgl,Mahdstuhllift,platter,198,1965,lift-world.info,0,1
+way/23431394,Obergurgl-Hochgurgl,Wiesenlift,platter,210,1970,Annahme,0,1
+way/348442296,Obergurgl-Hochgurgl,Vorderer Wurmkogllift II,t-bar,308,1974,lift-world.info,1,1
+way/23431392,Obergurgl-Hochgurgl,Bruggenbodenlift,chair_lift,336,1954,Annahme,0,1
+way/620264342,Obergurgl-Hochgurgl,Kirchenkarbahn II,gondola,512,1978,lift-world.info,1,1
+way/154159147,Obergurgl-Hochgurgl,Krumpwasserlift,t-bar,518,1970,lift-world.info,1,1
+way/23431388,Obergurgl-Hochgurgl,Gipfellift,t-bar,519,1979,lift-world.info,1,1
+way/23431389,Obergurgl-Hochgurgl,Roßkarbahn,gondola,664,1976,lift-world.info,1,1
+way/23431393,Obergurgl-Hochgurgl,Steinmannbahn,chair_lift,760,1957,lift-world.info,1,1
+way/23431390,Obergurgl-Hochgurgl,Plattachbahn I,chair_lift,807,1990,lift-world.info,1,1
+way/30752537,Obergurgl-Hochgurgl,Hochgurglbahn I,gondola,868,1972,lift-world.info,1,1
+way/91758762,Obergurgl-Hochgurgl,Plattachbahn II,chair_lift,891,1990,lift-world.info,1,1
+way/23431383,Obergurgl-Hochgurgl,Top Wurmkoglbahn II,chair_lift,1013,1966,lift-world.info,0,1
+way/23431385,Obergurgl-Hochgurgl,Große Karbahn,chair_lift,1017,1960,lift-world.info,1,1
+way/23431391,Obergurgl-Hochgurgl,Hohe Mut Bahn I,gondola,1040,1954,lift-world.info,1,1
+way/91758763,Obergurgl-Hochgurgl,Roßkarbahn,gondola,1085,1976,lift-world.info,1,1
+way/30752941,Obergurgl-Hochgurgl,Hohe Mut Bahn II,gondola,1354,1954,lift-world.info,1,1
+way/154159139,Obergurgl-Hochgurgl,Kirchenkarbahn I,gondola,1488,1978,lift-world.info,1,1
+way/30752539,Obergurgl-Hochgurgl,Vorderer Wurmkogllift I,t-bar,1499,1972,lift-world.info,1,1
+way/23431384,Obergurgl-Hochgurgl,Top Schermer 3000,gondola,1868,1985,lift-world.info,1,1
+way/23431382,Obergurgl-Hochgurgl,Top Wurmkoglbahn I,chair_lift,2039,1966,lift-world.info,1,1
+way/23431387,Obergurgl-Hochgurgl,Festkoglbahn,gondola,2063,1960,lift-world.info,1,1
+way/30752538,Obergurgl-Hochgurgl,Hochgurglbahn II,gondola,2170,1972,lift-world.info,1,1
+way/23431381,Obergurgl-Hochgurgl,Top-Express Obergurgl-Hochgurgl,gondola,3614,1997,lift-world.info,1,1
+way/245201978,Pfelders Ski Resort,Zeppichl,platter,335,1980,Annahme,0,1
+way/245201980,Pfelders Ski Resort,Gampen,platter,403,1980,Annahme,0,1
+way/53672485,Pfelders Ski Resort,Grünbodenexpress,mixed_lift,904,1980,Annahme,0,1
+way/53672480,Pfelders Ski Resort,Karjoch Express,chair_lift,1433,1980,Annahme,0,1
+way/47422475,Pitztaler Gletscher,Mittagskogel,platter,401,1983,Annahme,0,1
+way/23511348,Pitztaler Gletscher,Gletschersee,chair_lift,783,1983,lift-world.info,1,1
+way/23511343,Pitztaler Gletscher,Brunnenkogellift,t-bar,1882,1983,Annahme,0,1
+way/23511345,Pitztaler Gletscher,Wildspitzbahn,gondola,1922,2012,lift-world.info,0,1
+way/23510277,Pitztaler Gletscher,Mittelbergbahn,gondola,2384,1983,Annahme,0,1
+way/29006420,Rifflsee,Hirschtallift,platter,239,1994,lift-world.info,1,1
+way/133135170,Rifflsee,Übungslift Mandarfen,platter,326,1999,lift-world.info,1,1
+way/29006419,Rifflsee,Sunna Alm Bahn,chair_lift,438,1980,lift-world.info,0,1
+way/29006421,Rifflsee,Muttenkopf,chair_lift,686,2004,lift-world.info,0,1
+way/29006418,Rifflsee,Rifflseebahn,gondola,1227,1970,lift-world.info,1,1
+way/29013341,Rifflsee,Grubenkopf,chair_lift,1366,1996,lift-world.info,1,1
+way/189033630,Schnalstal,Glocken 2,drag_lift,332,1970,Historie Schnalstaler Gletscherbahnen,1,1
+way/189033629,Schnalstal,Glocken 1,drag_lift,335,1970,Historie Schnalstaler Gletscherbahnen,1,1
+way/189033628,Schnalstal,Gletschersee 2,chair_lift,466,1977,Historie Schnalstaler Gletscherbahnen,0,1
+way/189033627,Schnalstal,Gletschersee 1,chair_lift,475,1977,Historie Schnalstaler Gletscherbahnen,1,1
+way/189033631,Schnalstal,Grawand,chair_lift,698,1974,Historie Schnalstaler Gletscherbahnen,1,1
+way/189033622,Schnalstal,Finail 2,drag_lift,988,1974,Historie Schnalstaler Gletscherbahnen,0,1
+way/189033621,Schnalstal,Finail 1,drag_lift,989,1974,Historie Schnalstaler Gletscherbahnen,0,1
+way/27077317,Schnalstal,Lazaun,gondola,1208,1968,Historie Schnalstaler Gletscherbahnen,1,1
+way/189033632,Schnalstal,Hintereis,chair_lift,1262,1991,Historie Schnalstaler Gletscherbahnen,1,1
+way/189033633,Schnalstal,Roter Kofel,chair_lift,1736,2002,Historie Schnalstaler Gletscherbahnen,0,1
+way/180421588,Schnalstal,Gletscherbahn - Funivia Ghiacciai,cable_car,1789,1975,Historie Schnalstaler Gletscherbahnen,1,1
+way/187201895,Schnalstal,Teufelsegg,chair_lift,1790,2001,Historie Schnalstaler Gletscherbahnen,0,1
+way/305032632,Schöneben - Belpiano,Valatschlift,platter,226,1980,Annahme,0,1
+way/326639621,Schöneben - Belpiano,Pofellift,platter,577,1980,lift-world.info,1,1
+way/34714186,Schöneben - Belpiano,Fraiten,chair_lift,1014,1975,lift-world.info,1,1
+way/34714188,Schöneben - Belpiano,Zwölferkopfbahn – Seggiovia Zwölferkopf,chair_lift,1093,1975,lift-world.info,0,1
+way/34714187,Schöneben - Belpiano,Rojensesselbahn - Seggiovia Rojen,chair_lift,1301,1972,lift-world.info,1,1
+way/34714185,Schöneben - Belpiano,Jochbahn - Cabinovia Jochbahn,chair_lift,1315,1981,lift-world.info,1,1
+way/622144578,Schöneben - Belpiano,Höllental,gondola,1318,2018,lift-world.info,1,1
+way/176967484,Schöneben - Belpiano,Bergbahn Haideralm,gondola,2132,1975,Annahme,0,1
+way/34714184,Schöneben - Belpiano,Bergbahn Schöneben - Cabinovia Belpiano,gondola,2272,1988,lift-world.info,1,1
+way/622144579,Schöneben - Belpiano,Haideralm – Schöneben,gondola,4314,2018,Annahme,0,1
+way/135309789,Serfaus-Fiss-Ladis,Fidriollift,platter,274,1980,Annahme,0,1
+way/148619062,Serfaus-Fiss-Ladis,Masnerkopfbahn,chair_lift,1467,1980,Annahme,0,1
+way/813683562,Serfaus-Fiss-Ladis,12-er Bahn,chair_lift,1548,1980,Annahme,0,1
+way/156106192,Serfaus-Fiss-Ladis,Almbahn,gondola,1949,1980,Annahme,0,1
+way/1554224659,Stubai,ZOO-Shuttle,rope_tow,281,1980,Annahme,0,1
+way/27174763,Stubai,Doppelsesselbahn Pfaffengrat,chair_lift,284,1980,Annahme,0,1
+way/28825688,Stubai,Doppelsesselbahn Wildspitz,chair_lift,356,1980,Annahme,0,1
+way/29208380,Stubai,Schlepplift Daunscharte,t-bar,809,1980,Annahme,0,1
+way/27174762,Stubai,Schlepplift Gaiskarferner,t-bar,1082,1980,Annahme,0,1
+way/26531292,Stubai,Schaufeljochbahn,gondola,1137,1980,Annahme,0,1
+way/200813092,Stubai,4er Sesselbahn Daunjoch,chair_lift,1159,1980,Annahme,0,1
+way/28620915,Stubai,Schlepplift Daunferner I,t-bar,1357,1980,Annahme,0,1
+way/33263761,Stubai,Schlepplift Daunferner II,t-bar,1440,1980,Annahme,0,1
+way/27174764,Stubai,6er Sesselbahn Fernau,chair_lift,2031,1980,Annahme,0,1
+way/27174768,Stubai,6er Sesselbahn Eisjoch,chair_lift,2235,1980,Annahme,0,1
+way/777561186,Sölden,,rope_tow,67,1980,Annahme,0,1
+way/197171962,Sölden,Minilift Giggijoch,platter,189,1993,Chronik Bergbahnen Sölden,1,1
+way/348445005,Sölden,Innerwald II,t-bar,352,1953,Chronik Bergbahnen Sölden,1,1
+way/44044859,Sölden,Mini Tiefenbach,platter,364,1992,Chronik Bergbahnen Sölden,1,1
+way/348445004,Sölden,Innerwald I,t-bar,439,1953,Chronik Bergbahnen Sölden,1,1
+way/30816317,Sölden,Gaislachalm,t-bar,555,1966,Chronik Bergbahnen Sölden,1,1
+way/1547800361,Sölden,Rotkogl I,gondola,560,1952,Chronik Bergbahnen Sölden,1,1
+way/30247801,Sölden,Rotkogl II,gondola,603,1952,Chronik Bergbahnen Sölden,1,1
+way/30247796,Sölden,Seekogl,chair_lift,873,1998,Chronik Bergbahnen Sölden,1,1
+way/28523289,Sölden,Seiterkar,chair_lift,888,1981,Chronik Bergbahnen Sölden,1,1
+way/28523290,Sölden,Schwarze Schneid I,gondola,906,1976,Chronik Bergbahnen Sölden,1,1
+way/28523291,Sölden,Karleskogl,t-bar,956,1990,Chronik Bergbahnen Sölden,1,1
+way/30247809,Sölden,Stabele,chair_lift,1003,1975,Chronik Bergbahnen Sölden,1,1
+way/30247815,Sölden,Gratl,chair_lift,1004,1966,Chronik Bergbahnen Sölden,1,1
+way/30247788,Sölden,Schwarzkogl,chair_lift,1013,1999,Chronik Bergbahnen Sölden,1,1
+way/140592069,Sölden,Schwarze Schneid II,gondola,1025,1976,Chronik Bergbahnen Sölden,1,1
+way/30247791,Sölden,Einzeiger,chair_lift,1075,1998,Chronik Bergbahnen Sölden,1,1
+way/24189365,Sölden,Giggijoch,chair_lift,1222,1959,Chronik Bergbahnen Sölden,1,1
+way/24189362,Sölden,Hainbachkar,chair_lift,1277,1966,Chronik Bergbahnen Sölden,1,1
+way/30816315,Sölden,Wasserkar,chair_lift,1378,1966,Chronik Bergbahnen Sölden,1,1
+way/30247778,Sölden,Seiterjöchl,t-bar,1502,1978,Chronik Bergbahnen Sölden,1,1
+way/30816316,Sölden,Heidebahn,chair_lift,1549,1980,Chronik Bergbahnen Sölden,1,1
+way/24189366,Sölden,Roßkirplbahn,chair_lift,1603,1975,Chronik Bergbahnen Sölden,1,1
+way/30247784,Sölden,Gletscherexpress,gondola,1628,1998,Chronik Bergbahnen Sölden,1,1
+way/24189364,Sölden,Silberbrünnl,chair_lift,1698,1979,Chronik Bergbahnen Sölden,1,1
+way/33181584,Sölden,Gaislachkoglbahn II,gondola,1852,1966,Chronik Bergbahnen Sölden,1,1
+way/30816314,Sölden,Gaislachkoglbahn I,gondola,1916,1966,Chronik Bergbahnen Sölden,1,1
+way/28523287,Sölden,Tiefenbachbahn,gondola,2015,1982,Chronik Bergbahnen Sölden,1,1
+way/24189367,Sölden,Langeggbahn,chair_lift,2148,1971,Chronik Bergbahnen Sölden,1,1
+way/44044858,Sölden,Mutkogl,t-bar,2158,1981,Chronik Bergbahnen Sölden,1,1
+way/29330800,Sölden,Giggijochbahn,gondola,2507,1959,Chronik Bergbahnen Sölden,1,1
+way/131115508,Venet,Panoramalift,platter,214,1980,Annahme,0,1
+way/29445990,Venet,Weinbergbahn,chair_lift,1150,1980,Annahme,0,1
+way/29445848,Venet,DSB Venet Süd,chair_lift,1723,1980,Annahme,0,1
+way/29445752,Venet,Venetbahn,cable_car,3144,1980,Annahme,0,1
+way/48065824,Vent,Gampenlift,t-bar,199,1970,Annahme,0,1
+way/48066727,Vent,Ochsenkopflift,t-bar,423,1970,Annahme,0,1
+way/48068253,Vent,Wildes Mannle,chair_lift,895,1975,Annahme,0,1
+way/26950678,Vent,Wildspitze,chair_lift,916,1975,Annahme,0,1
+way/326642965,Watles - Vatles,Tschunggai,drag_lift,321,1975,Annahme,0,1
+way/38241535,Watles - Vatles,Prämajur-Höferalm,chair_lift,1259,1972,lift-world.info,1,1
+way/171068231,Watles - Vatles,Watles - Vatles,chair_lift,1371,1975,lift-world.info,0,1
+way/467455723,,,rope_tow,44,1980,Annahme,0,1
+way/1410067487,,,cable_car,141,1980,Annahme,0,0
+way/158543047,,Skilift Easpen,platter,222,1980,Annahme,0,1
+way/83646819,,Mataulift,platter,241,1980,Annahme,0,1
+way/325863992,,,drag_lift,355,1980,Annahme,0,1
+way/154962816,,Wolfsegglift,platter,376,1980,Annahme,0,1
+way/61492406,,Brandachfeldlift,platter,379,1980,Annahme,0,1
+way/1451458875,,Patschied,platter,550,1980,Annahme,0,1
+way/245215171,,Jocher - Giogo,drag_lift,551,1980,Annahme,0,1
+way/245215172,,Seehof,drag_lift,600,1980,Annahme,0,1
+way/440241312,,Gfallhof,cable_car,773,1980,Annahme,0,0
+way/32479835,,Maseben Schlepplift,t-bar,919,1980,Annahme,0,1
+way/1507495938,,Privatseilbahn Rabenstein,cable_car,928,1980,Annahme,0,0
+way/25275591,,Vellau - Leiteralm  -  Velloi - Malga Leiter,gondola,1016,1980,Annahme,0,0
+way/32479834,,Maseben,chair_lift,1035,1980,Annahme,0,0
+way/37805615,,Algund-Vellau - Lagundo-Velloi,chair_lift,1062,1980,Annahme,0,0
+way/60730566,,Texelbahn,cable_car,1390,1980,Annahme,0,0
+way/27166910,,Hochmuth - Alta Muta,cable_car,1692,1980,Annahme,0,0
+way/26631649,,Seilbahn Aschbach - Funivia Riolagundo,cable_car,2326,1980,Annahme,0,0
