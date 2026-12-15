@@ -28,7 +28,10 @@ Aufruf:
       --osm OSM_Pisten_Lifte_Skigebiete_2026-11-15.geojson \
       --lifte projekt-seminar/Gruppe4/pisten/Lifte_Baujahre_G4_2026-12-15.csv \
       --gebiet projekt-seminar/Daten/Untersuchungsgebiet/G4_Gemeinden_25832.shp --aus <ordner>
+      [--korrekturen projekt-seminar/Gruppe4/pisten/Pisten_Korrekturen_Orthofoto.csv]
   (<daten>/gelaende/Gelaende_s2_10m.tif aus Skript 09, <daten>/labels/ als Gittervorlagen)
+  Korrekturen (ab 15.12.2026): an Orthofotos abgelesene Pistenjahre ersetzen die Zuordnung
+  (Methode "Orthofoto") und werden über Abzweige an anschließende Pisten weitergegeben.
 """
 import argparse
 from pathlib import Path
@@ -66,6 +69,9 @@ def main():
     a.add_argument("--daten", required=True); a.add_argument("--osm", required=True)
     a.add_argument("--lifte", required=True); a.add_argument("--gebiet", required=True)
     a.add_argument("--aus", required=True); a.add_argument("--radius", type=float, default=300)
+    a.add_argument("--korrekturen", default=None,
+                   help="CSV osm_id,jahr,quelle,bemerkung: an Orthofotos geprüfte Pistenjahre (Skript 11); "
+                        "sie ersetzen die Zuordnung und werden über das Pistennetz weitergegeben")
     a = a.parse_args()
     D, aus = Path(a.daten), Path(a.aus); aus.mkdir(parents=True, exist_ok=True)
     dem = rasterio.open(D / "gelaende" / "Gelaende_s2_10m.tif")
@@ -99,6 +105,17 @@ def main():
             w = nah.loc[nah.erstes_jahr.idxmin()]
             info[i] = dict(jahr=int(w.erstes_jahr), lift=w.lift, skigebiet=w.skigebiet, lift_sicher=int(w.sicher),
                            methode="Zugang", entfernung_m=round(float(top.distance(w.geometry))))
+    # Korrekturen aus der Orthofoto-Prüfung: fest, gehen vor Zugang und Netz
+    fest = set()
+    if a.korrekturen:
+        kor = pd.read_csv(a.korrekturen).drop_duplicates("osm_id", keep="last").set_index("osm_id")
+        for i, oid in enumerate(pisten.osm_id):
+            if oid in kor.index:
+                alt = info.get(i, {})
+                info[i] = dict(jahr=int(kor.at[oid, "jahr"]), lift=alt.get("lift"), skigebiet=alt.get("skigebiet"),
+                               lift_sicher=1, methode="Orthofoto", entfernung_m=0)
+                fest.add(i)
+        print(f"Korrekturen angewendet: {len(fest)} von {len(kor)}")
     # b) Netz: Piste beginnt an einer anderen Piste (Abzweig) -> Jahr dieser Piste (wiederholt)
     sindex = pisten.sindex
     for _ in range(20):
@@ -106,7 +123,7 @@ def main():
         for i, top in enumerate(tops):
             kand = [j for j in sindex.query(top.buffer(NETZ_ABSTAND)) if j != i and j in info
                     and pisten.geometry[j].distance(top) <= NETZ_ABSTAND]
-            if not kand:
+            if not kand or i in fest:
                 continue
             j = min(kand, key=lambda k: info[k]["jahr"])
             if i not in info or (info[i]["methode"] == "Netz" and info[j]["jahr"] < info[i]["jahr"]):
