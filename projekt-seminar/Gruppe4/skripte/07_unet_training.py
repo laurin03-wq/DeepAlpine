@@ -2,7 +2,9 @@
 
 Trainiert je Sensor ein U-Net auf den Kacheln aus Skript 06 und wertet es aus.
 
-  * Training: Kacheln des Trainingsjahrs (Standard 2025) aus den Trainingsblöcken.
+  * Training: Kacheln des Trainingsjahrs (Standard 2025) aus den Trainingsblöcken, optional
+    mit --zusatz-jahre weitere Jahre (Landsat 1990/2000/2010 mit CORINE-Labels), damit das
+    Modell auch TM/ETM+-Bilder sieht (ohne sie unterschätzt es 1990 den Wald, siehe AP 4.4).
   * Auswahl des besten Modells: Macro-F1 auf den Validierungsblöcken 2025.
   * Prüfung am Ende: 2025 Validierung, 2018 Validierungsblöcke (Prüfjahr, räumlich und
     zeitlich unabhängig), 2018 alle Blöcke, bei Landsat zusätzlich 1990/2000/2010
@@ -124,6 +126,9 @@ def main():
     a.add_argument("--kacheln", required=True); a.add_argument("--sensor", choices=["landsat", "s2"], required=True)
     a.add_argument("--aus", required=True)
     a.add_argument("--train-jahr", type=int, default=2025)
+    a.add_argument("--zusatz-jahre", type=int, nargs="*", default=[],
+                   help="weitere Jahre, deren Trainingsblöcke mittrainiert werden (z. B. 1990 2000 2010 mit "
+                        "CORINE-Labels gegen die Verschiebung TM/ETM+ -> OLI); Auswahl weiter nach --train-jahr")
     a.add_argument("--epochen", type=int, default=60); a.add_argument("--batch", type=int, default=16)
     a.add_argument("--lr", type=float, default=1e-3); a.add_argument("--basis", type=int, default=32)
     a.add_argument("--helligkeit", type=float, default=None, help="Standard: 0,1 bei Landsat, 0 bei S2")
@@ -140,7 +145,7 @@ def main():
 
     idx = pd.read_csv(K / "index.csv"); idx = idx[idx.sensor == a.sensor]
     norm = json.loads((K / f"normierung_{a.sensor}.json").read_text())
-    train = idx[(idx.jahr == a.train_jahr) & (idx.split == "training")]
+    train = idx[idx.jahr.isin([a.train_jahr] + a.zusatz_jahre) & (idx.split == "training")]
     val = idx[(idx.jahr == a.train_jahr) & (idx.split == "validierung")]
     if a.max_kacheln:
         train, val = train.sample(min(a.max_kacheln, len(train)), random_state=a.seed), val.head(a.max_kacheln // 4)
