@@ -1,0 +1,503 @@
+nr,jahrgang,piste_sichtbar,bemerkung
+101,1970-1974,ja,schmale Schneise mit Weg schon vorhanden
+101,2003,ja,Schneise mit Weg
+102,1970-1974,nein,geschlossener Wald
+102,2003,ja,breite Schneise
+103,1970-1974,unklar,nur Weg/Bach am Waldrand
+103,2003,ja,Weg am Waldrand
+104,1970-1974,unklar,Weide mit lichtem Wald; keine klare Trasse
+104,2003,ja,Trasse durch Wald und Weide
+105,1970-1974,nein,Wald mit kleiner Lichtung
+105,2003,ja,offene Fläche an der Bergstation
+106,1970-1974,nein,Wald mit kleiner Lichtung
+106,2003,ja,offene Fläche an der Bergstation
+107,1970-1974,unklar,oben Weiderand mit lichtem Wald; unten Wald ohne klare Schneise
+107,2003,ja,Schneise durch Wald
+108,1970-1974,unklar,nur Weg/Bachquerung vorhanden
+108,2003,unklar,Weg; kurze Verbindung
+109,1970-1974,unklar,Wiese
+109,2003,unklar,Wiese; Piste nicht abgrenzbar
+110,1970-1974,nein,überwiegend Wald; oben Lichtung
+110,2001,ja,Schneise
+111,1970-1974,unklar,schmaler Weg im Wald
+111,2001,unklar,schmaler Weg; überwiegend Wald
+111,2023,nein,weiter Wald; nur schmaler Weg
+112,1970-1974,unklar,lichter Wald/Weide
+112,2001,unklar,Weg und lichter Wald; keine Schneise
+112,2023,unklar,Fahrweg im lichten Wald; keine Schneise
+113,1970-1974,unklar,lichter Wald
+113,2001,unklar,Weg im lichten Wald
+114,1970-1974,unklar,lichter Wald/Weide
+114,2001,nein,lichter Wald; keine Schneise
+114,2023,nein,lichter Wald/Schatten; keine Schneise
+115,1970-1974,unklar,lichter Wald/Weide
+115,2001,ja,offene Trasse
+116,1970-1974,unklar,lichter Wald/Weide; keine Trasse
+116,2001,ja,Trasse durch lichten Wald
+117,1970-1974,unklar,lichter Wald/Weide
+117,2001,ja,Trasse teils auf Weg
+118,1970-1974,nein,oberer Teil Wald
+118,2001,ja,Schneise im oberen Teil
+119,1970-1974,unklar,unten Weide; oberer Bogen Wald
+119,2001,unklar,Mitte offen; oberer Bogen noch Wald
+119,2023,ja,oberer Waldbogen jetzt schmaler Skiweg; neue Station
+120,1970-1974,unklar,Weg und lichter Wald/Weide
+120,2001,ja,Trasse mit Weg
+121,1970-1974,unklar,Weide
+121,2001,unklar,Weide; Piste nicht abgrenzbar
+122,1970-1974,nein,Wald
+122,2001,unklar,Serpentinen-Forstweg; Piste auf Weg
+123,1970-1974,unklar,lichter Wald
+123,2001,ja,planierte Fläche an der Station
+124,1950-1954,nein,Wald (1970-74 ohne Daten)
+124,2001,unklar,schmaler Forstweg; Piste auf Weg
+125,1970-1974,unklar,links Weide; rechts Wald
+125,2001,ja,offenes Band
+126,1970-1974,unklar,lichter Wald/Weide
+126,2001,unklar,Serpentinen-Forstweg; Piste auf Weg
+127,1970-1974,nein,oberer Teil Wald
+127,2001,unklar,oberer Teil überwiegend Wald; unten Weide
+127,2023,unklar,oberer Teil an neuer Station teils offen; unten Weide
+128,1950-1954,nein,Wald (1970-74 ohne Daten)
+128,2001,ja,Waldschneise
+129,1970-1974,nein,Weide ohne Weg
+129,2001,ja,neuer Serpentinenweg/Trasse
+130,1970-1974,unklar,Weide mit lichtem Wald
+130,2001,unklar,Weide; Piste nicht abgrenzbar
+131,1970-1974,unklar,Weide/lichter Wald
+131,2001,unklar,Weide; Piste nicht abgrenzbar
+132,1970-1974,unklar,Weide/lichter Wald
+132,2001,unklar,Weide mit Weg; Piste nicht abgrenzbar
+133,1970-1974,nein,Weide/lichter Wald
+133,2001,ja,planierte Fläche mit Weg
+134,1970-1974,nein,lichter Wald
+134,2001,ja,frisch planiertes Band
+135,1970-1974,nein,lichter Wald/Weide
+135,2001,ja,planiertes Band
+136,1970-1974,unklar,Weide
+136,2001,unklar,Weide; Piste nicht abgrenzbar
+137,1970-1974,unklar,Weide
+137,2001,unklar,Weide; Piste nicht abgrenzbar
+138,1970-1974,unklar,Weide/lichter Wald
+138,2001,unklar,Weide/lichter Wald
+139,1970-1974,unklar,Weide
+139,2001,unklar,Weide mit Weg
+140,1970-1974,unklar,Weg schon vorhanden; Weide
+140,2001,unklar,Fahrweg; Piste auf Weg
+141,2010,nein,Almweide ohne Planierung
+141,2015,unklar,Almweide; keine Planierung erkennbar
+142,2010,nein,Almweide
+142,2015,ja,neuer Weg und planierte Fläche an neuer Station
+143,2010,unklar,Almweide
+143,2015,unklar,Almweide; keine Planierung erkennbar
+144,2010,unklar,Fahrweg schon vorhanden
+144,2015,unklar,Fahrweg; Piste auf Weg
+145,2010,unklar,Serpentinenweg schon vorhanden
+145,2015,unklar,Serpentinenweg; Piste auf Weg
+146,1970-1974,unklar,Weide mit Weg
+146,2001,unklar,Weide mit Weg
+147,1970-1974,unklar,Weide mit Einzelbäumen
+147,2001,unklar,Weide mit Einzelbäumen
+148,1970-1974,unklar,Weide mit Einzelbäumen
+148,2001,unklar,Weide mit Einzelbäumen
+149,1970-1974,unklar,Weide mit Weg
+149,2001,unklar,Weide mit Weg
+150,1970-1974,nein,lichter Wald ohne Weg
+150,2001,unklar,Fahrweg; Piste auf Weg
+151,1970-1974,nein,lichter Wald
+151,2001,nein,lichter Wald; keine Schneise
+151,2023,unklar,Waldrand; teils offen
+152,1970-1974,unklar,Lichtung/Weide schon vorhanden
+152,2001,unklar,Lichtung/Weide
+153,1970-1974,ja,Schneise mit Weg schon vorhanden
+153,2001,ja,Schneise
+154,1970-1974,ja,Schneise und Lichtung schon vorhanden
+154,2001,ja,Schneise
+155,1970-1974,unklar,lichter Wald/Weide
+155,2001,ja,offenes Band
+156,1970-1974,unklar,Weide mit Einzelbäumen
+156,2001,unklar,Weide
+157,1970-1974,unklar,Weide/lichter Wald
+157,2001,unklar,Weide
+158,1970-1974,unklar,Wiese
+158,2001,unklar,Wiese
+159,1970-1974,unklar,lichter Wald; links Weide
+159,2001,nein,lichter Wald mit Fahrweg; keine Schneise
+159,2005,nein,lichter Wald; Westende Weide
+159,2010,ja,neues Gebäude; Fläche gerodet/planiert
+159,2015,ja,offen
+159,2018,ja,offen
+159,2020,ja,offen
+159,2023,ja,Polygon jetzt offen neben neuem Gebäude
+160,1970-1974,nein,Bachbett/Weide
+160,2003,unklar,Bachbett neben Parkplatz; Piste nicht abgrenzbar
+161,1970-1974,unklar,Gletscher
+161,2003,unklar,Gletscher (Schnee)
+162,1970-1974,unklar,Gletscher
+162,2003,unklar,Gletscher (Schnee)
+163,1970-1974,unklar,Gletscher
+163,2003,unklar,Gletscher (Schnee)
+164,1970-1974,unklar,Gletscher
+164,2003,unklar,Gletscher; Liftstützen neben der Piste
+165,1970-1974,unklar,Gletscher
+165,2003,unklar,Gletscher; Liftstützen neben der Piste
+166,1970-1974,unklar,Gletscher
+166,2003,unklar,Gletscher; oben Planierung an der Bergstation
+167,1970-1974,unklar,Gletscher
+167,2003,unklar,Gletscher (Schnee)
+168,2010,nein,Geröll/Weide; keine Unterführung
+168,2015,ja,neue Unterführung an der Straße; Piste nicht planiert
+169,2003,nein,Moräne/Gletscherrand; keine Anlage
+169,2015,nein,Geröllhang; keine Planierung erkennbar
+169,2020,ja,neue Liftstütze; Hang planiert
+169,2023,ja,planierter Hang am Karlesjoch (Gletscher zurückgegangen)
+170,2003,nein,Gletscher
+170,2015,unklar,Gletschervorfeld mit Schneedepots
+170,2020,ja,neue Liftstütze; Fahrspur/Planierung
+170,2023,ja,planierter Hang am Karlesjoch
+171,2003,unklar,Geröllhang an der Station
+171,2015,unklar,Geröllhang
+171,2020,unklar,Geröllhang
+171,2023,unklar,Geröllhang an der Station
+172,2003,nein,Fels/Schnee
+172,2015,unklar,Felsrinne/Geröll
+172,2020,unklar,Felsrinne/Geröll
+172,2023,unklar,Geröll/Felsrinne
+173,2003,nein,Geröll am Gletscherrand
+173,2015,unklar,planierte Fläche nebenan
+173,2020,unklar,Liftstütze; Geröll
+173,2023,unklar,Geröllhang
+174,2003,nein,Gletscherrand
+174,2015,unklar,Schneedepots im oberen Teil
+174,2020,ja,planierter Streifen mit Schneedepots; Liftstütze
+174,2023,ja,planierter Streifen mit Schneedepots
+175,1989-1990,ja,Schneise mit Weg schon vorhanden
+175,2003,ja,Schneise mit Weg
+176,1950-1954,nein,lichter Wald (1970-74 ohne Daten)
+176,2003,nein,überwiegend Wald am Wiesenrand
+176,2007,unklar,Westhälfte Wiese; Osthälfte Waldstreifen
+176,2010,unklar,wie 2007
+176,2015,unklar,wie 2007
+176,2020,unklar,wie 2007
+176,2023,ja,Polygon gerodet/planiert; neue Station oben
+177,1950-1954,nein,lichter Wald (1970-74 ohne Daten)
+177,2003,ja,offene Verbindung
+178,1989-1990,ja,Weg und offener Streifen schon vorhanden
+178,2003,ja,Weg und offener Streifen
+179,1970-1974,unklar,Weg am Bach
+179,2003,unklar,Weg und Gebäude; Piste auf Weg
+180,1989-1990,unklar,teils Lichtung/Baufläche; Bildrand
+180,2003,unklar,Bergrestaurant auf der Fläche
+181,1950-1954,nein,lichter Wald (1970-74 ohne Daten)
+181,2003,ja,offene Verbindung
+182,1950-1954,nein,Wald (1970-74 ohne Daten)
+182,2003,unklar,rechts offen; links noch Wald
+183,1950-1954,nein,Wald (1970-74 ohne Daten)
+183,2003,unklar,Waldrand mit Schatten; Weg quert
+183,2007,ja,offene Wiese mit Weg; nur Westrand Bäume
+183,2010,ja,offen
+183,2015,ja,offen
+183,2020,ja,offen
+183,2023,ja,Polygon offen (Weide/Piste mit Weg)
+184,1989-1990,ja,Weg mit offenem Streifen schon vorhanden
+184,2003,ja,Weg mit offenem Streifen
+185,1950-1954,nein,Wiese; Waldteil ohne Schneise
+185,2003,ja,Waldteil mit Trasse; Wiesenteil nicht abgrenzbar
+186,1989-1990,ja,Schneise mit Weg schon vorhanden
+186,2003,ja,Schneise mit Weg
+187,1950-1954,nein,lichter Wald (1970-74 ohne Daten)
+187,2003,ja,große gerodete Fläche
+188,1989-1990,ja,offener Streifen schon vorhanden
+188,2003,ja,offener Streifen
+189,1989-1990,ja,offener Streifen im lichten Wald schon vorhanden
+189,2003,ja,offener Streifen
+190,1989-1990,ja,Weg-Schneise im lichten Wald schon vorhanden
+190,2003,ja,Weg-Schneise
+191,1989-1990,unklar,Weide/lichter Wald
+191,2003,unklar,Weide/lichter Wald
+192,1989-1990,ja,Schneise mit Weg schon vorhanden
+192,2003,ja,Schneise mit Weg
+193,1989-1990,ja,breiter offener Streifen schon vorhanden
+193,2003,ja,breiter offener Streifen
+194,1989-1990,ja,offener Streifen schon vorhanden
+194,2003,ja,offener Streifen
+195,1970-1974,nein,Wald
+195,2003,ja,Schneise
+196,1989-1990,ja,Schneise am Waldrand schon vorhanden
+196,2003,ja,Schneise
+197,1989-1990,ja,Weg-Schneise schon vorhanden
+197,2003,ja,Weg-Schneise
+198,1989-1990,ja,offener Streifen schon vorhanden
+198,2003,ja,offener Streifen
+199,1950-1954,nein,Wald (1970-74 ohne Daten)
+199,2003,ja,Forstweg-Schneise
+200,1950-1954,nein,Wald (1970-74 ohne Daten)
+200,2003,nein,Wald (Schatten); Weg daneben
+200,2023,nein,Waldrand am Bach (Schatten); keine Schneise
+201,1989-1990,ja,offener Streifen schon vorhanden
+201,2003,ja,Streifen teils zugewachsen
+202,1970-1974,nein,Wald (dunkel)
+202,2003,ja,Schneise
+203,1970-1974,nein,Wald (dunkel); unten Weide
+203,2003,ja,Schneise
+204,1989-1990,ja,Schneise schon vorhanden
+204,2003,ja,Schneise
+205,1950-1954,unklar,unten Weide; oben Wald (1970-74 ohne Daten)
+205,2003,unklar,überwiegend Bäume mit Weg
+206,1950-1954,unklar,Waldrand (1970-74 ohne Daten)
+206,2003,unklar,teils gerodet am Waldrand
+207,1970-1974,ja,offener Streifen im Wald schon vorhanden
+207,2003,ja,offener Streifen
+208,1950-1954,nein,Wald (1970-74 ohne Daten)
+208,2003,ja,Schneise
+209,1970-1974,unklar,Weide
+209,2003,unklar,Weide
+210,1970-1974,unklar,Weide
+210,2003,unklar,Weide
+211,1970-1974,unklar,Almweide und Talboden
+211,2003,unklar,Almweide; Piste nicht abgrenzbar
+212,1970-1974,nein,oberer Teil Wald
+212,2003,ja,Schneise
+213,1950-1954,nein,Wald (1970-74 ohne Daten)
+213,2003,ja,Schneise
+214,1970-1974,unklar,offene Weide schon vorhanden
+214,2003,unklar,Weide
+215,1970-1974,unklar,Weide/Zwergsträucher
+215,2003,unklar,Weide/Zwergsträucher
+216,1970-1974,nein,oberer Teil Wald
+216,2003,ja,Schneise
+217,1970-1974,unklar,Weide/Zwergsträucher
+217,2003,unklar,Weide
+218,1989-1990,unklar,Weide mit Weg
+218,2003,unklar,Weide mit Weg
+219,1989-1990,ja,Schneise schon vorhanden
+219,2003,ja,Schneise
+220,1989-1990,nein,lichter Wald; keine Schneise
+220,2003,nein,lichter Wald; keine Schneise
+220,2023,nein,lichter Wald; keine Schneise
+221,1989-1990,ja,Schneise schon vorhanden
+221,2003,ja,Schneise
+222,1989-1990,unklar,lichter Wald/Weide
+222,2003,unklar,lichter Wald/Weide
+223,1970-1974,unklar,Weide mit Zwergsträuchern
+223,2003,unklar,Weide mit Gebäuden
+224,1970-1974,unklar,Weide
+224,2003,unklar,Weide mit Weg
+225,1970-1974,ja,planierter Streifen schon vorhanden
+225,2003,ja,planierter Streifen
+226,1970-1974,ja,planierter Streifen schon vorhanden
+226,2003,ja,planierter Streifen
+227,1970-1974,ja,planierte Trasse schon vorhanden
+227,2003,ja,planierte Trasse
+228,1970-1974,unklar,lichter Wald/Zwergsträucher
+228,2003,unklar,lichter Wald/Zwergsträucher
+229,1970-1974,unklar,lichter Wald/Zwergsträucher
+229,2003,unklar,lichter Wald; schwache Spur
+230,1970-1974,unklar,lichter Wald
+230,2003,unklar,lichter Wald
+231,1970-1974,ja,Trasse durch Wald schon erkennbar
+231,2003,ja,planierte Trasse
+232,1989-1990,nein,Wald
+232,1992-1997,nein,Wald
+232,2023,nein,Wald am Rand der offenen Piste; Polygon wohl verschoben
+233,1989-1990,unklar,Wiese
+233,1992-1997,unklar,Wiese
+234,1989-1990,ja,planierte Piste schon vorhanden
+234,1992-1997,ja,planierte Piste
+235,1989-1990,ja,offener planierter Hang schon vorhanden
+235,1992-1997,ja,offener Hang
+236,1989-1990,unklar,unten offen; oberer Bogen Wald
+236,1992-1997,unklar,unten offen; oberer Bogen Wald
+236,1999,nein,oberer Bogen Wald
+236,2003,nein,oberer Bogen Wald
+236,2006,nein,oberer Bogen Wald
+236,2011,nein,oberer Bogen Wald
+236,2015,nein,oberer Bogen Wald
+236,2020,ja,Skiweg mit Kehre gerodet
+236,2023,ja,ganzer Skiweg mit Kehre als Waldschneise offen
+237,1989-1990,ja,offener Streifen am Waldrand schon vorhanden
+237,1992-1997,ja,offener Streifen
+238,1970-1974,nein,Blockhang/Weide
+238,2003,ja,planiertes Band
+239,1970-1974,nein,Blockhang/Weide
+239,2003,ja,Planierung und Weg
+240,1970-1974,unklar,Weide am Bach
+240,2003,unklar,Weide mit Weg
+241,2003,nein,Weide ohne Planierung
+241,2009,ja,planiertes Band
+242,1989-1990,ja,Schneise schon vorhanden
+242,1992-1997,ja,Schneise
+243,1989-1990,ja,planierte Trasse um den Wald schon vorhanden
+243,1992-1997,ja,Trasse
+244,1982-1985,unklar,hochalpiner Hang
+244,1992-1997,unklar,hochalpiner Hang; keine Planierung
+245,1982-1985,unklar,hochalpiner Hang/Gletscherrand
+245,1992-1997,unklar,hochalpiner Hang; keine Planierung
+246,1982-1985,unklar,hochalpiner Hang/Gletscherrand
+246,1992-1997,unklar,hochalpiner Hang; keine Planierung
+247,1982-1985,unklar,hochalpiner Hang/Gletscherrand
+247,1992-1997,unklar,hochalpiner Hang; keine Planierung
+248,1982-1985,unklar,hochalpiner Hang/Gletscherrand
+248,1992-1997,unklar,hochalpiner Hang; keine Planierung
+249,1999,nein,Almweide ohne Planierung
+249,2003,unklar,neuer Weg und Station; Piste selbst nicht planiert
+250,1999,unklar,Schnee
+250,2003,ja,planierter Hang an neuer Station
+251,1999,nein,schneefreie Teile ohne Planierung
+251,2003,ja,planierter Hang
+252,1999,nein,Almweide
+252,2003,unklar,Almweide; neuer Weg quert; Piste nicht planiert
+253,1999,nein,Almweide
+253,2003,unklar,Almweide; Piste nicht planiert
+254,1999,nein,Almweide/Schnee
+254,2003,unklar,neue Liftstützen; Piste nicht planiert
+255,1999,unklar,Almweide neben Fahrweg; keine Planierung erkennbar
+255,2003,unklar,Almweide; keine klare Änderung
+256,1999,unklar,Bach/Fahrweg im Tal
+256,2003,unklar,Schatten; Fahrweg
+257,1999,unklar,Fahrweg schon 1999 vorhanden
+257,2003,unklar,Fahrweg verbreitert?
+258,1999,unklar,Almweide im Ortsbereich
+258,2003,unklar,Almweide; keine klare Änderung
+259,1989-1990,nein,Wald im Polygon
+259,1992-1997,nein,Wald im Polygon; Schneise knapp östlich sichtbar
+259,1999,nein,Wald
+259,2003,nein,Wald
+259,2006,nein,Wald
+259,2011,nein,Wald; Fahrweg östlich
+259,2015,nein,Wald
+259,2020,ja,gerodeter Streifen mit Weg
+259,2023,ja,Polygon als offener Streifen mit Weg
+260,1989-1990,nein,Wald im Polygon
+260,1992-1997,nein,Wald im Polygon
+260,1999,nein,Wald
+260,2003,nein,Wald
+260,2006,nein,Wald
+260,2011,nein,Wald; Fahrweg quert
+260,2015,nein,Wald
+260,2020,ja,überwiegend gerodet mit Weg
+260,2023,ja,Polygon überwiegend offen mit Weg
+261,1982-1985,ja,offene Fläche im Wald schon 1982-85
+261,1992-1997,ja,offene Fläche
+262,1982-1985,unklar,schmaler Skiweg im Wald nicht auflösbar
+262,1992-1997,unklar,schmaler Skiweg im Wald nicht auflösbar
+263,1989-1990,ja,Schneise entlang Polygon erkennbar
+263,1992-1997,ja,Schneise hell
+264,1989-1990,nein,überwiegend Wald; Fahrweg westlich
+264,1992-1997,nein,überwiegend Wald; schwache Linie
+264,1999,nein,Wald
+264,2003,nein,Wald
+264,2006,nein,Wald
+264,2011,nein,Wald
+264,2015,nein,Wald
+264,2020,ja,gerodet; neue Liftstation
+264,2023,ja,gerodet; neue Liftstation und Wege
+265,1982-1985,unklar,Weide mit Einzelbäumen
+265,1992-1997,unklar,Weide mit Einzelbäumen
+266,1982-1985,unklar,offene Weide
+266,1992-1997,unklar,offene Weide
+267,1982-1985,unklar,offene Fläche an Hütte
+267,1999,unklar,offene Fläche an Hütte
+268,1982-1985,ja,Skiweg-Serpentinen im Wald sichtbar
+268,1992-1997,ja,Skiweg-Serpentinen
+269,1989-1990,ja,Weg-Schneise im Wald (westl. Teil ohne Daten)
+269,1992-1997,ja,Weg-Schneise
+270,1982-1985,unklar,offene Weide
+270,1992-1997,unklar,offene Weide
+271,1982-1985,nein,überwiegend Wald; oben kleine Lücke
+271,1992-1997,nein,überwiegend Wald; oben offen
+271,1999,nein,Wald
+271,2003,nein,Wald
+271,2006,nein,Wald
+271,2008,nein,Wald
+271,2011,ja,unterer Teil gerodet; neue Station
+271,2015,ja,offen
+271,2020,ja,offen
+271,2023,ja,offene Wiese; neues Gebäude
+272,1982-1985,unklar,Weide an Fahrweg
+272,1992-1997,unklar,Weide an Fahrweg
+273,1989-1990,ja,Skiweg im Wald sichtbar
+273,1992-1997,ja,Skiweg im Wald
+274,1982-1985,unklar,offene Fläche an Fahrweg/Hütte
+274,1992-1997,unklar,offene Fläche an Fahrweg/Hütte
+275,1970-1974,nein,Waldteil noch geschlossen
+275,2003,ja,breite Schneise im Wald
+276,1970-1974,nein,Serpentinen im Wald fehlen
+276,2003,ja,Serpentinen-Skiweg im Wald
+277,1970-1974,nein,geschlossener Wald
+277,2003,ja,breite Schneise
+278,1970-1974,unklar,oben offen; unten Wald
+278,2003,ja,Schneise durchgehend
+279,1970-1974,nein,Waldteile geschlossen; nur Mittelteil offen
+279,2003,ja,Schneisen im Wald
+280,1970-1974,ja,Skiweg mit Serpentinen deutlich
+280,2003,ja,Skiweg
+281,1970-1974,nein,Wald
+281,2003,ja,schmaler Skiweg im Wald
+282,1970-1974,ja,schmale Schneise sichtbar
+282,2003,ja,Schneise
+283,1970-1974,ja,Skiweg mit Serpentinen sichtbar
+283,2003,ja,Skiweg
+284,1970-1974,ja,Skiweg deutlich
+284,2003,ja,Skiweg
+285,1970-1974,nein,westlicher Teil Wald; Kehre mit Weg; östlicher Teil Wiese
+285,2003,nein,westlicher Teil weiter Wald
+285,2023,nein,westlicher Teil weiter Wald; Kehre mit Weg
+286,1970-1974,unklar,Waldteil nur schwach erkennbar; unten Weide
+286,2003,ja,Skiweg im Wald deutlich
+287,1970-1974,ja,breiter offener Streifen im Wald
+287,2003,ja,Skiweg
+288,1970-1974,ja,offener Streifen am Bach im Wald
+288,2003,ja,Piste
+289,1970-1974,ja,Schneise deutlich
+289,2003,ja,Schneise
+290,1970-1974,unklar,überwiegend Wiese; östlicher Waldteil nicht erkennbar
+290,2003,ja,Skiweg im östlichen Waldteil
+291,1970-1974,ja,offener Streifen am Bach im Wald
+291,2003,ja,Piste
+292,1970-1974,ja,Skiweg im Wald deutlich
+292,2003,ja,Skiweg
+293,1970-1974,ja,Schneisen überwiegend sichtbar
+293,2003,ja,Schneisen
+294,1970-1974,nein,alpines Gelände unverändert
+294,2003,unklar,Fahrspuren; keine klare Planierung
+295,1970-1974,nein,alpines Gelände unverändert
+295,2003,ja,breite planierte Piste an neuer Bergstation
+296,1970-1974,nein,alpines Gelände unverändert
+296,2003,unklar,Almfläche mit Fahrspuren
+297,1970-1974,nein,alpines Gelände unverändert
+297,2003,unklar,Almfläche an neuer Bergstation; keine klare Planierung
+298,1970-1974,ja,Weg-Schneisen im Wald überwiegend sichtbar (vor Lift-Jahr 1980)
+298,2001,ja,Skiweg
+299,1970-1974,ja,Weg-Schneise im Wald sichtbar; oberer Teil schwach
+299,2001,ja,Skiweg
+300,1970-1974,nein,Waldteil ohne Schneise; nur Ostteil offen
+300,2001,ja,schmaler Skiweg im Wald
+301,1970-1974,unklar,Weide/lichter Wald; unten Fahrweg
+301,2001,unklar,Weide/lichter Wald; Fahrweg
+302,1970-1974,unklar,lichter Wald/Weide
+302,2001,unklar,Fahrweg am Waldrand
+303,1970-1974,ja,offener Streifen schon 1970-74
+303,2003,ja,Piste
+304,1950-1954,unklar,Almweide mit Wegen
+304,2003,unklar,Almweide mit Wegen
+305,1970-1974,unklar,teils offen; Ostteil Zwergsträucher
+305,2003,unklar,Almweide
+306,1970-1974,unklar,Wiese am Ortsrand
+306,2003,unklar,Wiese am Ortsrand
+307,1989-1990,ja,Schneise im Wald sichtbar (Ostende ohne Daten)
+307,1992-1997,ja,Schneise im Wald
+308,1989-1990,unklar,offene Weide
+308,1992-1997,unklar,offene Weide
+309,1989-1990,ja,planierter Streifen schon 1989-90
+309,1992-1997,ja,offener Streifen
+310,1989-1990,unklar,offene Weide an Hütte
+310,1992-1997,unklar,offene Weide an Hütte
+311,1989-1990,ja,Schneise im Wald sichtbar
+311,1992-1997,ja,Schneise im Wald
+312,1989-1990,nein,geschlossener Wald im Polygon
+312,1992-1997,ja,frisch geschlagene Schneise
+313,1970-1974,ja,offener Streifen am Waldrand schon 1970-74
+313,2003,ja,Schneise
+314,1989-1990,unklar,Weide an Fahrweg
+314,1992-1997,unklar,Weide an Fahrweg

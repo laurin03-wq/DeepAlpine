@@ -257,7 +257,7 @@ def main():
                            "datenanteil_piste": round(anteil, 3), "m_pro_pixel": round(px, 2),
                            "breite_px": breite, "hoehe_px": hoehe,
                            "ohne_daten_uebersprungen": "; ".join(u for u in uebersprungen if u.startswith(k["rolle"]))})
-            print(f"{p.nr:2d} {p.skigebiet[:22]:22s} {p.jahr} {k['rolle']:10s} {jg:10s} {k['layer']:40s} "
+            print(f"{p.nr:2d} {(p.skigebiet if isinstance(p.skigebiet, str) else '-')[:22]:22s} {p.jahr} {k['rolle']:10s} {jg:10s} {k['layer']:40s} "
                   f"Daten {anteil:.0%}  {breite}x{hoehe} px à {px:.2f} m", flush=True)
         if bilder:   # Vergleichsbild: alle Jahrgänge nebeneinander, längste Seite je Bild 1400 px
             f = min(1.0, 1400 / max(breite, hoehe))
