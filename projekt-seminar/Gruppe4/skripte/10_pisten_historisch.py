@@ -136,7 +136,18 @@ def main():
             w = berg.loc[lifte.distance(top).idxmin()]
             info[i] = dict(jahr=int(w.erstes_jahr), lift=w.lift, skigebiet=w.skigebiet, lift_sicher=int(w.sicher),
                            methode="nächster Lift", entfernung_m=round(float(top.distance(w.geometry))))
-    zeilen = [dict(osm_id=p.osm_id, name=p.get("name") or p.get("piste:name"),
+    # Korrigierte Pisten ohne Zugang-Lift: Skigebiet (nur Zuordnung, nicht Jahr) vom Netz-Nachbarn oder nächsten Lift
+    for i in fest:
+        if info[i]["skigebiet"] is None or pd.isna(info[i]["skigebiet"]):
+            top = tops[i]
+            kand = [j for j in sindex.query(top.buffer(NETZ_ABSTAND)) if j != i and j not in fest
+                    and info[j]["skigebiet"] is not None and pisten.geometry[j].distance(top) <= NETZ_ABSTAND]
+            if kand:
+                info[i]["skigebiet"], info[i]["lift"] = info[kand[0]]["skigebiet"], info[kand[0]]["lift"]
+            else:
+                w = berg.loc[lifte.distance(top).idxmin()]
+                info[i]["skigebiet"], info[i]["lift"] = w.skigebiet, w.lift
+    zeilen =[dict(osm_id=p.osm_id, name=p.get("name") or p.get("piste:name"),
                    flaeche=p.geometry.geom_type.endswith("Polygon"), **info[i], geometry=p.geometry)
               for i, p in pisten.iterrows()]
     pj = gpd.GeoDataFrame(zeilen, crs=crs)

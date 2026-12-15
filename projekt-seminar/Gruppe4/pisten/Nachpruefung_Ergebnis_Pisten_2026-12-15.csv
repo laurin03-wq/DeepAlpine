@@ -1,0 +1,215 @@
+nr,gruppe,kriterium,land,skigebiet,name,osm_id,jahr,lift_sicher,wald_umgebung_2025,flaeche_m2,ergebnis,bau_laut_orthofoto,korrektur_jahr,falsches_stichjahr,bemerkung
+101,schon 1990,Waldschneise,Tirol,Fendels,,way/254373778,1976,1,0.88,8041.0,bestätigt,vor 1974,,,schmale Schneise mit Weg schon 1970-74
+102,schon 1990,Waldschneise,Tirol,Fendels,,way/254374187,1976,1,0.67,14123.0,unklar,1974–2003,,,Schneise 1970-74 noch Wald; Lift-Jahr 1976 bleibt
+103,schon 1990,Waldschneise,Tirol,Fendels,Südabfahrt,way/138021814,1980,0,0.59,13057.0,unklar,,,,Piste auf bestehendem Weg am Waldrand (schon 1970-74); Lift-Jahr bleibt
+104,schon 1990,Waldschneise,Tirol,Fendels,Südabfahrt,way/226441332,1980,0,0.72,40235.0,unklar,vor 2003,,,1970-74 Trasse nicht abgrenzbar; Lift-Jahr bleibt
+105,schon 1990,Waldschneise,Tirol,Fendels,,way/254374512,1980,0,0.6,4216.0,unklar,1974–2003,,,Lichtung erst 2003; Lift-Jahr bleibt
+106,schon 1990,Waldschneise,Tirol,Fendels,,way/254374513,1980,0,0.89,5300.0,unklar,1974–2003,,,Lichtung erst 2003; Lift-Jahr bleibt
+107,schon 1990,Waldschneise,Tirol,Fendels,Nordabfahrt,way/92795353,1980,0,0.87,55522.0,unklar,1974–2003,,,Schneise erst 2003 deutlich; Lift-Jahr bleibt
+108,neu nach 1990,Waldschneise,Tirol,Fendels,Südabfahrt,way/138021838,1997,1,0.63,2587.0,unklar,,,,kurze Verbindung auf bestehendem Weg
+109,neu nach 1990,Waldschneise,Tirol,Fendels,Südabfahrt,way/254373779,1997,1,0.92,5236.0,unklar,,,,Wiese; nicht abgrenzbar
+110,schon 1990,Waldschneise,Tirol,Hochoetz,Ochsengarten,way/1578277673,1965,1,0.84,8196.0,unklar,1974–2001,,,Schneise erst 2001; Lift-Jahr bleibt
+111,schon 1990,Waldschneise,Tirol,Hochoetz,Skiroute,way/704826458,1965,1,0.77,25483.0,unklar,in keinem Jahrgang,,,"bis 2023 keine Schneise, nur schmaler Weg im Wald (Skiweg nicht auflösbar oder Lageabweichung)"
+112,schon 1990,Waldschneise,Tirol,Hochoetz,,way/1578273404,1975,1,0.62,6935.0,unklar,in keinem Jahrgang,,,bis 2023 nur Fahrweg im lichten Wald; keine Schneise
+113,schon 1990,Waldschneise,Tirol,Hochoetz,Brunnenkopf,way/1578274754,1975,1,0.61,5391.0,unklar,,,,Piste auf Weg im lichten Wald
+114,schon 1990,Waldschneise,Tirol,Hochoetz,Skiroute 5,way/1578274755,1975,1,0.71,7698.0,unklar,in keinem Jahrgang,,,bis 2023 lichter Wald; keine Schneise
+115,schon 1990,Waldschneise,Tirol,Hochoetz,Brunnenkopf Süd,way/201629816,1975,1,0.67,13669.0,unklar,1974–2001,,,Trasse erst 2001 deutlich; Lift-Jahr bleibt
+116,schon 1990,Waldschneise,Tirol,Hochoetz,,way/201629818,1975,1,0.99,40231.0,unklar,1974–2001,,,Trasse erst 2001; Lift-Jahr bleibt
+117,schon 1990,Waldschneise,Tirol,Hochoetz,,way/201629819,1975,1,0.61,17574.0,unklar,1974–2001,,,Trasse erst 2001; Lift-Jahr bleibt
+118,schon 1990,Waldschneise,Tirol,Hochoetz,,way/258599443,1975,1,0.68,11855.0,unklar,1974–2001,,,Schneise erst 2001; Lift-Jahr bleibt
+119,schon 1990,Waldschneise,Tirol,Hochoetz,,way/49244719,1975,1,0.96,33608.0,unklar,Teil 2001–2023,,,"Hauptteil Weide schon 1970-74 offen; nur oberer Waldbogen erst 2023 als schmaler Skiweg sichtbar; Teilfläche, Lift-Jahr bleibt"
+120,schon 1990,Waldschneise,Tirol,Hochoetz,Brunnenkopf Süd,way/49244722,1975,1,0.91,14339.0,unklar,1974–2001,,,Trasse erst 2001 deutlich; Lift-Jahr bleibt
+121,schon 1990,Waldschneise,Tirol,Hochoetz,Brunnenkopf,way/49244724,1975,1,0.88,4205.0,unklar,,,,Weide; nicht abgrenzbar
+122,schon 1990,Waldschneise,Tirol,Hochoetz,Skiroute,way/704826457,1975,1,1.0,11045.0,unklar,1974–2001,,,Piste auf Forstweg (1974–2001 gebaut); Lift-Jahr bleibt
+123,schon 1990,Waldschneise,Tirol,Hochoetz,,way/764208089,1975,1,0.91,3309.0,unklar,1974–2001,,,Planierung erst 2001; Lift-Jahr bleibt
+124,schon 1990,Waldschneise,Tirol,Hochoetz,Ochsengarten,way/764208091,1975,1,1.0,33230.0,unklar,1954–2001,,,Piste auf Forstweg; Lift-Jahr bleibt
+125,schon 1990,Waldschneise,Tirol,Hochoetz,,way/764208092,1975,1,0.93,8222.0,unklar,1974–2001,,,Band erst 2001; Lift-Jahr bleibt
+126,schon 1990,Waldschneise,Tirol,Hochoetz,Skiroute,way/764208093,1975,1,0.98,11636.0,unklar,,,,Piste auf Forstweg; Lift-Jahr bleibt
+127,schon 1990,Waldschneise,Tirol,Hochoetz,,way/764208094,1975,1,0.84,9391.0,unklar,,,,"unten Weide; oberer Teil 2001 Wald, 2023 an neuer Station teils offen; Teilfläche, Lift-Jahr bleibt"
+128,schon 1990,Waldschneise,Tirol,Hochoetz,Ochsengarten,way/93716245,1975,1,0.97,9369.0,unklar,1954–2001,,,Schneise erst 2001; Lift-Jahr bleibt
+129,neu nach 1990,Waldschneise + unsicher neu,Tirol,Hochoetz,,way/1578275960,1998,1,0.89,7607.0,bestätigt,1974–2001,,,Trasse (Weg) neu
+130,neu nach 1990,Waldschneise + unsicher neu,Tirol,Hochoetz,,way/1578275961,1998,1,0.5,3158.0,unklar,,,,Weide; nicht abgrenzbar
+131,neu nach 1990,unsicher neu,Tirol,Hochoetz,Ziehweg,way/1578275962,1998,1,0.23,2746.0,unklar,,,,Weide; nicht abgrenzbar
+132,neu nach 1990,Waldschneise + unsicher neu,Tirol,Hochoetz,,way/1578275963,1998,1,0.75,2285.0,unklar,,,,Weide; nicht abgrenzbar
+133,neu nach 1990,Waldschneise + unsicher neu,Tirol,Hochoetz,,way/1578275964,1998,1,0.58,2853.0,bestätigt,1974–2001,,,
+134,neu nach 1990,Waldschneise,Tirol,Hochoetz,,way/389071349,1998,1,0.72,12687.0,bestätigt,1974–2001,,,frisch planiert 2001
+135,neu nach 1990,Waldschneise,Tirol,Hochoetz,Skiweg Mohrenkopf,way/50555611,1998,1,0.8,15646.0,bestätigt,1974–2001,,,
+136,neu nach 1990,unsicher neu,Tirol,Hochoetz,,way/764208083,1998,1,0.0,3192.0,unklar,,,,Weide; nicht abgrenzbar
+137,neu nach 1990,unsicher neu,Tirol,Hochoetz,,way/778509921,1998,1,0.0,2423.0,unklar,,,,Weide; nicht abgrenzbar
+138,neu nach 1990,unsicher neu,Tirol,Hochoetz,,way/778509922,1998,1,0.0,2543.0,unklar,,,,Weide; nicht abgrenzbar
+139,neu nach 1990,unsicher neu,Tirol,Hochoetz,,way/778509923,1998,1,0.0,2651.0,unklar,,,,Weide mit Weg
+140,neu nach 1990,Waldschneise,Tirol,Hochoetz,,way/93716565,1998,1,0.63,8202.0,unklar,,,,Piste auf bestehendem Weg
+141,neu nach 1990,unsicher neu,Tirol,Hochoetz,Wetterkreuzbahn,way/150275373,2011,0,0.0,14367.0,unklar,,,,Almweide ohne sichtbare Planierung
+142,neu nach 1990,unsicher neu,Tirol,Hochoetz,Skiroute 3,way/1578277671,2011,0,0.0,7826.0,bestätigt,2010–2015,,,neuer Weg/Planierung an neuer Station
+143,neu nach 1990,unsicher neu,Tirol,Hochoetz,Wetterkreuz Couloir,way/704826459,2011,0,0.0,17492.0,unklar,,,,Almweide ohne sichtbare Planierung
+144,neu nach 1990,unsicher neu,Tirol,Hochoetz,Ziehweg schmal,way/778508312,2011,0,0.04,7001.0,unklar,,,,Piste auf Fahrweg (schon 2010)
+145,neu nach 1990,unsicher neu,Tirol,Hochoetz,Ziehweg,way/778508313,2011,0,0.22,18805.0,unklar,,,,Piste auf Serpentinenweg (schon 2010)
+146,schon 1990,Waldschneise,Tirol,Hochzeiger,zur Stalderhütte,way/47994481,1965,1,0.67,8887.0,unklar,,,,Weide; nicht abgrenzbar
+147,schon 1990,Waldschneise,Tirol,Hochzeiger,zur Talabfahrt,way/47994483,1965,1,0.73,8945.0,unklar,,,,Weide mit Einzelbäumen; nicht abgrenzbar
+148,schon 1990,Waldschneise,Tirol,Hochzeiger,zur Panoramabahn,way/47994485,1965,1,0.62,7418.0,unklar,,,,Weide mit Einzelbäumen; nicht abgrenzbar
+149,schon 1990,Waldschneise,Tirol,Hochzeiger,Familienabfahrt,way/47994491,1965,1,0.5,9597.0,unklar,,,,Weide; nicht abgrenzbar
+150,schon 1990,Waldschneise,Tirol,Hochzeiger,Zirben-Abfahrt,way/214442904,1967,0,0.88,23783.0,unklar,1974–2001,,,Piste auf Fahrweg (1974–2001 gebaut); Lift-Jahr bleibt
+151,schon 1990,Waldschneise,Tirol,Hochzeiger,Zirbenfall-Abfahrt,way/214442906,1967,0,0.86,2717.0,unklar,,,,lichter Wald/Waldrand; auch 2023 keine klare Schneise
+152,schon 1990,Waldschneise,Tirol,Hochzeiger,Zirbenfall-Abfahrt,way/214442907,1967,0,0.68,4627.0,unklar,,,,Lichtung/Weide schon 1970-74; nicht abgrenzbar
+153,schon 1990,Waldschneise,Tirol,Hochzeiger,Panorama-Abfahrt,way/47994463,1967,0,1.0,53904.0,bestätigt,vor 1974,,,Schneise schon 1970-74
+154,schon 1990,Waldschneise,Tirol,Hochzeiger,Panorama-Abfahrt,way/47994466,1967,0,1.0,11787.0,bestätigt,vor 1974,,,Schneise schon 1970-74
+155,schon 1990,Waldschneise,Tirol,Hochzeiger,Zollberg Abfahrt,way/1504424553,1982,1,0.57,11364.0,unklar,1974–2001,,,Band erst 2001; Lift-Jahr bleibt
+156,schon 1990,Waldschneise,Tirol,Hochzeiger,Zollberg Abfahrt,way/1504424554,1982,1,0.8,3229.0,unklar,,,,Weide; nicht abgrenzbar
+157,schon 1990,Waldschneise,Tirol,Hochzeiger,Zollberg Abfahrt,way/47994513,1982,1,0.68,22787.0,unklar,,,,Weide; nicht abgrenzbar
+158,schon 1990,Waldschneise,Tirol,Hochzeiger,Talabfahrt,way/47994515,1984,1,0.63,6317.0,unklar,,,,Wiese; nicht abgrenzbar
+159,schon 1990,Waldschneise,Tirol,Hochzeiger,Zirben-Abfahrt,way/47994517,1986,0,0.86,5444.0,falsch,2006–2010,2010,1990 2000,"Hochzeiger: 2001 und 2005 lichter Wald, 2010 neues Gebäude und Fläche gerodet"
+160,neu nach 1990,unsicher neu,Tirol,Kaunertaler Gletscher,Parkplatz,way/1125721382,1991,1,0.0,11814.0,unklar,,,,Bachbett; nicht abgrenzbar
+161,neu nach 1990,unsicher neu,Tirol,Kaunertaler Gletscher,Weissseeclasic,way/1125721390,1997,1,0.0,9606.0,unklar,,,,Gletscherpiste
+162,neu nach 1990,unsicher neu,Tirol,Kaunertaler Gletscher,Weissseegenuss,way/1387387839,1997,1,0.0,2082.0,unklar,,,,Gletscherpiste
+163,neu nach 1990,unsicher neu,Tirol,Kaunertaler Gletscher,,way/1552084078,1997,1,0.0,10762.0,unklar,,,,Gletscherpiste
+164,neu nach 1990,unsicher neu,Tirol,Kaunertaler Gletscher,Ferner West,way/432048567,1997,0,0.0,20558.0,unklar,,,,Gletscherpiste
+165,neu nach 1990,unsicher neu,Tirol,Kaunertaler Gletscher,Ferner Ost,way/60925590,1997,0,0.0,16940.0,unklar,,,,Gletscherpiste
+166,neu nach 1990,unsicher neu,Tirol,Kaunertaler Gletscher,Express,way/60925595,1997,1,0.0,9086.0,unklar,,,,Gletscherpiste
+167,neu nach 1990,unsicher neu,Tirol,Kaunertaler Gletscher,Eisschwung,way/786994043,1997,1,0.0,11262.0,unklar,,,,Gletscherpiste
+168,neu nach 1990,unsicher neu,Tirol,Kaunertaler Gletscher,Freier Fall,way/1125721386,2015,1,0.0,5677.0,bestätigt,2010–2015,,,Unterführung neu 2015
+169,neu nach 1990,unsicher neu,Tirol,Kaunertaler Gletscher,18 Wiesejaggl,way/1387387840,2025,0,0.0,14091.0,falsch,2016–2020,2020,,"Karlesjoch: 2015 Geröllhang, 2020 Lift und planierter Hang; vor Lift-Jahr 2025 (ändert kein Stichjahr)"
+170,neu nach 1990,unsicher neu,Tirol,Kaunertaler Gletscher,14,way/1435081415,2025,0,0.0,16988.0,falsch,2016–2020,2020,,"Karlesjoch: 2003 Gletscher, 2020 Lift und Planierung; vor Lift-Jahr 2025 (ändert kein Stichjahr)"
+171,neu nach 1990,unsicher neu,Tirol,Kaunertaler Gletscher,,way/1435081419,2025,0,0.0,5117.0,unklar,,,,Geröllhang an der Station; keine Planierung erkennbar
+172,neu nach 1990,unsicher neu,Tirol,Kaunertaler Gletscher,Vronitunnel Tunnel,way/1462056604,2025,0,0.0,4560.0,unklar,,,,Felsrinne/Geröll; nicht präpariert erkennbar
+173,neu nach 1990,unsicher neu,Tirol,Kaunertaler Gletscher,,way/1552084081,2025,0,0.0,3703.0,unklar,,,,Geröll am ehemaligen Gletscherrand
+174,neu nach 1990,unsicher neu,Tirol,Kaunertaler Gletscher,Wiesejaggl,way/324583682,2025,0,0.0,18894.0,falsch,2016–2020,2020,,Karlesjoch: 2020 planierter Streifen mit Schneedepots; vor Lift-Jahr 2025 (ändert kein Stichjahr)
+175,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Stieralmabfahrt II,way/1130713542,1974,1,0.93,24908.0,bestätigt,vor 1990,,,Schneise im Südtiroler Bild 1989/90
+176,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,1 Talabfahrt Bergkastel,way/1130713549,1974,1,0.66,6329.0,unklar,Teil 2021–2023,,,"Westhälfte schon 2003 Wiese; Waldstreifen im Ostteil erst 2023 mit neuer Bahn gerodet; Teilfläche, Lift-Jahr bleibt"
+177,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Waldabfahrt,way/1130713556,1974,1,1.0,3067.0,unklar,1954–2003,,,Verbindung erst 2003 sichtbar; Lift-Jahr bleibt
+178,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Westabfahrt,way/1130713573,1974,1,0.89,6692.0,bestätigt,vor 1990,,,Weg/offener Streifen im Südtiroler Bild 1989/90
+179,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,,way/1131180918,1974,1,0.64,4854.0,unklar,,,,Piste auf Weg
+180,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Talabfahrt Bergkastel,way/1131198494,1974,1,1.0,3145.0,unklar,,,,Fläche heute Gebäude
+181,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Waldabfahrt,way/1131198502,1974,1,0.62,2071.0,unklar,1954–2003,,,offen erst 2003; Lift-Jahr bleibt
+182,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Waldabfahrt,way/1131198503,1974,1,0.58,2845.0,unklar,1954–2003,,,nur teilweise offen
+183,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Waldabfahrt,way/1131198504,1974,1,0.61,2249.0,unklar,1954–2003,,,"1950-54 Wald, ab 2003/2007 offene Wiese mit Weg (2003 zuerst als Wald gelesen, Schatten); Lift-Jahr bleibt"
+184,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Stieralmabfahrt I,way/1235252322,1974,1,0.77,13600.0,bestätigt,vor 1990,,,Weg/Streifen im Südtiroler Bild 1989/90
+185,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Avagrassabfahrt,way/136520574,1974,1,0.6,103032.0,unklar,1954–2003,,,Talabfahrt; Trasse im Wald erst 2003; Lift-Jahr bleibt
+186,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Stieramlabfahrt II,way/136631856,1974,1,0.86,22662.0,bestätigt,vor 1990,,,Schneise im Südtiroler Bild 1989/90
+187,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,,way/1486359293,1974,1,0.8,27042.0,unklar,1954–2003,,,Rodung erst 2003 sichtbar; Lift-Jahr bleibt
+188,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,,way/1486359298,1974,1,0.5,15982.0,bestätigt,vor 1990,,,Streifen im Südtiroler Bild 1989/90
+189,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,,way/1486359301,1974,1,1.0,4698.0,bestätigt,vor 1990,,,Streifen im Südtiroler Bild 1989/90
+190,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,,way/1486359308,1974,1,1.0,3054.0,bestätigt,vor 1990,,,Weg-Schneise im Südtiroler Bild 1989/90
+191,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,,way/1486359309,1974,1,1.0,7758.0,unklar,,,,Weide/lichter Wald; nicht abgrenzbar
+192,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,,way/1486359310,1974,1,0.69,16213.0,bestätigt,vor 1990,,,Schneise im Südtiroler Bild 1989/90
+193,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,,way/1486361125,1974,1,1.0,37974.0,bestätigt,vor 1990,,,Streifen im Südtiroler Bild 1989/90
+194,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,,way/1486361126,1974,1,1.0,6511.0,bestätigt,vor 1990,,,Streifen im Südtiroler Bild 1989/90
+195,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,,way/1486361127,1974,1,1.0,8508.0,unklar,1974–2003,,,Schneise erst 2003; Lift-Jahr bleibt
+196,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Almabfahrt Alpboden,way/156255232,1974,1,0.67,22511.0,bestätigt,vor 1990,,,Schneise im Südtiroler Bild 1989/90
+197,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Westabfahrt,way/251858394,1974,1,0.8,56880.0,bestätigt,vor 1990,,,Weg-Schneise im Südtiroler Bild 1989/90
+198,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Almabfahrt Almboden,way/251858395,1974,1,0.5,5319.0,bestätigt,vor 1990,,,Streifen im Südtiroler Bild 1989/90
+199,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,,way/301095842,1974,1,1.0,30683.0,unklar,1954–2003,,,Forstweg-Schneise erst 2003; Lift-Jahr bleibt
+200,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,,way/301095844,1974,1,1.0,7968.0,unklar,in keinem Jahrgang,,,bis 2023 Waldrand am Bach mit Weg; keine Schneise
+201,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Bullenabfahrt,way/477919891,1974,1,0.84,15290.0,bestätigt,vor 1990,,,Streifen im Südtiroler Bild 1989/90
+202,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Waldabfahrt,way/51001302,1974,1,0.87,70024.0,unklar,1974–2003,,,Schneise erst 2003; Lift-Jahr bleibt
+203,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Talabfahrt Bergkastel,way/51002606,1974,1,0.84,64938.0,unklar,1974–2003,,,Schneise erst 2003; Lift-Jahr bleibt
+204,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Stieralmabfahrt I,way/564068348,1974,1,0.99,29611.0,bestätigt,vor 1990,,,Schneise im Südtiroler Bild 1989/90
+205,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Piengabfahrt,way/771724371,1974,1,0.62,7520.0,unklar,,,,Waldrand/Weide; nicht abgrenzbar
+206,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Piengabfahrt,way/771724373,1974,1,1.0,2054.0,unklar,,,,kleine Fläche am Waldrand
+207,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Piengabfahrt,way/771724374,1974,1,0.67,2720.0,bestätigt,vor 1974,,,Streifen schon 1970-74
+208,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Piengabfahrt,way/771724375,1974,1,0.74,14174.0,unklar,1954–2003,,,Schneise erst 2003; Lift-Jahr bleibt
+209,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,,way/1486334400,1975,0,1.0,4747.0,unklar,,,,Weide; nicht abgrenzbar
+210,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Die Schwarze,way/477923710,1975,0,0.6,7867.0,unklar,,,,Weide; nicht abgrenzbar
+211,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Wiegenabfahrt,way/50999751,1975,0,0.52,72740.0,unklar,,,,Almweide; nicht abgrenzbar
+212,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,,way/1486334409,1985,0,1.0,34859.0,unklar,1974–2003,,,Schneise erst 2003; Lift-Jahr bleibt
+213,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,,way/1486334411,1985,0,1.0,19892.0,unklar,1954–2003,,,Schneise erst 2003; Lift-Jahr bleibt
+214,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,,way/1486334414,1985,0,0.57,39216.0,unklar,,,,Weide; nicht abgrenzbar
+215,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,,way/1486334415,1985,0,1.0,10735.0,unklar,,,,Weide; nicht abgrenzbar
+216,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Piengabfahrt,way/51000037,1985,0,0.66,24936.0,unklar,1974–2003,,,Schneise erst 2003; Lift-Jahr bleibt
+217,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Jagerhüttlabfahrt,way/771724839,1985,0,0.62,16300.0,unklar,,,,Weide; nicht abgrenzbar
+218,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Talabfahrt Bergkastel,way/1054180959,1986,1,1.0,3965.0,unklar,,,,Weide mit Weg; nicht abgrenzbar
+219,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Talabfahrt Bergkastel,way/1235252330,1986,1,0.65,41296.0,bestätigt,vor 1990,,,Schneise im Südtiroler Bild 1989/90
+220,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,,way/1486361124,1986,0,1.0,7245.0,unklar,in keinem Jahrgang,,,bis 2023 lichter Wald; keine Schneise
+221,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,,way/1486361128,1986,1,0.83,30607.0,bestätigt,vor 1990,,,Schneise im Südtiroler Bild 1989/90
+222,schon 1990,Waldschneise,Tirol,Nauders am Reschenpass,Südhang,way/251853108,1986,0,0.93,17038.0,unklar,,,,lichter Wald/Weide; nicht abgrenzbar
+223,schon 1990,Waldschneise,Tirol,Obergurgl-Hochgurgl,4,way/332813703,1954,1,1.0,6395.0,unklar,,,,Weide; nicht abgrenzbar
+224,schon 1990,Waldschneise,Tirol,Obergurgl-Hochgurgl,4a,way/542783111,1954,1,0.61,12631.0,unklar,,,,Weide; nicht abgrenzbar
+225,schon 1990,Waldschneise,Tirol,Obergurgl-Hochgurgl,,way/566215533,1954,0,0.54,13132.0,bestätigt,vor 1974,,,Planierung schon 1970-74
+226,schon 1990,Waldschneise,Tirol,Obergurgl-Hochgurgl,5,way/95137644,1954,0,0.69,22536.0,bestätigt,vor 1974,,,Planierung schon 1970-74
+227,schon 1990,Waldschneise,Tirol,Obergurgl-Hochgurgl,4,way/95137656,1954,0,0.52,31600.0,bestätigt,vor 1974,,,Planierung schon 1970-74
+228,schon 1990,Waldschneise,Tirol,Obergurgl-Hochgurgl,,way/1552087275,1966,1,0.65,9730.0,unklar,,,,lichter Wald; keine Schneise nötig
+229,schon 1990,Waldschneise,Tirol,Obergurgl-Hochgurgl,,way/508236931,1966,1,0.67,17165.0,unklar,,,,lichter Wald; keine Schneise nötig
+230,schon 1990,Waldschneise,Tirol,Obergurgl-Hochgurgl,12,way/871957815,1970,0,0.5,4437.0,unklar,,,,lichter Wald; keine Schneise nötig
+231,schon 1990,Waldschneise,Tirol,Obergurgl-Hochgurgl,,way/91611266,1972,1,0.63,42865.0,bestätigt,vor 1974,,,Trasse schon 1970-74
+232,schon 1990,Waldschneise,Südtirol,Pfelders Ski Resort,,way/245201977,1980,0,0.9,5382.0,unklar,in keinem Jahrgang,,,"bis 2023 Wald im Polygon; offene Piste direkt daneben, OSM-Lage vermutlich verschoben"
+233,schon 1990,Waldschneise,Südtirol,Pfelders Ski Resort,,way/245201985,1980,0,0.56,9527.0,unklar,,,,Wiese; nicht abgrenzbar
+234,schon 1990,Waldschneise,Südtirol,Pfelders Ski Resort,,way/53672486,1980,0,0.83,26848.0,bestätigt,vor 1990,,,Piste im Südtiroler Bild 1989/90
+235,schon 1990,Waldschneise,Südtirol,Pfelders Ski Resort,,way/53672487,1980,0,0.74,8404.0,bestätigt,vor 1990,,,offener Hang im Südtiroler Bild 1989/90
+236,schon 1990,Waldschneise,Südtirol,Pfelders Ski Resort,,way/842881296,1980,0,0.82,11070.0,falsch,2016–2020,2020,1990 2000 2010 2018,"Pfelders: oberer Waldbogen bis 2015 Wald, 2020 Skiweg mit Kehre gerodet"
+237,schon 1990,Waldschneise,Südtirol,Pfelders Ski Resort,,way/842881297,1980,0,0.87,9478.0,bestätigt,vor 1990,,,Streifen im Südtiroler Bild 1989/90
+238,neu nach 1990,unsicher neu,Tirol,Rifflsee,Buckelpiste,way/432538336,1996,1,0.0,8409.0,bestätigt,1974–2003,,,
+239,neu nach 1990,unsicher neu,Tirol,Rifflsee,Plodersee,way/815460278,1996,1,0.0,13804.0,bestätigt,1974–2003,,,
+240,neu nach 1990,unsicher neu,Tirol,Rifflsee,Grubenkopf,way/815460280,1996,1,0.0,4351.0,unklar,,,,Weide; nicht abgrenzbar
+241,neu nach 1990,unsicher neu,Tirol,Rifflsee,MuttenKopf,way/815436335,2004,0,0.03,16123.0,bestätigt,2003–2009,,,Planierung erst 2009
+242,schon 1990,Waldschneise,Südtirol,Schnalstal,Familienpiste Lazaun,way/1485328156,1968,1,0.76,5671.0,bestätigt,vor 1990,,,Schneise im Südtiroler Bild 1989/90
+243,schon 1990,Waldschneise,Südtirol,Schnalstal,Rennpiste Lazaun,way/245189893,1968,1,0.58,54936.0,bestätigt,vor 1990,,,Trasse im Südtiroler Bild 1989/90
+244,neu nach 1990,unsicher neu,Südtirol,Schnalstal,,way/41762666,1991,1,0.0,14230.0,unklar,,,,hochalpin; keine Planierung erkennbar
+245,neu nach 1990,unsicher neu,Südtirol,Schnalstal,,way/52985694,1991,1,0.0,8582.0,unklar,,,,hochalpin; keine Planierung erkennbar
+246,neu nach 1990,unsicher neu,Südtirol,Schnalstal,,way/849308408,1991,1,0.0,19666.0,unklar,,,,hochalpin; keine Planierung erkennbar
+247,neu nach 1990,unsicher neu,Südtirol,Schnalstal,Hintereis 2,way/849308409,1991,1,0.0,25132.0,unklar,,,,hochalpin; keine Planierung erkennbar
+248,neu nach 1990,unsicher neu,Südtirol,Schnalstal,,way/849308410,1991,1,0.0,8020.0,unklar,,,,hochalpin; keine Planierung erkennbar
+249,neu nach 1990,unsicher neu,Südtirol,Schnalstal,Teufelsegg R1,way/1321681979,2001,0,0.0,30146.0,unklar,,,,Weg/Station neu 1999–2003; Piste nicht abgrenzbar
+250,neu nach 1990,unsicher neu,Südtirol,Schnalstal,Teufelsegg R2,way/1321681981,2001,0,0.0,6887.0,unklar,,,,1999 Schnee; 2003 planiert
+251,neu nach 1990,unsicher neu,Südtirol,Schnalstal,Teufelsegg R1,way/245191314,2001,0,0.0,18700.0,bestätigt,1999–2003,,,
+252,neu nach 1990,unsicher neu,Südtirol,Schnalstal,Teufelsegg R2,way/245191315,2001,0,0.0,34677.0,unklar,,,,Almweide; Piste nicht planiert
+253,neu nach 1990,unsicher neu,Südtirol,Schnalstal,Teufelsegg R1,way/245191944,2001,0,0.0,17038.0,unklar,,,,Almweide; Piste nicht planiert
+254,neu nach 1990,unsicher neu,Südtirol,Schnalstal,Teufelsegg 2 Variante,way/849308407,2001,0,0.0,16890.0,unklar,,,,Lift neu 1999–2003; Piste nicht planiert
+255,neu nach 1990,unsicher neu,Südtirol,Schnalstal,,way/245193630,2002,0,0.28,15975.0,unklar,,,,Almweide; keine Planierung erkennbar
+256,neu nach 1990,unsicher neu,Südtirol,Schnalstal,Schmugglerabfahrt - Pista dei Contrabbandieri,way/392129051,2002,0,0.0,22177.0,unklar,,,,Talboden mit Fahrweg; Schatten 2003
+257,neu nach 1990,unsicher neu,Südtirol,Schnalstal,T2 Schmugglerabfahrt - Pista dei Contrabbandieri,way/849308401,2002,0,0.02,30585.0,unklar,,,,Piste auf Fahrweg; Weg schon 1999
+258,neu nach 1990,unsicher neu,Südtirol,Schnalstal,Hasen-Abfahrt,way/849308403,2002,0,0.27,25602.0,unklar,,,,Almweide im Ortsbereich
+259,schon 1990,Waldschneise,Südtirol,Schöneben - Belpiano,,way/1036043492,1972,1,0.87,3420.0,falsch,2016–2020,2020,1990 2000 2010 2018,"Schöneben: bis 2015 Wald, 2020 gerodeter Streifen"
+260,schon 1990,Waldschneise,Südtirol,Schöneben - Belpiano,Hölltentl,way/1130752071,1972,1,0.54,5999.0,falsch,2016–2020,2020,1990 2000 2010 2018,"Schöneben: bis 2015 Wald, 2020 überwiegend gerodet"
+261,schon 1990,Waldschneise,Südtirol,Schöneben - Belpiano,,way/1362338848,1972,1,0.78,3266.0,bestätigt,vor 1990 (1982-85),,,offene Fläche schon 1982-85
+262,schon 1990,Waldschneise,Südtirol,Schöneben - Belpiano,Höllental,way/641547334,1972,1,0.55,51374.0,unklar,,,,schmaler Skiweg im Wald nicht auflösbar
+263,schon 1990,Waldschneise,Südtirol,Schöneben - Belpiano,Erlebnisabfahrt Haideralm,way/659916230,1972,1,0.94,115092.0,bestätigt,vor 1990 (1989-90),,,Schneise 1989-90 sichtbar
+264,schon 1990,Waldschneise,Südtirol,Schöneben - Belpiano,12: Erlebnisabfahrt Haideralm,way/659916232,1972,1,0.89,4441.0,falsch,2016–2020,2020,1990 2000 2010 2018,"Schöneben: bis 2015 Wald, 2020 gerodet mit neuer Liftstation"
+265,schon 1990,Waldschneise,Südtirol,Schöneben - Belpiano,Valatschabfahrt,way/1130752068,1975,0,1.0,5358.0,unklar,,,,Weide mit Einzelbäumen
+266,schon 1990,Waldschneise,Südtirol,Schöneben - Belpiano,Valatschabfahrt,way/1149681902,1975,0,0.58,5042.0,unklar,,,,offene Weide schon 1982-85; keine Schneise
+267,schon 1990,Waldschneise,Südtirol,Schöneben - Belpiano,Valatschabfahrt,way/1352576441,1975,0,0.83,2182.0,unklar,,,,offene Fläche an Hütte
+268,schon 1990,Waldschneise,Südtirol,Schöneben - Belpiano,Talabfahrt Haideralm,way/244840614,1975,0,0.73,91510.0,bestätigt,vor 1990 (1982-85),,,Skiweg-Serpentinen schon 1982-85
+269,schon 1990,Waldschneise,Südtirol,Schöneben - Belpiano,2: Jochabfahrt,way/1130752081,1988,1,0.5,4339.0,bestätigt,vor 1990 (1989-90),,,Weg-Schneise im Wald schon 1989-90
+270,schon 1990,Waldschneise,Südtirol,Schöneben - Belpiano,2: Jochabfahrt;Abzweig 1: Talabfahrt Schöneben,way/1130752083,1988,1,0.52,3839.0,unklar,,,,offene Weide
+271,schon 1990,Waldschneise,Südtirol,Schöneben - Belpiano,Talabfahrt Schöneben,way/1130752084,1988,1,0.72,4469.0,falsch,2009–2011,2011,1990 2000 2010,"Schöneben: bis 2008 Wald, 2011 unterer Teil gerodet an neuer Station"
+272,schon 1990,Waldschneise,Südtirol,Schöneben - Belpiano,Verbindung Bergbahn Schöneben Lift Fraiten,way/1130752098,1988,1,0.5,6624.0,unklar,,,,Weide an Fahrweg
+273,schon 1990,Waldschneise,Südtirol,Schöneben - Belpiano,Talabfahrt Schöneben,way/34714202,1988,1,0.88,96910.0,bestätigt,vor 1990 (1989-90),,,Skiweg im Wald schon 1989-90
+274,schon 1990,Waldschneise,Südtirol,Schöneben - Belpiano,2: Jochabfahrt,way/669540179,1988,1,1.0,4203.0,unklar,,,,offene Fläche an Fahrweg/Hütte
+275,schon 1990,Waldschneise,Tirol,Sölden,22,way/1421304463,1952,1,0.66,24731.0,unklar,1974–2003,,,Waldschneise 1970-74 fehlt; 2003 vorhanden; Lift-Jahr bleibt
+276,schon 1990,Waldschneise,Tirol,Sölden,21,way/441777515,1952,1,0.93,52968.0,unklar,1974–2003,,,Skiweg 1970-74 fehlt; 2003 vorhanden; Lift-Jahr bleibt
+277,schon 1990,Waldschneise,Tirol,Sölden,22a,way/441777518,1952,1,1.0,13558.0,unklar,1974–2003,,,Schneise 1970-74 fehlt; 2003 vorhanden; Lift-Jahr bleibt
+278,schon 1990,Waldschneise,Tirol,Sölden,22,way/1421304462,1959,1,0.78,6629.0,unklar,1974–2003,,,unterer Waldteil 1970-74 geschlossen; 2003 offen; Lift-Jahr bleibt
+279,schon 1990,Waldschneise,Tirol,Sölden,22,way/1421304464,1959,1,0.93,42292.0,unklar,1974–2003,,,Schneisen 1970-74 überwiegend fehlend; 2003 vorhanden; Lift-Jahr bleibt
+280,schon 1990,Waldschneise,Tirol,Sölden,3b,relation/11963327,1966,1,1.0,50870.0,bestätigt,vor 1990 (1970-74),,,Skiweg schon 1970-74 deutlich
+281,schon 1990,Waldschneise,Tirol,Sölden,Abfahrt zur Pension Waldesruh,way/1090332420,1966,1,0.61,4111.0,unklar,1974–2003,,,Skiweg 1970-74 fehlt; 2003 vorhanden; Lift-Jahr bleibt
+282,schon 1990,Waldschneise,Tirol,Sölden,8,way/1099407959,1966,1,0.97,20526.0,bestätigt,vor 1990 (1970-74),,,schmale Schneise schon 1970-74
+283,schon 1990,Waldschneise,Tirol,Sölden,3b,way/1225950543,1966,1,0.61,49210.0,bestätigt,vor 1990 (1970-74),,,Skiweg schon 1970-74
+284,schon 1990,Waldschneise,Tirol,Sölden,10,way/1324327341,1966,1,0.92,36950.0,bestätigt,vor 1990 (1970-74),,,Skiweg schon 1970-74
+285,schon 1990,Waldschneise,Tirol,Sölden,7a,way/148203306,1966,1,0.65,34049.0,unklar,in keinem Jahrgang,,,westlicher Teil bis 2023 Wald; Kehre mit Weg schon 1970-74; östlicher Teil Wiese
+286,schon 1990,Waldschneise,Tirol,Sölden,3,way/315938927,1966,1,0.53,45107.0,unklar,1974–2003,,,Waldteil 1970-74 nur schwach; 2003 deutlich; Lift-Jahr bleibt
+287,schon 1990,Waldschneise,Tirol,Sölden,6,way/316400954,1966,1,1.0,21284.0,bestätigt,vor 1990 (1970-74),,,offener Streifen schon 1970-74
+288,schon 1990,Waldschneise,Tirol,Sölden,7,way/317890147,1966,1,0.71,25938.0,bestätigt,vor 1990 (1970-74),,,offener Streifen schon 1970-74
+289,schon 1990,Waldschneise,Tirol,Sölden,6,way/432769132,1966,1,0.67,28127.0,bestätigt,vor 1990 (1970-74),,,Schneise schon 1970-74
+290,schon 1990,Waldschneise,Tirol,Sölden,Gaislachalm,way/432852849,1966,1,0.55,41575.0,unklar,1974–2003,,,überwiegend Wiese; Waldteil erst 2003 erkennbar; Lift-Jahr bleibt
+291,schon 1990,Waldschneise,Tirol,Sölden,7,way/51043371,1966,1,0.85,28607.0,bestätigt,vor 1990 (1970-74),,,offener Streifen schon 1970-74
+292,schon 1990,Waldschneise,Tirol,Sölden,,way/584358539,1966,1,0.96,59301.0,bestätigt,vor 1990 (1970-74),,,Skiweg schon 1970-74
+293,schon 1990,Waldschneise,Tirol,Sölden,,way/148261801,1971,1,0.92,56370.0,bestätigt,vor 1990 (1970-74),,,Schneisen schon 1970-74
+294,neu nach 1990,unsicher neu,Tirol,Sölden,24,way/1241398903,1998,1,0.0,14999.0,unklar,,,,hochalpin; 2003 nur Fahrspuren
+295,neu nach 1990,unsicher neu,Tirol,Sölden,24,way/315884914,1998,1,0.0,23313.0,bestätigt,1974–2003,,,1970-74 nicht da; 2003 planiert
+296,neu nach 1990,unsicher neu,Tirol,Sölden,24,way/317762910,1998,1,0.0,26195.0,unklar,,,,hochalpin; 2003 nur Fahrspuren
+297,neu nach 1990,unsicher neu,Tirol,Sölden,24,way/441211399,1998,1,0.0,10007.0,unklar,,,,hochalpin; 2003 keine klare Planierung
+298,schon 1990,Waldschneise,Tirol,Venet,Panorama-Abfahrt,relation/14300057,1980,0,0.63,180438.0,bestätigt,vor 1990 (1970-74),,,Weg-Schneise schon 1970-74 (vor Lift-Jahr; kein Einfluss auf Stichjahre)
+299,schon 1990,Waldschneise,Tirol,Venet,,way/131123674,1980,0,0.97,90628.0,bestätigt,vor 1990 (1970-74),,,Weg-Schneise schon 1970-74 (vor Lift-Jahr; kein Einfluss auf Stichjahre)
+300,schon 1990,Waldschneise,Tirol,Venet,,way/131123693,1980,0,0.98,37358.0,unklar,1974–2001,,,Skiweg 1970-74 fehlt; 2001 vorhanden; Lift-Jahr bleibt
+301,schon 1990,Waldschneise,Tirol,Venet,,way/29461899,1980,0,0.5,78841.0,unklar,,,,Weide/lichter Wald; Fahrweg schon 1970-74
+302,schon 1990,Waldschneise,Tirol,Venet,,way/303431525,1980,0,0.72,2849.0,unklar,,,,lichter Wald/Weide; Fahrweg
+303,schon 1990,Waldschneise,Tirol,Vent,5a,way/507947690,1970,0,0.53,12145.0,bestätigt,vor 1990 (1970-74),,,offener Streifen schon 1970-74
+304,schon 1990,Waldschneise,Tirol,Vent,5b,way/507947694,1970,0,0.56,23372.0,unklar,,,,Almweide mit Wegen; nur 1950-54 als Vorbild
+305,schon 1990,Waldschneise,Tirol,Vent,5,way/507947699,1970,0,0.6,6145.0,unklar,,,,Almweide/Zwergsträucher
+306,schon 1990,Waldschneise,Tirol,Vent,4,way/507947702,1970,0,0.6,5136.0,unklar,,,,Wiese am Ortsrand
+307,schon 1990,Waldschneise,Südtirol,Watles - Vatles,Freeride-Piste Sautal,way/1363152509,1972,1,0.66,27566.0,bestätigt,vor 1990 (1989-90),,,Schneise im Wald schon 1989-90
+308,schon 1990,Waldschneise,Südtirol,Watles - Vatles,Tschunggaipiste,way/584687467,1975,0,0.94,10258.0,unklar,,,,offene Weide
+309,schon 1990,Waldschneise,Tirol,,,way/105949693,1980,0,1.0,4892.0,bestätigt,vor 1990 (1989-90),,,planierter Streifen schon 1989-90
+310,schon 1990,Waldschneise,Tirol,,,way/105949703,1980,0,1.0,4023.0,unklar,,,,offene Weide an Hütte
+311,schon 1990,Waldschneise,Tirol,,,way/105949742,1980,0,0.73,14954.0,bestätigt,vor 1990 (1989-90),,,Schneise im Wald schon 1989-90
+312,schon 1990,Waldschneise,Tirol,,,way/1422614106,1980,0,0.82,6262.0,falsch,1990–1997,1997,1990,"Wald 1989-90, Schneise 1992-97 frisch geschlagen; Flugjahr im Mosaik 1992-97 nicht genauer bekannt"
+313,schon 1990,Waldschneise,Tirol,,Patschied,way/1451458876,1980,0,0.83,16678.0,bestätigt,vor 1990 (1970-74),,,offener Streifen schon 1970-74
+314,schon 1990,Waldschneise,Tirol,,,way/210550216,1980,0,0.85,7332.0,unklar,,,,Weide an Fahrweg
