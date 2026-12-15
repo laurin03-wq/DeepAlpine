@@ -135,3 +135,32 @@ Vorschlag:
    Nr. 25 auf ≤ 2003.
 4. **Im Bericht festhalten,** dass der Stand 1990 in Nordtirol nicht mit Orthofotos
    belegbar ist. Er beruht nur auf den Liftbaujahren.
+
+## 6 Entscheidung und gezielte Nachprüfung (15.12.2026)
+
+Entscheidung Laurin 15.12.: Variante A bleibt. Die drei Abweichungen werden korrigiert, und die
+riskanten Pisten werden gezielt an Orthofotos nachgeprüft.
+
+**Korrekturen.** `pisten/Pisten_Korrekturen_Orthofoto.csv` (osm_id, jahr, quelle, bemerkung):
+Nr. 19 → 2020, Nr. 7 → 2015, Nr. 25 → 2003. Skript 10 liest die Datei mit `--korrekturen`. Ein
+korrigiertes Jahr ersetzt die Zuordnung (Methode „Orthofoto“) und wird über Abzweige an
+anschließende Pisten weitergegeben. Pistenfläche danach (km²):
+
+| 1990 | 2000 | 2010 | 2018 | 2025 |
+|---|---|---|---|---|
+| 15,02 | 16,06 | 16,69 | 16,83 | 16,90 |
+
+Die Fassung ohne Korrektur liegt in `pisten/alt/`.
+
+**Auswahl für die Nachprüfung.** Skript `12_pisten_auswahl_nachpruefung.py` wählt
+214 Pisten mit 4,16 km² (Datei `pisten/Nachpruefung_Pisten_2026-12-15.geojson`, Nr. 101–314):
+
+- 166 Waldschneisen: Im Ring bis 90 m um die Piste sind mindestens 50 % Wald in der
+  Landsat-Karte 2025. Schneisen sind zu schmal für die Landsat-Karten; bei Nr. 19 zeigt die
+  Karte auch 2025 noch 96 % Wald auf der Piste.
+- 52 unsichere neue Pisten: Jahr nach 1990 und Liftbaujahr nur angenommen oder Zuordnung
+  über „Netz“/„nächster Lift“ (4 davon auch Waldschneise).
+- Nur Pisten ab 0,2 ha; die Stichprobe (Nr. 1–45) ist ausgenommen.
+
+Die Prüfung läuft wie bei der Stichprobe mit Skript 11. Abweichungen kommen als neue Zeilen in
+die Korrekturdatei, danach wird Skript 10 neu gerechnet.
