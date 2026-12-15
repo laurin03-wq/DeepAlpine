@@ -1,0 +1,15 @@
+Stichjahr,Klasse,Label_Pixel,precision,recall,f1
+2018,Piste/Planierung,181491,0.359,0.353,0.356
+2018,Siedlung/Verkehr,453875,0.578,0.778,0.663
+2018,Grünland,8164659,0.867,0.785,0.824
+2018,Wald/Gebüsch,8805099,0.907,0.917,0.912
+2018,Sonstiges,9631799,0.917,0.952,0.934
+2018,Acker/Sonderkulturen,303104,0.589,0.859,0.699
+2018,GESAMT (f1 = Macro-F1),27540027,,0.884,0.731
+2025,Piste/Planierung,179951,0.332,0.746,0.46
+2025,Siedlung/Verkehr,439596,0.635,0.822,0.716
+2025,Grünland,8044426,0.872,0.86,0.866
+2025,Wald/Gebüsch,8898815,0.933,0.925,0.929
+2025,Sonstiges,9679230,0.958,0.931,0.944
+2025,Acker/Sonderkulturen,306739,0.68,0.93,0.786
+2025,GESAMT (f1 = Macro-F1),27548757,,0.905,0.784
