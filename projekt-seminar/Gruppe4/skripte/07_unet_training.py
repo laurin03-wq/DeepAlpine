@@ -127,7 +127,7 @@ def main():
     a.add_argument("--epochen", type=int, default=60); a.add_argument("--batch", type=int, default=16)
     a.add_argument("--lr", type=float, default=1e-3); a.add_argument("--basis", type=int, default=32)
     a.add_argument("--helligkeit", type=float, default=None, help="Standard: 0,1 bei Landsat, 0 bei S2")
-    a.add_argument("--geduld", type=int, default=15, help="Abbruch, wenn Macro-F1 so viele Epochen nicht steigt")
+    a.add_argument("--geduld", type=int, default=15, help="Abbruch, wenn Macro-F1 so viele Epochen nicht steigt (frühestens ab der Hälfte der Epochen)")
     a.add_argument("--workers", type=int, default=4); a.add_argument("--seed", type=int, default=42)
     a.add_argument("--max-kacheln", type=int, default=0, help="nur für Schnelltests")
     a.add_argument("--gewicht-exponent", type=float, default=0.5,
@@ -183,7 +183,9 @@ def main():
                         "epoche": ep}, aus / "modell_bestes.pt")
         else:
             ohne += 1
-            if ohne >= a.geduld:
+            # erst abbrechen, wenn die Lernrate (OneCycle) schon deutlich gesunken ist, also ab der
+            # Hälfte der Epochen; vorher kann das Modell seltene Klassen wie Pisten noch nicht gelernt haben
+            if ohne >= a.geduld and ep >= a.epochen // 2:
                 print(f"Abbruch nach {ep} Epochen (Macro-F1 seit {a.geduld} Epochen nicht besser)"); break
 
     # ---------- Prüfung mit dem besten Modell
