@@ -1,7 +1,7 @@
-"""15_test_auswertung.py – Auswertung des unabhängigen Tests an Orthofoto-Punkten (Gruppe 4, AP 4.3.2)
+"""16_test_auswertung.py – Auswertung des unabhängigen Tests an Orthofoto-Punkten (Gruppe 4, AP 4.3.2)
 
 Vergleicht Karten (Skript 08, Skript 13 oder zum Vergleich die Labels aus Skript 04) mit der
-Referenz, die an den Orthofoto-Punkten aus Skript 14 angesprochen wurde.
+Referenz, die an den Orthofoto-Punkten aus Skript 15 angesprochen wurde.
 
 Schätzung (Stehman 2014: geschichtete Stichprobe, Schichten ≠ Kartenklassen):
   * Jeder Punkt der Schicht h hat das Gewicht N_h / n_h (N_h = Zellen der Schicht, n_h = Punkte
@@ -24,10 +24,10 @@ Schätzung (Stehman 2014: geschichtete Stichprobe, Schichten ≠ Kartenklassen):
     / andere Änderung, in Karte und Referenz; UA/PA/F1 je Kategorie, Fläche mit KI.
 
 Eingaben:
-  --test   Ordner aus Skript 14 (Test_Punkte.geojson, Test_Schichten.csv)
+  --test   Ordner aus Skript 15 (Test_Punkte.geojson, Test_Schichten.csv)
   --referenz  ausgefüllte Tabelle (Standard: <test>/Test_Referenz.csv). Endgültige Klasse ist
               klasse_kontrolle, wenn ausgefüllt, sonst klasse. Liegt <test>/Test_Kontrolle.csv
-              (Skript 14 kontrolle) vor, wird deren klasse_kontrolle übernommen.
+              (Skript 15 kontrolle) vor, wird deren klasse_kontrolle übernommen.
   --karte NAME=MUSTER   beliebig oft; im Muster steht {jahr} für das Stichjahr, z. B.
               lauf3=/mnt/data1/G4_Landnutzung/05_karten/veraenderung_landsat_lauf3_hist/Karte_final_landsat_{jahr}.tif
 
@@ -41,7 +41,7 @@ Ausgabe in --aus:
   Zusammenfassung_Test.md Tabellen OA / Macro-F1 / F1 je Klasse (gesamt bzw. Südtirol, Referenz alle)
 
 Aufruf:
-  python 15_test_auswertung.py --test <test> --aus <test>/auswertung \
+  python 16_test_auswertung.py --test <test> --aus <test>/auswertung \
       --karte lauf3=<...>/Karte_final_landsat_{jahr}.tif --karte lauf1=<...>/Karte_final_landsat_{jahr}.tif \
       --karte s2=<...>/Karte_s2_{jahr}.tif --karte label=<labels>/Label_{jahr}_landsat30m.tif
 """
@@ -80,7 +80,7 @@ def kartenwerte(muster, jahr, x, y):
 
 def referenz_lesen(pfad, kontrolle=None):
     r = pd.read_csv(pfad, dtype=str, keep_default_na=False)
-    if kontrolle is not None and Path(kontrolle).exists():     # Kontrolle der Gruppe (Skript 14 kontrolle)
+    if kontrolle is not None and Path(kontrolle).exists():     # Kontrolle der Gruppe (Skript 15 kontrolle)
         k = pd.read_csv(kontrolle, dtype=str, keep_default_na=False)
         k = k[k.klasse_kontrolle.str.strip() != ""].set_index(["nr", "jahr"])
         idx = pd.MultiIndex.from_arrays([r.nr, r.jahr])

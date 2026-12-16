@@ -1,4 +1,4 @@
-"""14_test_stichprobe.py – Stichprobe für den unabhängigen Test an Orthofotos (Gruppe 4, AP 4.3.2)
+"""15_test_stichprobe.py – Stichprobe für den unabhängigen Test an Orthofotos (Gruppe 4, AP 4.3.2)
 
 Antrag AP 4.3.2: „Kontrolle von etwa 300 zufälligen Punkten je Stichjahr auf Orthofotos, für
 1990 und 2000 vor allem in Südtirol“. Die Punkte sind vom Training, von der Modellauswahl und
@@ -36,18 +36,18 @@ Zwei Schritte:
     * Füllt quelle, layer, flugjahr, abstand_jahre und datenanteil in der Vorlage aus.
 
 Aufruf:
-  python 14_test_stichprobe.py ziehen --labels <labels> --gebiet projekt-seminar/Daten/Untersuchungsgebiet/G4_Gemeinden_25832.shp \
+  python 15_test_stichprobe.py ziehen --labels <labels> --gebiet projekt-seminar/Daten/Untersuchungsgebiet/G4_Gemeinden_25832.shp \
       --aus <test> [--veraenderung <05_karten>/veraenderung_<modell>/Veraenderung_landsat.tif]
-  python 14_test_stichprobe.py chips --aus <test> [--nur 1 2 3]
+  python 15_test_stichprobe.py chips --aus <test> [--nur 1 2 3]
   (<labels> enthält Label_2000_landsat30m.tif, Label_2025_landsat30m.tif, Bloecke_5km_Vorschlag.geojson)
 
   kontrolle  (nach dem Ansprechen; Test_Referenz.csv = ausgefüllte Vorlage)
     Schreibt Test_Kontrolle.csv: alle Ansprachen mit sicher = 0 und zufällig --anteil (10 %) der
     sicheren, ohne die angesprochene Klasse (blind). Die Gruppe füllt klasse_kontrolle aus;
-    Skript 15 übernimmt sie und berechnet die Übereinstimmung.
-  python 14_test_stichprobe.py kontrolle --aus <test>
+    Skript 16 übernimmt sie und berechnet die Übereinstimmung.
+  python 15_test_stichprobe.py kontrolle --aus <test>
 
-Danach: Skript 15.
+Danach: Skript 16.
 """
 import argparse, importlib.util, json
 from pathlib import Path

@@ -1,6 +1,6 @@
 # Unabhängiger Test an Orthofoto-Punkten (AP 4.3.2) – Vorgehen
 
-Gruppe 4 „Landnutzung“ · Stand 16.12.2026 · Skripte 14 und 15
+Gruppe 4 „Landnutzung“ · Stand 16.12.2026 · Skripte 15 und 16
 
 ## 1 Warum
 
@@ -17,7 +17,7 @@ auf Orthofotos, für 1990 und 2000 vor allem in Südtirol“ und „Berechnung v
 F1-Score und IoU je Klasse“. **Entscheidung Laurin (16.12.):** genau so umsetzen. Am bisherigen
 Training ändert sich nichts.
 
-## 2 Stichprobe (Skript 14 `ziehen`)
+## 2 Stichprobe (Skript 15 `ziehen`)
 
 - **Grundgesamtheit:** alle Landsat-Zellen (30 × 30 m) im Untersuchungsgebiet. Die Bezugsfläche
   eines Punktes ist diese Zelle.
@@ -26,17 +26,17 @@ Training ändert sich nichts.
   AP 4.4 prüfen.
 - **Geschichtet** nach Region × Klasse des Labels 2025 (0–6). Jede Schicht bekommt mindestens 15
   Punkte, der Rest geht nach Fläche. So haben auch Pisten (0,6 %), Siedlung (1,2 %) und Acker
-  (1,0 %) genug Punkte. Wird Skript 14 mit der Veränderungskarte aus Skript 13 aufgerufen
+  (1,0 %) genug Punkte. Wird Skript 15 mit der Veränderungskarte aus Skript 13 aufgerufen
   (`--veraenderung`), kommen die Schichten „Ausbau laut Karte“ und „Nutzungsaufgabe laut Karte“
   hinzu. Das wird empfohlen, weil Veränderung selten ist und sonst kaum Punkte bekommt.
 - Mindestabstand 250 m, fester Zufallsstartwert (2026). Die Nummern sind gemischt, damit man beim
   Ansprechen die Schicht nicht erkennt.
-- **Südtirol** sind die Gemeinden 1–11 der Gebietsdatei. Skript 14 erkennt sie daran, dass ihr
+- **Südtirol** sind die Gemeinden 1–11 der Gebietsdatei. Skript 15 erkennt sie daran, dass ihr
   Label 2000 aus der Realnutzungskarte Südtirol stammt (Quelle 5).
 - Probelauf im Container: 300 Punkte, davon 61 in den 32 Validierungsblöcken. Die Schichten sind
   in Abschnitt 7 aufgeführt.
 
-## 3 Orthofotos je Stichjahr (Skript 14 `chips`, nur am Uni-Rechner)
+## 3 Orthofotos je Stichjahr (Skript 15 `chips`, nur am Uni-Rechner)
 
 | Stichjahr | Südtirol (Geoportal) | Nordtirol (tiris, Flugjahr je Ort) |
 |---|---|---|
@@ -57,7 +57,7 @@ Training ändert sich nichts.
    Je Punkt und Jahr gibt es die Spalten `klasse` (1–6, 9 = nicht beurteilbar), `sicher` (1/0),
    `misch` (1, wenn keine Klasse über die Hälfte der Zelle hat) und `bemerkung`. Die Ansprache ist
    blind: Sie nutzt weder die Schicht noch die Karten noch die Labels.
-2. **Kontrolle durch die Gruppe:** `14_test_stichprobe.py kontrolle` listet alle unsicheren
+2. **Kontrolle durch die Gruppe:** `15_test_stichprobe.py kontrolle` listet alle unsicheren
    Ansprachen und zufällig 10 % der sicheren, ohne die vergebene Klasse. Laurin, Yufei und Ben
    tragen dort ihre Klasse ein. Zählt die Kontrolle, gilt sie. Die Übereinstimmung zwischen
    Ansprache und Kontrolle wird berichtet.
@@ -83,7 +83,7 @@ folgen den Labels (Skript 04).
 `sicher` = 0, wenn zwei Klassen plausibel sind. Das Schwarzweiß-Bild (Südtirol 2003) und die
 Bilder von 1989/90 sind unschärfer, dort ist mehr Unsicherheit zu erwarten.
 
-## 5 Auswertung (Skript 15)
+## 5 Auswertung (Skript 16)
 
 - **Gewichte:** Ein Punkt der Schicht h steht für N_h / n_h Zellen. Daraus entsteht die
   Fehlermatrix in Flächenanteilen (Stehman 2014, Schichten ≠ Kartenklassen). Ungewichtete
@@ -98,7 +98,7 @@ Bilder von 1989/90 sind unschärfer, dort ist mehr Unsicherheit zu erwarten.
 - **Veränderung** je Paar von Stichjahren: stabil / Ausbau (→ Piste oder Siedlung) / Zuwachsen
   (Grünland → Wald) / andere Änderung. Berichtet werden UA, PA und F1 sowie die Fläche je Kategorie
   laut Karte und Referenz. Das prüft direkt die Kernaussagen aus AP 4.4 (z. B. Grünland → Wald).
-- **Karten, die geprüft werden:** die Endkarten aus AP 4.4 (Skript 13), die U-Net-Karten von
+- **Karten, die geprüft werden:** die Endkarten aus AP 4.4 (Skript 13, mit und ohne GHSL-Maske), die U-Net-Karten von
   `landsat_lauf3_hist` und `landsat_lauf1`, Sentinel-2 `s2_lauf2_gelaende` (2018/2025) und
   zum Vergleich die Labels selbst. Damit wird auch die Güte der Labels sichtbar.
 - **Prüfung im Container:** mit künstlicher Referenz (Label plus 15 % Zufallsfehler) und
@@ -132,11 +132,11 @@ Nutzungsaufgabe je 15–16.
 
 Prompt: `Prompt_VSCode_Test_Orthofoto_2026-12-16.md` (Projektdateien).
 
-1. Wenn `landsat_lauf3_hist` und Skript 13 gelaufen sind: `14 ziehen --veraenderung …`.
-2. `14 chips` (WMS, etwa 1–2 Stunden für 300 Punkte; Neustart überspringt fertige Bilder).
+1. Wenn Skript 13 mit `landsat_lauf3_hist` und GHSL-Maske gelaufen ist: `15 ziehen --veraenderung …`.
+2. `15 chips` (WMS, etwa 1–2 Stunden für 300 Punkte; Neustart überspringt fertige Bilder).
 3. Claude in VS Code spricht an und schreibt `Test_Referenz.csv`.
-4. `14 kontrolle`, dann kontrolliert die Gruppe.
-5. `15` für alle Karten, Ergebnis in `Gruppe4/test/` und Abschnitt „Ergebnis“ in diesem Bericht.
+4. `15 kontrolle`, dann kontrolliert die Gruppe.
+5. `16` für alle Karten, Ergebnis in `Gruppe4/test/` und Abschnitt „Ergebnis“ in diesem Bericht.
 
 Literatur: Stehman, S. V. (2014). Estimating area and map accuracy for stratified random sampling
 when the strata are different from the map classes. International Journal of Remote Sensing,
