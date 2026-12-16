@@ -26,8 +26,9 @@ Schätzung (Stehman 2014: geschichtete Stichprobe, Schichten ≠ Kartenklassen):
 Eingaben:
   --test   Ordner aus Skript 15 (Test_Punkte.geojson, Test_Schichten.csv)
   --referenz  ausgefüllte Tabelle (Standard: <test>/Test_Referenz.csv). Endgültige Klasse ist
-              klasse_kontrolle, wenn ausgefüllt, sonst klasse. Liegt <test>/Test_Kontrolle.csv
-              (Skript 15 kontrolle) vor, wird deren klasse_kontrolle übernommen.
+              klasse_kontrolle, wenn ausgefüllt, sonst klasse. Alle Dateien <test>/Test_Kontrolle*.csv
+              (Skript 15 kontrolle, auch je Person aufgeteilt, auch aus Excel mit Semikolon)
+              werden gelesen und ihre klasse_kontrolle übernommen.
   --karte NAME=MUSTER   beliebig oft; im Muster steht {jahr} für das Stichjahr, z. B.
               lauf3=/mnt/data1/G4_Landnutzung/05_karten/veraenderung_landsat_lauf3_hist/Karte_final_landsat_{jahr}.tif
 
@@ -80,9 +81,13 @@ def kartenwerte(muster, jahr, x, y):
 
 def referenz_lesen(pfad, kontrolle=None):
     r = pd.read_csv(pfad, dtype=str, keep_default_na=False)
-    if kontrolle is not None and Path(kontrolle).exists():     # Kontrolle der Gruppe (Skript 15 kontrolle)
-        k = pd.read_csv(kontrolle, dtype=str, keep_default_na=False)
-        k = k[k.klasse_kontrolle.str.strip() != ""].set_index(["nr", "jahr"])
+    if kontrolle:     # Kontrolle der Gruppe (Skript 15 kontrolle), auch auf mehrere Dateien verteilt
+        # sep=None: auch mit Excel (Semikolon) gespeicherte Dateien lesen
+        k = pd.concat([pd.read_csv(f, dtype=str, keep_default_na=False, sep=None, engine="python",
+                                   encoding="utf-8-sig") for f in kontrolle])
+        k["nr"], k["jahr"] = k.nr.str.strip(), k.jahr.str.strip()
+        k = k[k.klasse_kontrolle.str.strip() != ""].drop_duplicates(["nr", "jahr"], keep="last")
+        k = k.set_index(["nr", "jahr"])
         idx = pd.MultiIndex.from_arrays([r.nr, r.jahr])
         treffer = idx.isin(k.index)
         for s in ("klasse_kontrolle", "kontrolle_von"):
@@ -191,7 +196,7 @@ def main():
     pkt = gpd.read_file(T / "Test_Punkte.geojson").to_crs("EPSG:25832").sort_values("nr").reset_index(drop=True)
     schichten = pd.read_csv(T / "Test_Schichten.csv")
     N = dict(zip(schichten.schicht, schichten.zellen))
-    ref = referenz_lesen(a.referenz or T / "Test_Referenz.csv", T / "Test_Kontrolle.csv")
+    ref = referenz_lesen(a.referenz or T / "Test_Referenz.csv", sorted(T.glob("Test_Kontrolle*.csv")))
     x, y = pkt.geometry.x.values, pkt.geometry.y.values
     schicht = pkt.schicht.values
     karten = dict(k.split("=", 1) for k in a.karte)

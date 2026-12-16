@@ -59,7 +59,8 @@ Training ändert sich nichts.
    blind: Sie nutzt weder die Schicht noch die Karten noch die Labels.
 2. **Kontrolle durch die Gruppe:** `15_test_stichprobe.py kontrolle` listet alle unsicheren
    Ansprachen und zufällig 10 % der sicheren, ohne die vergebene Klasse. Laurin, Yufei und Ben
-   tragen dort ihre Klasse ein. Zählt die Kontrolle, gilt sie. Die Übereinstimmung zwischen
+   tragen dort ihre Klasse ein (auch auf eine Datei je Person verteilt, `Test_Kontrolle_<Name>.csv`;
+   Skript 16 liest alle `Test_Kontrolle*.csv`, auch aus Excel mit Semikolon). Zählt die Kontrolle, gilt sie. Die Übereinstimmung zwischen
    Ansprache und Kontrolle wird berichtet.
 3. **Aufwand:** Bei 300 Bildern mit 5 Jahren ergeben sich etwa 1.350 Ansprachen (1990 nur 150). Das
    macht Claude. Für die Gruppe bleiben voraussichtlich 250–400 Kontrollen, bei etwa 20 Sekunden
