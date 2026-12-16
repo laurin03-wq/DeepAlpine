@@ -1,0 +1,33 @@
+{
+ "kacheln": "/mnt/data1/G4_Landnutzung/03_kacheln",
+ "sensor": "landsat",
+ "aus": "/mnt/data1/G4_Landnutzung/04_modelle/landsat_lauf3_hist",
+ "train_jahr": 2025,
+ "zusatz_jahre": [
+  1990,
+  2000,
+  2010
+ ],
+ "epochen": 60,
+ "batch": 16,
+ "lr": 0.001,
+ "basis": 32,
+ "helligkeit": 0.1,
+ "geduld": 15,
+ "workers": 4,
+ "seed": 42,
+ "max_kacheln": 0,
+ "gewicht_exponent": 0.5,
+ "geraet": "cpu",
+ "kanaele": 12,
+ "n_train": 5362,
+ "n_val": 111,
+ "klassengewichte": {
+  "Piste/Planierung": 2.95,
+  "Siedlung/Verkehr": 1.07,
+  "Grünland": 0.23,
+  "Wald/Gebüsch": 0.22,
+  "Sonstiges": 0.21,
+  "Acker/Sonderkulturen": 1.31
+ }
+}
