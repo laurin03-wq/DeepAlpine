@@ -9,6 +9,9 @@ Wendet ein Modell aus Skript 07 auf das ganze Untersuchungsgebiet je Stichjahr a
     Mitte übernommen (Rand --rand Pixel wird verworfen), damit keine Kanten an den
     Fenstergrenzen entstehen. Am Bildrand wird gespiegelt aufgefüllt.
   * Klasse 0 wird nie vorhergesagt; Pixel ohne Bilddaten (alle Kanäle 0) werden 0.
+  * --ohne-klassen 1: auch Pisten werden nie vorhergesagt, es gilt die beste übrige Klasse.
+    So entstehen die Karten für AP 4.4, in die Skript 13 die Pisten aus Skript 10 einsetzt
+    (das U-Net erkennt Pisten nicht zuverlässig).
   * Wurde das Modell mit Gelände-Kanälen trainiert (06 --gelaende), werden Höhe und
     Hangneigung aus <daten>/gelaende/ (Skript 09) automatisch angehängt.
   * Optional --gebiet: alles außerhalb des Untersuchungsgebiets wird 0, und die Flächen-
@@ -54,8 +57,9 @@ FARBEN = {0: (255, 255, 255, 255), 1: (180, 40, 200, 255), 2: (220, 30, 30, 255)
 
 
 @torch.no_grad()
-def vorhersage(modell, x, mittel, std, fenster, rand, batch, geraet):
-    """x: (C, H, W) float32 Reflexion. Gibt Klasse (H, W) uint8 und Sicherheit (H, W) uint8 zurück."""
+def vorhersage(modell, x, mittel, std, fenster, rand, batch, geraet, ohne=()):
+    """x: (C, H, W) float32 Reflexion. Gibt Klasse (H, W) uint8 und Sicherheit (H, W) uint8 zurück.
+    ohne: Klassen, die nie vorhergesagt werden (zusätzlich zu 0); es gilt die beste übrige Klasse."""
     C, H, W = x.shape
     innen = fenster - 2 * rand
     ny, nx = -(-H // innen), -(-W // innen)
@@ -70,6 +74,8 @@ def vorhersage(modell, x, mittel, std, fenster, rand, batch, geraet):
         xb = np.stack([xp[:, i * innen:i * innen + fenster, j * innen:j * innen + fenster] for i, j in teil])
         logits = modell(torch.from_numpy(xb).to(geraet))
         logits[:, 0] = -1e9
+        for k_ in ohne:
+            logits[:, k_] = -1e9
         p = torch.softmax(logits, 1)[:, :, rand:rand + innen, rand:rand + innen]
         pmax, k = p.max(1)
         k, pmax = k.cpu().numpy().astype("uint8"), (pmax.cpu().numpy() * 100).round().astype("uint8")
@@ -87,6 +93,8 @@ def main():
     a.add_argument("--fenster", type=int, default=None, help="Standard: Landsat 256, S2 512 (Vielfaches von 16)")
     a.add_argument("--rand", type=int, default=None, help="verworfener Rand je Fenster, Standard Fenster/8")
     a.add_argument("--batch", type=int, default=4)
+    a.add_argument("--ohne-klassen", type=int, nargs="*", default=[],
+                   help="Klassen, die nie vorhergesagt werden, z. B. 1 (Pisten kommen für AP 4.4 aus Skript 10)")
     a = a.parse_args()
 
     geraet = "cuda" if torch.cuda.is_available() else "cpu"
@@ -119,7 +127,7 @@ def main():
         assert x.shape[0] == einst["kanaele"], f"{x.shape[0]} Kanäle im Bild, Modell erwartet {einst['kanaele']}"
         leer = (x[:n_spektral] == 0).all(0)
         x = np.maximum(x, 0)
-        klasse, sicher = vorhersage(modell, x, mittel, std, fenster, rand, a.batch, geraet)
+        klasse, sicher = vorhersage(modell, x, mittel, std, fenster, rand, a.batch, geraet, a.ohne_klassen)
         if gebiet is None:
             gebiet = np.ones(leer.shape, bool)
             if a.gebiet:
