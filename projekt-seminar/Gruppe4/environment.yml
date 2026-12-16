@@ -1,0 +1,37 @@
+# Conda-Umgebung für alle Skripte und das Code-Notebook von Gruppe 4 (DeepAlpine, Landnutzung)
+#
+# Anlegen (Miniconda/Anaconda, einmalig):
+#   conda env create -f projekt-seminar/Gruppe4/environment.yml
+#   conda activate deepalpine-g4
+# Aktualisieren nach Änderungen an dieser Datei:
+#   conda env update -f projekt-seminar/Gruppe4/environment.yml --prune
+#
+# Alles kommt aus conda-forge. Damit nutzen rasterio, geopandas und PyTorch dieselben
+# GDAL-/PROJ-Bibliotheken; der PROJ/GDAL-Konflikt zwischen Conda-base und den pip-venvs
+# (venv_unet, venv_karten) am Uni-Rechner entfällt.
+# PyTorch: conda-forge wählt auf Rechnern ohne NVIDIA-GPU (Uni-Rechner, Mac) automatisch
+# die CPU-Fassung.
+name: deepalpine-g4
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  # Rechnen und Tabellen
+  - numpy
+  - pandas
+  # Geodaten (Skripte 02-13)
+  - rasterio
+  - geopandas
+  - shapely
+  - pyogrio
+  # Deep Learning (Skripte 07, 08)
+  - pytorch
+  # Download (09 Copernicus-DEM, 11 Orthofoto-WMS) und Bilder (11)
+  - requests
+  - pillow
+  # Earth-Engine-Export (Skript 01, optional, braucht ein eigenes GEE-Projekt)
+  - earthengine-api
+  # Notebook und Abbildungen
+  - matplotlib
+  - jupyterlab
+  - ipykernel
