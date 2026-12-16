@@ -7,6 +7,10 @@ Grundlage:
     Pisten_Jahr_<gitter>.tif, Band 1 Pistenfläche, Band 2 Pistenlinie (30-m-Band).
 
 Schritte (AP 4.4.1 und 4.4.2 des Antrags):
+  0. Optional --siedlung-maske (Skript 14, Entscheidung Laurin 16.12.2026): Siedlung/Verkehr aus
+     dem Modell zählt nur, wo GHSL im selben Jahr Bebauung zeigt oder eine Straße liegt. Sonst
+     gilt die Klasse des zeitlich nächsten Stichjahrs ohne Siedlung (sonst Grünland).
+     Das Modell zeigt ohne Maske etwa doppelt so viel Siedlung wie die Labels.
   1. Pisten einsetzen: Ein Pixel ist im Stichjahr S Piste (Klasse 1), wenn dort eine Piste mit
      0 < Jahr <= S liegt und die Karte Grünland, Wald oder Sonstiges zeigt. Siedlung/Verkehr und
      Acker bleiben, ebenso Pixel ohne Daten.
@@ -36,6 +40,7 @@ Ausgabe in --aus:
   Ausbau_Aufgabe_<sensor>.csv         km² und km²/Jahr je Zeitraum
   Flackern_<sensor>.csv               Anteil flackernder Pixel je Klasse
   Regeln_<sensor>.csv                 Pixel, die Schritt 1 und 2 geändert haben, je Stichjahr
+  Siedlung_Maske_<sensor>.csv         nur mit --siedlung-maske: Siedlung im Modell und außerhalb der Maske
 
 Aufruf:
   python 13_veraenderung.py --karten <05_karten>/landsat_ohne_pisten --sensor landsat \
@@ -62,6 +67,9 @@ def main():
     a.add_argument("--pisten", required=True, help="Pisten_Jahr_<gitter>.tif aus Skript 10")
     a.add_argument("--aus", required=True)
     a.add_argument("--jahre", type=int, nargs="*", default=[1990, 2000, 2010, 2018, 2025])
+    a.add_argument("--siedlung-maske", default=None,
+                   help="Siedlung_Maske_<gitter>.tif aus Skript 14 (ein Band je Stichjahr): Siedlung/Verkehr "
+                        "aus dem Modell zählt nur, wo die Maske 1 ist")
     a = a.parse_args()
     aus = Path(a.aus); aus.mkdir(parents=True, exist_ok=True)
     J = sorted(a.jahre)
@@ -83,6 +91,27 @@ def main():
     pj = np.minimum(pj, np.where(b[1] > 0, b[1], 9999))
 
     gueltig = np.logical_and.reduce([K[j] > 0 for j in J])   # in allen Jahren Daten
+    maske_zeilen = []
+    if a.siedlung_maske:   # Schritt 0: Siedlung nur, wo GHSL Bebauung zeigt oder eine Straße liegt
+        with rasterio.open(a.siedlung_maske) as r:
+            assert r.transform == prof["transform"], "Siedlungsmaske passt nicht zum Kartengitter"
+            band = {int(d): i + 1 for i, d in enumerate(r.descriptions)}
+            M = {j: r.read(band[j]) > 0 for j in J}
+        weg = {j: (K[j] == SIEDLUNG) & ~M[j] for j in J}
+        neu = {}
+        for j in J:   # Ersatz: Klasse im zeitlich nächsten Stichjahr ohne Siedlung, sonst Grünland
+            ersatz = np.full(K[j].shape, GRUEN, "uint8"); offen = weg[j].copy()
+            for x in sorted(J, key=lambda x: (abs(x - j), x)):
+                if x == j:
+                    continue
+                ok = offen & (K[x] != SIEDLUNG) & (K[x] > 0)
+                ersatz[ok] = K[x][ok]; offen &= ~ok
+            neu[j] = np.where(weg[j], ersatz, K[j])
+            maske_zeilen.append({"Stichjahr": j, "Siedlung_Modell_km2": round(((K[j] == SIEDLUNG) & gueltig).sum() * px_km2, 2),
+                                 "Siedlung_ausserhalb_Maske_km2": round((weg[j] & gueltig).sum() * px_km2, 2)})
+        K = neu
+        pd.DataFrame(maske_zeilen).to_csv(aus / f"Siedlung_Maske_{a.sensor}.csv", index=False)
+        print(pd.DataFrame(maske_zeilen).to_string(index=False)); print()
     # Siedlung/Verkehr gilt in einem Stichjahr nur, wenn sie in einem späteren Stichjahr wieder
     # vorkommt (Bestätigung; das letzte Stichjahr gilt unverändert). Ohne diese Bestätigung würde
     # die Regel „bleibt bebaut“ jeden Fehlpixel einzelner Jahre bis 2025 fortschreiben.

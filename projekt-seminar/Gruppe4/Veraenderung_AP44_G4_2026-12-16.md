@@ -211,3 +211,39 @@ lauf1 für 1990–2025: Piste 1,91, Siedlung/Verkehr 30,53, Aufgabe 175,10 km².
    - Siedlung/Verkehr nicht aus dem U-Net ableiten, sondern über GHSL/WSF prüfen oder ersetzen.
    - Ein kleineres Klassengewicht für Siedlung hilft vermutlich wenig. In lauf3_hist ist es
      schon von 1,47 auf 1,07 gesunken, trotzdem sagt das Modell mehr Siedlung voraus.
+
+## 6 Abgleich Siedlung/Verkehr mit GHSL (16.12.2026)
+
+**Entscheidung Laurin (16.12.):** Siedlung/Verkehr aus dem Modell zählt nur, wo GHSL im selben
+Jahr Bebauung zeigt oder eine Straße liegt. 30-m-Detail und Zeitpunkt bleiben vom Modell.
+
+- **Skript 14 (`14_siedlung_maske.py`):**
+  - GHSL Built-up Surface (R2023A, 100 m, aus dem GEE-Export im Drive). Epochen 1990, 2000,
+    2010, 2020 (für 2018), 2025. Eine Zelle gilt als bebaut ab 100 m² bebauter Fläche (1 %).
+  - Dazu Straßen und Bahnen von heute (OSM + tiris, Breiten wie Skript 04), für alle Jahre gleich.
+  - Ausgabe `Siedlung_Maske_landsat30m.tif`, ein Band je Stichjahr.
+- **Skript 13 `--siedlung-maske`:** Siedlung außerhalb der Maske bekommt die Klasse des zeitlich
+  nächsten Stichjahrs ohne Siedlung (sonst Grünland). Danach folgen die Schritte wie bisher.
+
+**Test im Container** (Zwischenmodell mit 1990–2010 aus Abschnitt 3; Tabellen in
+`veraenderung/container_test_2026-12-16/mit1990_2010_ghsl/`):
+
+| | ohne Maske | mit GHSL-Maske |
+|---|---:|---:|
+| Siedlung/Verkehr außerhalb der Maske (km², 1990 / 2025) | – | 17,5 / 20,4 |
+| Siedlung/Verkehr 1990 / 2025 (km², nach Skript 13) | 41,9 / 77,4 | 27,6 / 51,8 |
+| Ausbau Siedlung/Verkehr 1990–2025 (km²) | 35,3 | 24,1 |
+| Precision Siedlung 2025 gegen Label (alle Pixel) | 0,42 | 0,55 |
+| Recall Siedlung 2025 gegen Label | 0,81 | 0,78 |
+| Anteil Siedlung 2025 (Label 1,27 %) | 2,46 % | 1,82 % |
+
+Wald, Grünland und Nutzungsaufgabe ändern sich dadurch kaum (Grünland → Wald 136 statt 135 km²).
+
+**Plausibilität (AP 4.4.3):**
+- GHSL selbst zeigt im Gebiet 6,0 km² bebaute Grundfläche 1990 und 10,1 km² 2025, also +68 %.
+- Die Karte zeigt Siedlung/Verkehr 27,6 → 51,8 km², also +88 %. Sie enthält Straßen, Plätze und
+  Gärten und ist deshalb größer als die reine Gebäudefläche.
+- Die Zunahme liegt in derselben Größenordnung wie bei GHSL. Etwas Überschätzung bleibt (1,8 %
+  statt 1,3 % im Jahr 2025).
+
+**Nächster Schritt:** Lauf am Uni-Rechner mit `landsat_lauf3_hist` und der Maske.
