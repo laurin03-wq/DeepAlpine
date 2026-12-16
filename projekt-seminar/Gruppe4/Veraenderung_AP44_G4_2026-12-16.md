@@ -247,3 +247,101 @@ Wald, Grünland und Nutzungsaufgabe ändern sich dadurch kaum (Grünland → Wal
   statt 1,3 % im Jahr 2025).
 
 **Nächster Schritt:** Lauf am Uni-Rechner mit `landsat_lauf3_hist` und der Maske.
+
+## 7 Ergebnis Uni-Rechner mit GHSL-Abgleich
+
+Endergebnis für AP 4.4 und Grundlage für AP 4.5.
+
+Grundlage:
+- Karten von `landsat_lauf3_hist` (Skript 08 `--ohne-klassen 1`).
+- Pisten aus Skript 10 nach der Orthofoto-Nachprüfung.
+- Skript 13 mit `--siedlung-maske Siedlung_Maske_landsat30m.tif`. Die Maske kommt aus Skript 14
+  im Container und liegt am Uni-Rechner unter `01_roh/ghsl/`. Sie hat 5 Bänder (1990–2025) im
+  selben 30-m-Gitter wie die Karten.
+
+Tabellen und Vorschau liegen in `veraenderung/landsat_lauf3_hist_ghsl_2026-12-16/`.
+`Siedlung_Abgleich_Label.csv` enthält den Abgleich der Siedlung mit den Labels.
+
+### Flächen je Stichjahr (km², in Klammern % der Fläche)
+
+| Klasse | 1990 | 2000 | 2010 | 2018 | 2025 |
+|---|---:|---:|---:|---:|---:|
+| Piste/Planierung | 14,9 (0,51) | 15,9 (0,54) | 16,5 (0,56) | 16,6 (0,56) | 16,6 (0,56) |
+| Siedlung/Verkehr | 27,0 (0,92) | 39,6 (1,34) | 45,9 (1,55) | 50,0 (1,69) | 54,9 (1,86) |
+| Grünland | 793,2 (26,9) | 799,3 (27,1) | 773,4 (26,2) | 787,5 (26,7) | 833,5 (28,2) |
+| Wald/Gebüsch | 921,3 (31,2) | 896,0 (30,4) | 941,6 (31,9) | 921,7 (31,2) | 927,4 (31,4) |
+| Sonstiges | 1171,9 (39,7) | 1172,0 (39,7) | 1142,5 (38,7) | 1144,3 (38,8) | 1084,0 (36,7) |
+| Acker/Sonderkulturen | 22,8 (0,77) | 28,3 (0,96) | 31,4 (1,06) | 31,0 (1,05) | 34,6 (1,17) |
+
+### Übergangsmatrix 1990 → 2025 (km²)
+
+| 1990 \ 2025 | Piste | Siedlung/Verkehr | Grünland | Wald/Gebüsch | Sonstiges | Acker | Summe |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Piste/Planierung | 14,72 | 0,18 | 0 | 0 | 0 | 0 | 14,90 |
+| Siedlung/Verkehr | 0 | 27,04 | 0 | 0 | 0 | 0 | 27,04 |
+| Grünland | 0,55 | 22,53 | 684,32 | 62,95 | 11,95 | 10,91 | 793,21 |
+| Wald/Gebüsch | 0,21 | 3,23 | 50,28 | 861,49 | 2,70 | 3,38 | 921,29 |
+| Sonstiges | 1,14 | 0,27 | 98,82 | 2,29 | 1069,38 | 0 | 1171,90 |
+| Acker/Sonderkulturen | 0 | 1,67 | 0,11 | 0,64 | 0 | 20,34 | 22,76 |
+| Summe | 16,62 | 54,92 | 833,53 | 927,37 | 1084,03 | 34,63 | 2951,10 |
+
+### Ausbau und Nutzungsaufgabe je Zeitraum (km², in Klammern km²/Jahr)
+
+| Zeitraum | Ausbau Piste | Ausbau Siedlung/Verkehr | Aufgabe Grünland → Wald |
+|---|---:|---:|---:|
+| 1990–2000 | 1,06 (0,11) | 12,52 (1,25) | 15,27 (1,53) |
+| 2000–2010 | 0,60 (0,06) | 6,19 (0,62) | 15,07 (1,51) |
+| 2010–2018 | 0,16 (0,02) | 4,15 (0,52) | 10,46 (1,31) |
+| 2018–2025 | 0,09 (0,01) | 4,84 (0,69) | 22,15 (3,16) |
+| **1990–2025** | **1,90 (0,05)** | **27,69 (0,79)** | **62,95 (1,80)** |
+
+### Vergleich ohne und mit Maske (landsat_lauf3_hist)
+
+| | ohne Maske (Abschnitt 5) | mit GHSL-Maske |
+|---|---:|---:|
+| Siedlung im Modell außerhalb der Maske (km², 1990 / 2025) | – | 13,5 / 21,6 |
+| Siedlung/Verkehr 1990 / 2025 (km², nach Skript 13) | 39,1 / 80,4 | 27,0 / 54,9 |
+| Anteil Siedlung 1990, Karte / Label | 1,56 % / 0,83 % | 1,09 % / 0,83 % |
+| Anteil Siedlung 2025, Karte / Label | 2,82 % / 1,27 % | 1,92 % / 1,27 % |
+| Precision / Recall Siedlung 1990 gegen Label | 0,47 / 0,88 | 0,58 / 0,77 |
+| Precision / Recall Siedlung 2025 gegen Label | 0,38 / 0,84 | 0,52 / 0,79 |
+| Ausbau Siedlung/Verkehr 1990–2025 (km²) | 41,0 | 27,7 |
+| Ausbau Piste 1990–2025 (km²) | 1,89 | 1,90 |
+| Grünland → Wald 1990–2025 (km²) | 62,1 | 63,0 |
+| Wald → Grünland 1990–2025 (km²) | 49,9 | 50,3 |
+| Flackern Siedlung/Verkehr | 4,7 % | 3,1 % |
+
+Hinweise zum Abgleich mit den Labels:
+- Verglichen wurden alle Pixel mit Label und Karte, nicht nur die Validierungsblöcke. Die
+  Labels 1990 und 2025 sind teils Trainingsgebiet, die Werte sind deshalb nur ein Hinweis.
+- Die Rohkarte aus Skript 08 liegt nahe bei „ohne Maske“: 2025 Anteil 2,61 %, Precision 0,40,
+  Recall 0,83.
+
+### Einschätzung
+
+1. **Siedlung/Verkehr:**
+   - Die Maske entfernt 13,5 km² (1990) bis 21,6 km² (2025) Siedlung, die das Modell außerhalb
+     von GHSL-Bebauung und Straßen sieht. Die Precision steigt um 0,11–0,15, der Recall sinkt nur
+     um 0,05–0,11.
+   - Es bleibt eine Überschätzung um etwa die Hälfte (1,9 % statt 1,3 % 2025). Zum Teil liegt
+     das an der Definition: Die Karte zählt Straßen, Plätze und Hofflächen mit.
+   - Der Zuwachs 1990–2025 beträgt +103 % (27,0 → 54,9 km²), bei GHSL sind es +68 %
+     (Abschnitt 6). Der Ausbau von 27,7 km² (0,8 km²/Jahr) ist daher eher eine Obergrenze. Am
+     unsichersten ist der Zeitraum 1990–2000 (12,5 km²), weil 1990 der Sensorabstand zu 2025 am
+     größten ist.
+2. **Pisten:** Der Ausbau beträgt 1,9 km², davon 1,1 km² 1990–2000, danach nur noch wenig. Er
+   kommt aus Skript 10 (Lift-Baujahre, an Orthofotos geprüft) und hängt nicht vom Modell oder der
+   Maske ab.
+3. **Nutzungsaufgabe:**
+   - Grünland → Wald beträgt 63 km² (1,8 km²/Jahr). Die Maske ändert daran fast nichts.
+   - In der Gegenrichtung (Wald → Grünland) sind es 50 km², die Waldfläche bleibt netto fast
+     gleich (921 → 927 km²).
+   - Die 63 km² sind eine Obergrenze. Der Sprung 2018–2025 (3,2 km²/Jahr) ist wahrscheinlich
+     teils ein Modelleffekt.
+   - Für AP 4.5 sollte die Aufgabe deshalb nur dort zählen, wo sie räumlich zusammenhängt, zum
+     Beispiel mit einer Mindestfläche. Die Orthofoto-Stichprobe aus Abschnitt 4 steht noch aus.
+4. **Sonstiges → Grünland (99 km²):** Das bleibt ein offener Punkt: teils Begrünung nach
+   Gletscherrückgang, teils Fehler. Es fließt nicht in Ausbau oder Aufgabe ein.
+5. **Für AP 4.5:** Die Karten liegen am Uni-Rechner in
+   `05_karten/veraenderung_landsat_lauf3_hist_ghsl/` (`Karte_final_landsat_<jahr>.tif`,
+   `Veraenderung_landsat.tif`).

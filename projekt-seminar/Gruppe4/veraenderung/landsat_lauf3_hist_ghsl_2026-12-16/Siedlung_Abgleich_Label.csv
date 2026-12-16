@@ -1,0 +1,7 @@
+Stichjahr,Karte,Pixel_verglichen,Anteil_Siedlung_Karte_%,Anteil_Siedlung_Label_%,precision,recall,f1
+1990,Karte 08 (roh),2675793,1.62,0.83,0.449,0.881,0.595
+1990,ohne Maske (Skript 13),2675793,1.56,0.83,0.465,0.878,0.608
+1990,mit GHSL-Maske (Skript 13),2675793,1.09,0.83,0.583,0.766,0.662
+2025,Karte 08 (roh),3048288,2.61,1.27,0.402,0.827,0.541
+2025,ohne Maske (Skript 13),3048288,2.82,1.27,0.378,0.838,0.521
+2025,mit GHSL-Maske (Skript 13),3048288,1.92,1.27,0.524,0.792,0.631
