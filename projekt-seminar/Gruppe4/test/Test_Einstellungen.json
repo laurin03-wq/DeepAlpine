@@ -1,0 +1,13 @@
+{
+ "schritt": "ziehen",
+ "labels": "/mnt/data1/G4_Landnutzung/01_roh/labels",
+ "gebiet": "projekt-seminar/Daten/Untersuchungsgebiet/G4_Gemeinden_25832.shp",
+ "aus": "/mnt/data1/G4_Landnutzung/06_test",
+ "bloecke": null,
+ "veraenderung": "/mnt/data1/G4_Landnutzung/05_karten/veraenderung_landsat_lauf3_hist_ghsl/Veraenderung_landsat.tif",
+ "n_nord": 150,
+ "n_sued": 150,
+ "min": 15,
+ "abstand": 250.0,
+ "seed": 2026
+}

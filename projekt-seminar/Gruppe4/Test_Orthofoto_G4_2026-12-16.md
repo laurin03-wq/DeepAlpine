@@ -138,6 +138,76 @@ Prompt: `Prompt_VSCode_Test_Orthofoto_2026-12-16.md` (Projektdateien).
 4. `15 kontrolle`, dann kontrolliert die Gruppe.
 5. `16` für alle Karten, Ergebnis in `Gruppe4/test/` und Abschnitt „Ergebnis“ in diesem Bericht.
 
+## 9 Stand Ansprache (16.12.2026)
+
+Stichprobe gezogen mit `15 ziehen --veraenderung …/veraenderung_landsat_lauf3_hist_ghsl/Veraenderung_landsat.tif`
+(Seed 2026, 250 m Mindestabstand). Sie wird nicht neu gezogen, sie ist der Testsatz. Dateien in
+`Gruppe4/test/`, Bilder am Uni-Rechner unter `/mnt/data1/G4_Landnutzung/06_test/punkte/`,
+Beispiele (eines je Klasse) in `test/beispielbilder/`.
+
+**Punkte je Schicht** (300 Punkte, davon 61 in Validierungsblöcken)
+
+| Schicht | Nordtirol km² | Nordtirol Punkte | Südtirol km² | Südtirol Punkte |
+|---|---:|---:|---:|---:|
+| ohne Label | 126,2 | 16 | 79,3 | 16 |
+| Piste/Planierung | 11,9 | 15 | 4,4 | 15 |
+| Siedlung/Verkehr | 14,5 | 15 | 10,6 | 15 |
+| Grünland | 441,1 | 19 | 331,2 | 19 |
+| Wald/Gebüsch | 482,6 | 19 | 368,3 | 20 |
+| Sonstiges | 652,8 | 21 | 307,1 | 19 |
+| Acker/Sonderkulturen | 0,6 | 15 | 28,1 | 15 |
+| Ausbau laut Karte | 20,6 | 15 | 9,0 | 15 |
+| Nutzungsaufgabe laut Karte | 33,9 | 15 | 29,1 | 16 |
+
+**Orthofotos und Flugjahr-Abstand** (Abstand = Flugjahr − Stichjahr, min / max / Mittel)
+
+| Stichjahr | Nordtirol | Südtirol |
+|---|---|---|
+| 1990 | kein Orthofoto (150) | 1989-90 ×86 (0); 64 Punkte ohne Daten (Lücke im WMS-Layer) |
+| 2000 | 2003 ×108, 2001 ×41, 2000 ×1 (0 / +3 / +2,4) | 1999 ×146, 2003 ×4 (−1 / +3 / −0,9) |
+| 2010 | 2010 ×149, 2009 ×1 (−1 / 0 / 0,0) | 2011 ×150 (+1) |
+| 2018 | 2018 ×74, 2020 ×57, 2017 ×18, 2016 ×1 (−2 / +2 / +0,6) | 2020 ×111, 2017 ×39 (−1 / +2 / +1,2) |
+| 2025 | 2023 ×150 (−2) | 2023 ×149 (−2); 1 Punkt ohne Daten |
+
+„Kein Orthofoto“ insgesamt 215 Zeilen: Nordtirol 1990 150, Südtirol 1990 64, Südtirol 2025 1.
+
+**Ansprache** (Claude, blind: ohne Schicht, Karten und Labels; 1 285 Zeilen mit Bild).
+„Nicht beurteilbar“ bezogen auf Zeilen mit Bild, „unsicher“ und „Misch“ auf beurteilte Zeilen.
+
+| Stichjahr | mit Bild | nicht beurteilbar (9) | beurteilt | unsicher | Mischzelle | Klassen 1/2/3/4/5/6 |
+|---|---:|---:|---:|---:|---:|---|
+| 1990 | 86 | 3 (3,5 %) | 83 | 54 (65 %) | 36 (43 %) | 0 / 11 / 38 / 23 / 1 / 10 |
+| 2000 | 300 | 11 (3,7 %) | 289 | 174 (60 %) | 140 (48 %) | 0 / 26 / 142 / 53 / 52 / 16 |
+| 2010 | 300 | 15 (5,0 %) | 285 | 161 (56 %) | 125 (44 %) | 2 / 28 / 140 / 54 / 42 / 19 |
+| 2018 | 300 | 13 (4,3 %) | 287 | 172 (60 %) | 137 (48 %) | 6 / 30 / 126 / 57 / 45 / 23 |
+| 2025 | 299 | 10 (3,3 %) | 289 | 178 (62 %) | 135 (47 %) | 6 / 32 / 120 / 58 / 50 / 23 |
+
+`15 kontrolle`: **788 Ansprachen zur Kontrolle** (739 unsicher, 49 zufällig aus den sicheren).
+Der Anteil „unsicher“ ist hoch, weil `sicher = 0` streng nach Schlüssel gesetzt wurde, sobald
+zwei Klassen plausibel sind (Mischzellen, alpiner Rasen gegen Schutt, lichte Bestände).
+
+**Auffälligkeiten**
+
+- *Bildqualität:* Südtirol 1989-90 unscharf (Einzelfehler: Nr. 65 schwarzer Bildfehler, Nr. 49
+  verzerrt). Südtirol 2011 dunkel und grünstichig. Südtirol 2003 zum Teil schwarz-weiß (Schnee
+  und Schutt dann kaum trennbar). Viel Schlagschatten im Steilgelände, vor allem Nordtirol
+  2018/2025 (→ 9). Schneeflecken 2000/2010/2018 in der Höhe (→ 9).
+- *Zeitversatz:* 2025 wird durchweg mit 2023 angesprochen (−2 Jahre); Nordtirol 2000 meist mit
+  2003 (+3). Veränderungen 2023–2025 und 2000–2003 können so falsch zugeordnet werden.
+- *Schwierigste Abgrenzungen:* Grünland gegen Wald bei Lärchweiden und lichten Beständen
+  (Kronen 40–60 %, Schatten vergrößern die Kronen); Grünland gegen Sonstiges bei lückigem
+  alpinem Rasen, Schutt und Blockfeld; Zwergstrauchheide gegen Rasen; Siedlung gegen Grünland bei
+  Gärten, Höfen und Wegen (meist Misch); Acker gegen Wiese in Nordtiroler Tallagen (gemäht oder
+  gepflügt nur an der Farbe erkennbar); Piste bei Planierungen und Schneisen ohne Schnee.
+- *Sichtbare Veränderungen (Beispiele):* neue Piste oder Schneise Nr. 46, 115, 118, 148, 200,
+  Gletscherskigebiet Nr. 201; neue Gebäude Nr. 66, 114, 171, 180, 230; Rodung Nr. 61, 87, 103,
+  197; Grünland zu Wald Nr. 7, 138, 152, 165, 244, 279, 295; neue Obstanlagen Nr. 40, 210, 290.
+- Grundlage: PR 15 (Skripte 15/16 und dieser Bericht) war beim Start noch nicht in `main` und
+  wurde in den Branch `test-orthofoto-2026-12-16` gemergt.
+
+Nächster Schritt: Laurin, Yufei und Ben füllen `Test_Kontrolle.csv` (`klasse_kontrolle`,
+`sicher_kontrolle`, `kontrolle_von`), ohne `Test_Referenz.csv` zu öffnen; danach Skript 16.
+
 Literatur: Stehman, S. V. (2014). Estimating area and map accuracy for stratified random sampling
 when the strata are different from the map classes. International Journal of Remote Sensing,
 35(13), 4923–4939. Olofsson, P. et al. (2014). Good practices for estimating area and assessing

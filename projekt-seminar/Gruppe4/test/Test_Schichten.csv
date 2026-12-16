@@ -1,0 +1,19 @@
+schicht,region,schicht_code,zellen,flaeche_km2,punkte
+Nordtirol | ohne Label,Nordtirol,0,140227,126.204,16
+Nordtirol | Piste/Planierung,Nordtirol,1,13170,11.853,15
+Nordtirol | Siedlung/Verkehr,Nordtirol,2,16098,14.488,15
+Nordtirol | Grünland,Nordtirol,3,490138,441.124,19
+Nordtirol | Wald/Gebüsch,Nordtirol,4,536186,482.567,19
+Nordtirol | Sonstiges,Nordtirol,5,725287,652.758,21
+Nordtirol | Acker/Sonderkulturen,Nordtirol,6,612,0.551,15
+Nordtirol | Ausbau laut Karte,Nordtirol,7,22936,20.642,15
+Nordtirol | Nutzungsaufgabe laut Karte,Nordtirol,8,37644,33.88,15
+Südtirol | ohne Label,Südtirol,0,88094,79.285,16
+Südtirol | Piste/Planierung,Südtirol,1,4881,4.393,15
+Südtirol | Siedlung/Verkehr,Südtirol,2,11757,10.581,15
+Südtirol | Grünland,Südtirol,3,367960,331.164,19
+Südtirol | Wald/Gebüsch,Südtirol,4,409233,368.31,20
+Südtirol | Sonstiges,Südtirol,5,341273,307.146,19
+Südtirol | Acker/Sonderkulturen,Südtirol,6,31260,28.134,15
+Südtirol | Ausbau laut Karte,Südtirol,7,9944,8.95,15
+Südtirol | Nutzungsaufgabe laut Karte,Südtirol,8,32295,29.066,16
